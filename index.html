@@ -152,9 +152,43 @@ nav.tabbar svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width
   background:#111;color:#fff;padding:9px 16px;border-radius:999px;font-size:13px;z-index:50;opacity:0;
   transition:opacity .2s;pointer-events:none}
 .toast.show{opacity:.92}
+
+/* ---------- 입장 비밀번호 잠금 ---------- */
+body.locked{overflow:hidden}
+body.locked .app, body.locked .tabbar, body.locked .toast{display:none!important}
+#lockScreen{position:fixed;inset:0;z-index:200;display:flex;align-items:center;justify-content:center;
+  padding:22px;background:var(--bg)}
+#lockScreen.hidden{display:none!important}
+#lockScreen .lockbox{width:100%;max-width:340px;background:var(--card);border:1px solid var(--line);
+  border-radius:22px;padding:26px 22px 22px;box-shadow:var(--shadow);text-align:center}
+#lockScreen .lockicon{font-size:34px;line-height:1}
+#lockScreen h2{font-size:18px;margin:12px 0 4px;font-weight:850;letter-spacing:-.02em;line-height:1.35}
+#lockScreen .lockdesc{font-size:13px;color:var(--sub);margin:0 0 18px;font-weight:600}
+#lockInput{width:100%;height:56px;border-radius:16px;border:1px solid var(--line);background:var(--bg);
+  color:var(--text);font-size:22px;font-weight:800;text-align:center;letter-spacing:.3em;
+  padding:0 0 0 .3em;outline:none;-webkit-appearance:none}
+#lockInput:focus{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-weak)}
+#lockScreen .err{min-height:20px;color:var(--no);font-size:12.5px;font-weight:700;margin:10px 0 0}
+#lockBtn{margin-top:6px}
+#lockScreen .lockfoot{margin-top:14px;font-size:11.5px;color:var(--sub)}
+@keyframes shake{0%,100%{transform:translateX(0)}20%{transform:translateX(-7px)}40%{transform:translateX(7px)}60%{transform:translateX(-4px)}80%{transform:translateX(4px)}}
+#lockScreen .shake{animation:shake .32s ease}
 </style>
 </head>
-<body>
+<body class="locked">
+<div id="lockScreen">
+  <div class="lockbox" id="lockBox">
+    <div class="lockicon">🔒</div>
+    <h2>전북 사회복지 9급<br>핵심퀴즈</h2>
+    <p class="lockdesc">입장 비밀번호를 입력해 주세요</p>
+    <input id="lockInput" type="password" inputmode="numeric" pattern="[0-9]*" autocomplete="off"
+           autocapitalize="off" autocorrect="off" spellcheck="false" maxlength="20" placeholder="••••" aria-label="입장 비밀번호">
+    <div class="err" id="lockErr"></div>
+    <button class="btn primary" id="lockBtn">열기</button>
+    <div class="lockfoot">학습 기록·메모는 이 기기의 브라우저에만 저장됩니다.</div>
+  </div>
+</div>
+
 <div class="app">
   <header class="top">
     <div>
@@ -2333,6 +2367,144 @@ document.getElementById("btnReset").onclick = () => {
     renderHome(); toast("진도와 메모를 초기화했습니다");
   }
 };
+
+/* ---------- 입장 비밀번호 잠금 (SHA-256) ---------- */
+var _shaK = null, _shaH0 = null;
+function _shaInit(){
+  _shaK = []; _shaH0 = [];
+  var isComposite = {}, n = 0, c, i, maxWord = Math.pow(2, 32);
+  for(c = 2; n < 64; c++){
+    if(!isComposite[c]){
+      for(i = 0; i < 313; i += c) isComposite[i] = c;
+      _shaH0[n] = (Math.pow(c, .5) * maxWord) | 0;
+      _shaK[n++] = (Math.pow(c, 1/3) * maxWord) | 0;
+    }
+  }
+}
+function _utf8Bytes(str){
+  var out = [], i, c, c2, cp;
+  for(i = 0; i < str.length; i++){
+    c = str.charCodeAt(i);
+    if(c < 0x80) out.push(c);
+    else if(c < 0x800){ out.push(0xc0 | (c >> 6), 0x80 | (c & 63)); }
+    else if(c >= 0xd800 && c <= 0xdbff && i + 1 < str.length){
+      c2 = str.charCodeAt(++i);
+      cp = 0x10000 + ((c - 0xd800) << 10) + (c2 - 0xdc00);
+      out.push(0xf0 | (cp >> 18), 0x80 | ((cp >> 12) & 63), 0x80 | ((cp >> 6) & 63), 0x80 | (cp & 63));
+    } else { out.push(0xe0 | (c >> 12), 0x80 | ((c >> 6) & 63), 0x80 | (c & 63)); }
+  }
+  return out;
+}
+function sha256Bin(ascii){
+  if(!_shaK) _shaInit();
+  var rr = function(v, a){ return (v >>> a) | (v << (32 - a)); };
+  var i, j, b, result = "", words = [], hash;
+  var bitLen = ascii.length * 8;
+  ascii += "\x80";
+  while(ascii.length % 64 - 56) ascii += "\x00";
+  for(i = 0; i < ascii.length; i++){
+    j = ascii.charCodeAt(i);
+    if(j >> 8) return "";
+    words[i >> 2] |= j << (((3 - i) % 4) * 8);
+  }
+  words[words.length] = (bitLen / Math.pow(2, 32)) | 0;
+  words[words.length] = bitLen | 0;
+  hash = _shaH0.slice();
+  for(j = 0; j < words.length;){
+    hash = hash.slice(0, 8);
+    var w = words.slice(j, j += 16);
+    var oldHash = hash.slice();
+    for(i = 0; i < 64; i++){
+      var w15 = w[i - 15], w2 = w[i - 2];
+      var a = hash[0], e = hash[4];
+      var t1 = hash[7] + (rr(e, 6) ^ rr(e, 11) ^ rr(e, 25)) + ((e & hash[5]) ^ ((~e) & hash[6])) + _shaK[i];
+      w[i] = (i < 16) ? w[i] : (w[i - 16] + (rr(w15, 7) ^ rr(w15, 18) ^ (w15 >>> 3)) + w[i - 7] + (rr(w2, 17) ^ rr(w2, 19) ^ (w2 >>> 10))) | 0;
+      t1 = (t1 + w[i]) | 0;
+      var t2 = (rr(a, 2) ^ rr(a, 13) ^ rr(a, 22)) + ((a & hash[1]) ^ (a & hash[2]) ^ (hash[1] & hash[2]));
+      hash = [((t1 + t2) | 0)].concat(hash);
+      hash[4] = (hash[4] + t1) | 0;
+    }
+    for(i = 0; i < 8; i++) hash[i] = (hash[i] + oldHash[i]) | 0;
+  }
+  for(i = 0; i < 8; i++){
+    for(j = 3; j + 1; j--){
+      b = (hash[i] >> (j * 8)) & 255;
+      result += (b < 16 ? "0" : "") + b.toString(16);
+    }
+  }
+  return result;
+}
+function sha256Hex(str){
+  var bytes = _utf8Bytes(str), bin = "", i;
+  for(i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+  return sha256Bin(bin);
+}
+function sha256HexAsync(str){
+  try{
+    if(window.crypto && window.crypto.subtle && window.crypto.subtle.digest && window.TextEncoder){
+      return window.crypto.subtle.digest("SHA-256", new TextEncoder().encode(str)).then(function(buf){
+        var arr = new Uint8Array(buf), out = "", i;
+        for(i = 0; i < arr.length; i++) out += (arr[i] < 16 ? "0" : "") + arr[i].toString(16);
+        return out;
+      }).catch(function(){ return sha256Hex(str); });
+    }
+  }catch(e){}
+  return Promise.resolve(sha256Hex(str));
+}
+
+(function(){
+  var PASS_HASH = "9642cc69668e22a357d0ae826b52dde2c54b15b2a4fa09c2555a9889cc713cad";
+  var LOCK_KEY = "jbsw9_lock_v1";
+  var screen = document.getElementById("lockScreen");
+  var box = document.getElementById("lockBox");
+  var input = document.getElementById("lockInput");
+  var button = document.getElementById("lockBtn");
+  var errEl = document.getElementById("lockErr");
+  if(!screen || !input) return;
+
+  function saved(){ try{ return localStorage.getItem(LOCK_KEY) === "1"; }catch(e){ return false; } }
+  function unlockScreen(){
+    document.body.classList.remove("locked");
+    screen.classList.add("hidden");
+    input.value = "";
+    errEl.textContent = "";
+    try{ window.scrollTo(0, 0); }catch(e){}
+  }
+  function lockScreen(){
+    document.body.classList.add("locked");
+    screen.classList.remove("hidden");
+    setTimeout(function(){ try{ input.focus(); }catch(e){} }, 200);
+  }
+  function fail(msg){
+    errEl.textContent = msg;
+    input.value = "";
+    box.classList.remove("shake");
+    void box.offsetWidth;
+    box.classList.add("shake");
+    try{ input.focus(); }catch(e){}
+  }
+  function attempt(){
+    var v = input.value.trim();
+    if(!v){ fail("비밀번호를 입력해 주세요"); return; }
+    button.disabled = true;
+    sha256HexAsync(v).then(function(hex){
+      button.disabled = false;
+      if(hex === PASS_HASH){
+        try{ localStorage.setItem(LOCK_KEY, "1"); }catch(e){}
+        unlockScreen();
+      } else {
+        fail("비밀번호가 올바르지 않습니다");
+      }
+    }).catch(function(){
+      button.disabled = false;
+      fail("확인 중 문제가 생겼습니다. 다시 시도해 주세요");
+    });
+  }
+  button.onclick = attempt;
+  input.addEventListener("keydown", function(ev){ if(ev.key === "Enter"){ ev.preventDefault(); attempt(); } });
+  screen.addEventListener("submit", function(ev){ ev.preventDefault(); });
+  if(saved()) unlockScreen(); else lockScreen();
+})();
 
 /* ---------- init ---------- */
 applyTheme();
