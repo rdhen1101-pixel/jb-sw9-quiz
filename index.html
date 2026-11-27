@@ -73,6 +73,9 @@ html[data-theme="dark"] .btn.primary{color:#0f1216}
 .mini{display:inline-block;font-size:11px;font-weight:900;color:var(--accent);background:var(--accent-weak);
   border-radius:999px;padding:1px 7px;vertical-align:2px;margin-left:4px}
 .arrow{margin-left:auto;color:var(--sub);font-size:18px}
+a.alcard{text-decoration:none;color:inherit;transition:transform .06s ease}
+a.alcard:active{transform:scale(.99)}
+a.alcard .badge{font-size:20px}
 /* quiz */
 .qhead{display:flex;align-items:center;gap:8px;margin-bottom:10px}
 .qhead .chip{max-width:38vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
@@ -225,6 +228,16 @@ body.locked .app, body.locked .tabbar, body.locked .toast{display:none!important
     <h2 class="sec">과목별 25문항 랜덤</h2>
     <p class="muted" style="margin:0 2px 10px">과목을 고르면 그 과목 60문항 풀에서 25문항을 매번 새로 뽑아 출제합니다. 문제 순서와 선지 순서도 매번 섞이고, 한 세트가 끝나면 바로 새 세트로 계속 풀 수 있습니다.</p>
     <div id="subjectListHome"></div>
+
+    <h2 class="sec">행정법총론 개념 정리</h2>
+    <a class="subcard alcard" href="./admin-law.html">
+      <div class="badge">📖</div>
+      <div>
+        <div class="t">행정법총론 핵심 개념 카드뉴스 (20장)</div>
+        <div class="d">좌우로 넘기며 보는 핵심 요약 · 비교표 · 함정 포인트 · OX 확인</div>
+      </div>
+      <div class="arrow">›</div>
+    </a>
 
     <h2 class="sec">과목별 정답률</h2>
     <div class="card" id="rateList"></div>

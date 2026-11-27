@@ -1,0 +1,1740 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f4f5f7" id="metaTheme">
+<meta name="description" content="지방직 9급 행정법총론 핵심 20장 카드뉴스 — 비유·비교표·함정·OX 퀴즈">
+<title>행정법총론 핵심 카드뉴스 20장</title>
+<style>
+/* ============ 기본 ============ */
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f2f3f6; --card:#ffffff; --ink:#14171d; --ink-2:#3d4552; --sub:#6b7382;
+  --line:#e3e6ec; --line-2:#eef0f4;
+  --accent:#2b5cff; --accent-2:#1d47d6; --accent-weak:#e9efff;
+  --trap:#9a5b00; --trap-bg:#fff6e3; --trap-line:#f3dfae;
+  --ok:#0c7a4d; --ok-bg:#e6f7ee; --ok-line:#b8e8cd;
+  --no:#bd2f4b; --no-bg:#fdecef; --no-line:#f7c6d0;
+  --shadow:0 12px 30px rgba(16,24,40,.10), 0 2px 6px rgba(16,24,40,.05);
+  --radius:22px;
+  --safe-t:env(safe-area-inset-top,0px);
+  --safe-b:env(safe-area-inset-bottom,0px);
+}
+html[data-theme="dark"]{
+  --bg:#0d1016; --card:#151a22; --ink:#f0f3f8; --ink-2:#cdd5e1; --sub:#9aa5b6;
+  --line:#242c38; --line-2:#1d242e;
+  --accent:#7aa2ff; --accent-2:#a9c2ff; --accent-weak:#1a2438;
+  --trap:#ffc46b; --trap-bg:#2a2113; --trap-line:#4a3a1c;
+  --ok:#63dda6; --ok-bg:#112c20; --ok-line:#1f5138;
+  --no:#ff92a4; --no-bg:#301820; --no-line:#5a2733;
+  --shadow:0 14px 36px rgba(0,0,0,.45);
+}
+html,body{height:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Nanum Gothic",system-ui,sans-serif;
+  -webkit-text-size-adjust:100%; -webkit-tap-highlight-color:transparent;
+  font-size:15px; line-height:1.6; word-break:keep-all; overflow:hidden;
+  -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+  transition:background .2s ease,color .2s ease;
+}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+::selection{background:var(--accent-weak)}
+
+/* ============ 앱 프레임 ============ */
+.app{
+  position:relative; display:flex; flex-direction:column;
+  height:100vh; height:100dvh; max-width:600px; margin:0 auto; overflow:hidden;
+  background:var(--bg);
+}
+@media (min-width:700px){
+  body{background:radial-gradient(1200px 600px at 50% -10%, var(--accent-weak), var(--bg) 60%)}
+  .app{height:calc(100vh - 32px); height:calc(100dvh - 32px); margin:16px auto; border-radius:26px; box-shadow:var(--shadow); border:1px solid var(--line)}
+}
+
+/* ---------- 상단 ---------- */
+.topbar{
+  flex:0 0 auto; display:flex; align-items:center; gap:10px;
+  padding:calc(var(--safe-t) + 10px) 14px 10px;
+}
+.iconbtn{
+  width:38px;height:38px;border-radius:12px;display:grid;place-items:center;
+  font-size:17px;color:var(--ink-2);background:transparent;flex:0 0 auto;
+  transition:background .15s ease;text-decoration:none;
+}
+a.iconbtn{font-size:20px;font-weight:700;line-height:1}
+.iconbtn:active{background:var(--line-2)}
+.headmid{min-width:0;flex:1 1 auto}
+.eyebrow{
+  font-size:10.5px;font-weight:800;letter-spacing:.12em;color:var(--accent);
+  text-transform:uppercase;line-height:1.2;
+}
+.nowtitle{
+  font-size:13px;font-weight:750;color:var(--ink-2);white-space:nowrap;overflow:hidden;
+  text-overflow:ellipsis;line-height:1.35;margin-top:1px;
+}
+.counter{
+  flex:0 0 auto; font-variant-numeric:tabular-nums; font-size:13px; font-weight:800;
+  color:var(--sub); padding:0 2px;
+}
+.counter b{color:var(--accent);font-size:15px}
+.progress{flex:0 0 auto;height:4px;background:var(--line);overflow:hidden}
+.progress > i{
+  display:block;height:100%;width:0;background:var(--accent);
+  border-radius:0 3px 3px 0;transition:width .28s ease;
+}
+
+/* ---------- 카드 무대 ---------- */
+.stage{
+  position:relative; flex:1 1 auto; min-height:0; overflow:hidden;
+  touch-action:pan-y;
+}
+.track{
+  display:flex; height:100%; will-change:transform;
+  transition:transform .32s cubic-bezier(.22,.61,.36,1);
+}
+.card::-webkit-scrollbar{width:0;height:0}
+.card{
+  flex:0 0 100%; width:100%; height:100%; overflow-y:auto; overflow-x:hidden;
+  -webkit-overflow-scrolling:touch; overscroll-behavior:contain;
+  padding:6px 18px 28px;
+}
+.card-inner{
+  background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  box-shadow:var(--shadow); padding:18px 17px 16px; position:relative; overflow:hidden;
+}
+.card-inner::before{
+  content:""; position:absolute; inset:0 auto 0 0; width:4px;
+  background:linear-gradient(180deg,var(--accent),transparent 70%);
+}
+
+/* 카드 머리 */
+.card .part{
+  display:inline-flex;align-items:center;gap:6px;
+  font-size:10.5px;font-weight:850;letter-spacing:.06em;color:var(--accent);
+  background:var(--accent-weak);border-radius:999px;padding:4px 10px;line-height:1.2;
+}
+.card .no{font-variant-numeric:tabular-nums;opacity:.75}
+.card h2{
+  font-size:21.5px;line-height:1.32;letter-spacing:-.025em;margin:10px 0 0;font-weight:850;
+  color:var(--ink);
+}
+.hook{
+  margin:12px 0 2px;padding:12px 13px;border-radius:14px;
+  background:var(--accent-weak);color:var(--ink);
+  font-size:14.5px;font-weight:750;line-height:1.55;letter-spacing:-.01em;
+  border:1px solid transparent;
+}
+.hook::before{content:"💡 ";font-weight:400}
+
+/* 블록 */
+.body{margin-top:14px;display:flex;flex-direction:column;gap:13px}
+.p{margin:0;font-size:14px;line-height:1.68;color:var(--ink-2)}
+.p b{color:var(--ink);font-weight:800}
+.flow{display:flex;flex-direction:column;gap:0}
+.fstep{
+  display:flex;gap:10px;align-items:flex-start;
+  background:var(--line-2);border:1px solid var(--line);border-radius:13px;
+  padding:10px 12px;font-size:13.5px;font-weight:700;color:var(--ink);
+}
+.fstep .fn{
+  flex:0 0 auto;width:19px;height:19px;border-radius:7px;background:var(--accent);color:#fff;
+  font-size:11px;font-weight:850;display:grid;place-items:center;margin-top:1px;
+}
+.farrow{text-align:center;color:var(--sub);font-size:12px;line-height:1.1;padding:3px 0}
+
+.tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:14px;border:1px solid var(--line)}
+table.tbl{width:100%;table-layout:fixed;border-collapse:collapse;font-size:12.5px;line-height:1.5;background:var(--card)}
+table.tbl th,table.tbl td{padding:8px 9px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line-2);overflow-wrap:break-word}
+table.tbl thead th{
+  background:var(--accent-weak);color:var(--ink);font-weight:850;font-size:11.5px;
+  border-bottom:1px solid var(--line);line-height:1.35;
+}
+table.tbl tbody th{
+  background:var(--line-2);font-weight:800;color:var(--ink);width:26%;line-height:1.4;
+  border-right:1px solid var(--line-2);
+}
+table.tbl tbody tr:last-child th,table.tbl tbody tr:last-child td{border-bottom:0}
+table.tbl td{color:var(--ink-2)}
+table.tbl th:first-child:empty{background:var(--accent-weak)}
+
+ul.list{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:7px}
+ul.list li{
+  position:relative;padding-left:16px;font-size:13.5px;line-height:1.6;color:var(--ink-2);
+}
+ul.list li::before{
+  content:"";position:absolute;left:3px;top:.62em;width:5px;height:5px;border-radius:50%;
+  background:var(--accent);opacity:.8;
+}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chip{
+  display:flex;flex-direction:column;gap:1px;background:var(--line-2);border:1px solid var(--line);
+  border-radius:12px;padding:7px 10px;min-width:0;flex:1 1 46%;
+}
+.chip b{font-size:13.5px;font-weight:850;color:var(--accent-2);font-variant-numeric:tabular-nums;line-height:1.3}
+.chip span{font-size:11px;color:var(--sub);font-weight:650;line-height:1.35}
+
+/* 함정 */
+.trap{
+  margin-top:14px;padding:11px 13px 11px 40px;border-radius:14px;position:relative;
+  background:var(--trap-bg);border:1px solid var(--trap-line);color:var(--trap);
+  font-size:13px;line-height:1.62;font-weight:650;
+}
+.trap::before{content:"⚠️";position:absolute;left:12px;top:10px;font-size:15px}
+.trap b{font-weight:900}
+.trap .lbl{display:block;font-size:10.5px;font-weight:900;letter-spacing:.08em;margin-bottom:2px;opacity:.9}
+
+/* OX 퀴즈 */
+.quiz{
+  margin-top:14px;border:1px solid var(--line);border-radius:16px;padding:13px;
+  background:linear-gradient(180deg,var(--line-2),transparent 80%);
+}
+.quiz .qhead{display:flex;align-items:center;gap:6px;font-size:10.5px;font-weight:900;letter-spacing:.08em;color:var(--sub)}
+.quiz .qtext{margin:7px 0 11px;font-size:14px;font-weight:800;line-height:1.55;color:var(--ink)}
+.ox{display:flex;gap:9px}
+.oxbtn{
+  flex:1;height:48px;border-radius:13px;border:1.5px solid var(--line);background:var(--card);
+  font-size:16px;font-weight:900;color:var(--ink-2);display:flex;align-items:center;justify-content:center;gap:7px;
+  transition:transform .12s ease,background .15s,border-color .15s,color .15s;
+}
+.oxbtn small{font-size:11px;font-weight:700;color:var(--sub)}
+.oxbtn:active{transform:scale(.985)}
+.oxbtn[disabled]{cursor:default}
+.oxbtn.o{border-color:var(--ok-line)}
+.oxbtn.x{border-color:var(--no-line)}
+.verdict{display:none;margin-top:11px;border-radius:12px;padding:10px 12px;font-size:12.8px;line-height:1.6;font-weight:650}
+.quiz.done .verdict{display:block}
+.verdict .vhead{display:flex;align-items:center;gap:6px;font-size:13px;font-weight:900;margin-bottom:3px}
+.verdict .why{color:var(--ink-2)}
+.quiz.right .verdict{background:var(--ok-bg);border:1px solid var(--ok-line);color:var(--ok)}
+.quiz.wrong .verdict{background:var(--no-bg);border:1px solid var(--no-line);color:var(--no)}
+.quiz.right .oxbtn.o{background:var(--ok-bg);border-color:var(--ok);color:var(--ok)}
+.quiz.wrong .oxbtn.x{background:var(--no-bg);border-color:var(--no);color:var(--no)}
+.quiz.done .oxbtn:not(.picked){opacity:.45}
+.verdict .why strong{color:var(--ink);font-weight:850}
+
+.ref{
+  margin-top:13px;padding-top:10px;border-top:1px dashed var(--line);
+  font-size:11px;line-height:1.5;color:var(--sub);font-weight:600;
+}
+
+/* ---------- 하단 ---------- */
+.bottombar{
+  flex:0 0 auto;display:flex;align-items:center;gap:10px;
+  padding:9px 16px calc(var(--safe-b) + 10px);
+  background:linear-gradient(180deg,transparent,var(--bg) 40%);
+}
+.navbtn{
+  flex:1 1 0;height:50px;border-radius:15px;border:1px solid var(--line);background:var(--card);
+  font-size:14px;font-weight:800;color:var(--ink);display:flex;align-items:center;justify-content:center;gap:6px;
+  box-shadow:0 1px 2px rgba(16,24,40,.04);transition:transform .12s ease,opacity .15s;
+}
+.navbtn.primary{background:var(--accent);border-color:var(--accent);color:#fff;box-shadow:0 6px 16px -6px var(--accent)}
+.navbtn:active{transform:scale(.98)}
+.navbtn[disabled]{opacity:.38}
+
+/* ---------- 목차 서랍 ---------- */
+.scrim{
+  position:absolute;inset:0;background:rgba(8,12,20,.45);backdrop-filter:blur(2px);
+  opacity:0;pointer-events:none;transition:opacity .22s ease;z-index:40;
+}
+.drawer{
+  position:absolute;top:0;right:0;bottom:0;width:min(86%,372px);z-index:50;
+  background:var(--card);border-left:1px solid var(--line);
+  transform:translateX(102%);transition:transform .28s cubic-bezier(.22,.61,.36,1);
+  display:flex;flex-direction:column;box-shadow:-12px 0 40px rgba(8,12,20,.18);
+}
+body.drawer-open .scrim{opacity:1;pointer-events:auto}
+body.drawer-open .drawer{transform:translateX(0)}
+.drawer-head{
+  padding:calc(var(--safe-t) + 14px) 16px 12px;display:flex;align-items:center;gap:10px;
+  border-bottom:1px solid var(--line);
+}
+.drawer-head h3{margin:0;font-size:16px;font-weight:850;letter-spacing:-.02em;flex:1}
+.drawer-head .score{font-size:11px;font-weight:800;color:var(--sub);white-space:nowrap}
+.toc{overflow-y:auto;padding:8px 8px 20px;flex:1;overscroll-behavior:contain}
+.toc .grp{
+  padding:12px 10px 5px;font-size:10.5px;font-weight:900;letter-spacing:.09em;color:var(--sub);
+}
+.toc-item{
+  width:100%;display:flex;align-items:center;gap:10px;text-align:left;
+  padding:9px 10px;border-radius:12px;line-height:1.35;transition:background .12s ease;
+}
+.toc-item:active{background:var(--line-2)}
+.toc-item .tn{
+  flex:0 0 auto;width:23px;height:23px;border-radius:8px;background:var(--line-2);color:var(--sub);
+  font-size:11px;font-weight:850;display:grid;place-items:center;font-variant-numeric:tabular-nums;
+}
+.toc-item .tt{flex:1;font-size:13px;font-weight:700;color:var(--ink-2);min-width:0}
+.toc-item .td{flex:0 0 auto;width:6px;height:6px;border-radius:50%;background:var(--line);margin-right:2px}
+.toc-item .td.on{background:var(--ok)}
+.toc-item.cur{background:var(--accent-weak)}
+.toc-item.cur .tn{background:var(--accent);color:#fff}
+.toc-item.cur .tt{color:var(--ink);font-weight:850}
+.note{padding:12px 18px 2px;font-size:10.5px;line-height:1.55;color:var(--sub);font-weight:600}
+.drawer-foot{padding:10px 16px calc(var(--safe-b) + 14px);border-top:1px solid var(--line);display:flex;gap:8px}
+.minibtn{
+  flex:1;height:40px;border-radius:11px;border:1px solid var(--line);font-size:12px;font-weight:800;color:var(--sub);
+}
+.minibtn:active{background:var(--line-2)}
+.drawer-back{
+  display:block;margin:0 16px calc(var(--safe-b) + 14px);padding:11px 0;text-align:center;
+  border:1px solid var(--line);border-radius:11px;font-size:12.5px;font-weight:800;
+  color:var(--sub);text-decoration:none;
+}
+.drawer-back:active{background:var(--line-2)}
+
+/* ---------- 힌트 토스트 ---------- */
+.toast{
+  position:absolute;left:50%;bottom:calc(var(--safe-b) + 78px);transform:translate(-50%,10px);
+  background:rgba(20,26,38,.92);color:#fff;font-size:12px;font-weight:700;
+  padding:9px 14px;border-radius:999px;opacity:0;pointer-events:none;z-index:30;
+  transition:opacity .3s ease,transform .3s ease;white-space:nowrap;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- 잠금(옵션) ---------- */
+#lock{position:absolute;inset:0;z-index:90;background:var(--bg);display:none;align-items:center;justify-content:center;padding:24px}
+body.locked #lock{display:flex}
+body.locked .app-inner{filter:blur(2px)}
+.lockbox{width:100%;max-width:320px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:var(--shadow);text-align:center}
+.lockbox .lk{font-size:30px}
+.lockbox h4{margin:8px 0 2px;font-size:17px;font-weight:850}
+.lockbox p{margin:0 0 14px;font-size:12.5px;color:var(--sub);font-weight:600}
+.lockbox input{
+  width:100%;height:52px;border-radius:14px;border:1px solid var(--line);background:var(--bg);
+  color:var(--ink);text-align:center;font-size:20px;letter-spacing:.4em;font-weight:800;
+}
+.lockbox input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-weak)}
+.lockbox .err{min-height:18px;font-size:12px;font-weight:700;color:var(--no);margin:8px 0 4px}
+.lockbox button{width:100%;height:46px;border-radius:13px;background:var(--accent);color:#fff;font-weight:850}
+.lockbox .lkback{display:block;margin-top:14px;font-size:12.5px;font-weight:800;color:var(--sub);text-decoration:none}
+.lockbox .lkback:active{opacity:.6}
+
+/* 다크 모드 대비 보정 (밝은 강조색 위 글자) */
+html[data-theme="dark"] .navbtn.primary,
+html[data-theme="dark"] .fstep .fn,
+html[data-theme="dark"] .toc-item.cur .tn,
+html[data-theme="dark"] .lockbox button{color:#0b1020}
+
+@media (prefers-reduced-motion:reduce){
+  .track{transition:none}
+  *{animation:none!important}
+}
+</style>
+</head>
+<body>
+<div class="app" id="app">
+  <div class="app-inner" style="display:flex;flex-direction:column;height:100%;min-height:0">
+
+    <header class="topbar">
+      <a class="iconbtn" id="backLink" href="./index.html" data-back title="퀴즈로 돌아가기" aria-label="퀴즈로 돌아가기">←</a>
+      <button class="iconbtn" id="tocBtn" aria-label="목차 열기" aria-expanded="false">☰</button>
+      <div class="headmid">
+        <div class="eyebrow">행정법총론 · 카드뉴스</div>
+        <div class="nowtitle" id="nowTitle">표지</div>
+      </div>
+      <div class="counter"><b id="curNo">1</b>/20</div>
+      <button class="iconbtn" id="themeBtn" aria-label="다크 모드 전환">🌙</button>
+    </header>
+    <div class="progress"><i id="bar"></i></div>
+
+    <main class="stage" id="stage">
+      <div class="track" id="track"></div>
+    </main>
+
+    <nav class="bottombar">
+      <button class="navbtn" id="prevBtn">← 이전</button>
+      <button class="navbtn primary" id="nextBtn">다음 →</button>
+    </nav>
+
+  </div>
+
+  <div class="scrim" id="scrim"></div>
+  <aside class="drawer" id="drawer" aria-label="목차">
+    <div class="drawer-head">
+      <h3>목차</h3>
+      <span class="score" id="score">푼 카드 0/20</span>
+      <button class="iconbtn" id="closeBtn" aria-label="목차 닫기">✕</button>
+    </div>
+    <div class="toc" id="toc"></div>
+    <div class="note">지방직 9급(사회복지직 포함) 대비 · 국가법령정보센터 현행 법령 기준<br>2026. 11. 제작</div>
+    <div class="drawer-foot">
+      <button class="minibtn" id="resetBtn">처음부터</button>
+      <button class="minibtn" id="jumpQuizBtn">안 푼 카드</button>
+    </div>
+    <a class="drawer-back" href="./index.html" data-back>← 퀴즈로 돌아가기</a>
+  </aside>
+
+  <div class="toast" id="toast">← 옆으로 밀거나 아래 버튼으로 넘기세요</div>
+
+  <div id="lock">
+    <div class="lockbox">
+      <div class="lk">🔒</div>
+      <h4>행정법총론 카드뉴스</h4>
+      <p>비밀번호를 입력해 주세요</p>
+      <input id="lockInput" type="password" inputmode="numeric" maxlength="12" autocomplete="off" aria-label="비밀번호">
+      <div class="err" id="lockErr"></div>
+      <button id="lockBtn">열기</button>
+      <a class="lkback" href="./index.html" data-back>← 퀴즈로 돌아가기</a>
+    </div>
+  </div>
+</div>
+
+<script>
+/* ================= 데이터 ================= */
+const CARDS = [
+ {
+  "id": 1,
+  "part": "오리엔테이션",
+  "title": "행정법 큰 그림 — 딱 한 장",
+  "hook": "행정이 국민에게 손을 대면, 어긋난 순간 '구제'라는 출구가 열린다.",
+  "blocks": [
+   {
+    "t": "flow",
+    "steps": [
+     "행정작용 (처분 · 입법 · 지도 · 강제)",
+     "하자 발생 (위법 / 부당)",
+     "구제 (심판 · 소송 · 배상 · 보상)"
+    ]
+   },
+   {
+    "t": "table",
+    "head": [
+     "구제수단",
+     "다루는 것",
+     "문(기간)",
+     "결과"
+    ],
+    "rows": [
+     [
+      "행정심판",
+      "위법 + 부당",
+      "90일 / 180일",
+      "취소·의무이행"
+     ],
+     [
+      "행정소송",
+      "위법만",
+      "90일 / 1년",
+      "취소·무효확인"
+     ],
+     [
+      "국가배상",
+      "위법 + 고의·과실",
+      "민법 3년",
+      "금전 배상"
+     ],
+     [
+      "손실보상",
+      "**적법**한 침해",
+      "개별법",
+      "정당한 보상"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "시험은 결국 **① 처분인가 → ② 하자가 있는가 → ③ 어디로 다툴 수 있는가**의 반복이다. 이 3단 질문만 붙잡고 있으면 낯선 지문도 같은 틀에서 풀린다."
+   }
+  ],
+  "trap": "행정심판은 **부당함까지** 보고, 행정소송은 **위법만** 본다. 손실보상은 국가배상법이 아니라 **헌법 제23조③ + 개별법**이 근거다.",
+  "quiz": {
+   "q": "행정소송에서는 처분이 '부당'한지도 심사할 수 있다.",
+   "a": false,
+   "why": "행정소송은 **위법**만 심사한다. 부당성까지 다투려면 행정심판이다."
+  },
+  "ref": "행정기본법 제2조, 행정심판법 제1조, 행정소송법 제1조"
+ },
+ {
+  "id": 2,
+  "part": "총칙 · 법원칙",
+  "title": "행정의 법 원칙 4대장",
+  "hook": "법에 없어도 행정을 묶는 '보이지 않는 족쇄' — 판례가 만든 원칙들.",
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "원칙",
+     "한 줄 뜻",
+     "시험 포인트"
+    ],
+    "rows": [
+     [
+      "신뢰보호",
+      "공적 견해표명을 믿은 국민 보호",
+      "견해표명 없으면 주장 불가(판례)"
+     ],
+     [
+      "비례",
+      "목적에 맞고 · 최소 침해 · 이익 균형",
+      "적합성→필요성→상당성 3단계"
+     ],
+     [
+      "자기구속",
+      "스스로 만든 기준을 계속 따라야",
+      "행정기본법에 **명문 없음**"
+     ],
+     [
+      "부당결부",
+      "상관없는 의무 붙이기 금지",
+      "행정기본법 제13조"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "신뢰보호 요건 5개: ① 행정청의 **공적 견해표명** ② 국민의 **정당한 신뢰** ③ 신뢰에 기한 **처리** ④ 그 신뢰에 반하는 처분으로 이익 침해 ⑤ **공익·제3자 이익과 비교형량**."
+   }
+  ],
+  "trap": "**자기구속의 원칙은 행정기본법에 조문이 없다.** 평등원칙·신의칙에서 나온 판례 법리다. 자기구속을 신뢰보호(제12조)와 묶어 '명문 규정'이라고 하는 선택지가 함정.",
+  "quiz": {
+   "q": "자기구속의 원칙은 행정기본법에 명문 조항으로 규정되어 있다.",
+   "a": false,
+   "why": "명문 규정은 **신뢰보호(제12조)·비례(제10조)·부당결부금지(제13조)** 등이다. 자기구속은 판례·학설상 원칙이다."
+  },
+  "ref": "행정기본법 제10조·제12조·제13조, 판례(신뢰보호 5요건)"
+ },
+ {
+  "id": 3,
+  "part": "총칙 · 법원칙",
+  "title": "법규명령 vs 행정규칙",
+  "hook": "법규명령은 '국민을 묶는 법', 행정규칙은 '공무원을 묶는 규칙' — 예외가 시험의 핵심.",
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "",
+     "법규명령",
+     "행정규칙"
+    ],
+    "rows": [
+     [
+      "대외 구속력",
+      "있음",
+      "원칙적으로 없음"
+     ],
+     [
+      "형식",
+      "법률의 위임 + 공포",
+      "훈령·예규·고시"
+     ],
+     [
+      "위반 효과",
+      "그 처분은 위법",
+      "원칙적으로 처분 위법 아님"
+     ],
+     [
+      "예외",
+      "—",
+      "법규명령형식·법령보충적이면 법규성"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "**법규명령형식의 행정규칙**: 형식은 행정규칙인데 내용이 국민의 권리의무에 관한 것 → 대외적 구속력 인정(판례)."
+   },
+   {
+    "t": "p",
+    "x": "**법령보충적 행정규칙**: 법령이 구체적 내용을 규칙에 위임 → 법규성 인정, 위반하면 위법."
+   }
+  ],
+  "trap": "행정기본법 제2조는 '법령'의 범위에 **훈령·예규·고시까지 포함**시켰다. 그래도 대외적 구속력이 생기는지는 **별개 문제**다.",
+  "quiz": {
+   "q": "법령보충적 행정규칙은 대외적 구속력이 인정된다.",
+   "a": true,
+   "why": "법령이 위임한 내용을 채우는 규칙이라 **법규성**이 인정된다. 위반한 처분은 위법이다."
+  },
+  "ref": "행정기본법 제2조제1호, 판례(법규명령형식·법령보충적 행정규칙)"
+ },
+ {
+  "id": 4,
+  "part": "행정작용 · 처분",
+  "title": "처분이란? + 기속행위 vs 재량행위",
+  "hook": "기속은 '정답이 정해진 문제', 재량은 '주관식' — 법원이 손댈 수 있는 범위가 다르다.",
+  "blocks": [
+   {
+    "t": "p",
+    "x": "**처분** = 행정청이 구체적 사실에 관하여 하는 법집행으로서 **공권력의 행사 또는 그 거부**와 이에 준하는 행정작용(행정기본법 제2조4호)."
+   },
+   {
+    "t": "table",
+    "head": [
+     "",
+     "기속행위",
+     "재량행위"
+    ],
+    "rows": [
+     [
+      "판단 여지",
+      "없음 (요건 충족 시 반드시)",
+      "있음 (선택)"
+     ],
+     [
+      "법원 심사",
+      "위법 여부",
+      "일탈·남용만"
+     ],
+     [
+      "판결",
+      "취소만 (대체 판결 X)",
+      "취소만"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "재량의 **일탈** = 법정 한계를 넘음 / **남용** = 비례·평등 위반, 사실오인, 이유 미제시, 부당결부."
+   }
+  ],
+  "trap": "재량권이 **0으로 수축**되면 법원은 기속행위처럼 판단한다(판례). '재량이니 법원이 못 건드린다'는 선택지는 틀리다.",
+  "quiz": {
+   "q": "법원은 재량행위에 대해서도 그 내용이 적절한지(당부)까지 심사할 수 있다.",
+   "a": false,
+   "why": "법원은 **일탈·남용**만 본다(행정소송법 제27조). 당부(적절성) 심사는 행정심판의 영역이다."
+  },
+  "ref": "행정기본법 제2조·제21조, 행정소송법 제27조"
+ },
+ {
+  "id": 5,
+  "part": "행정작용 · 처분",
+  "title": "수익적 vs 침익적, 부관 5종",
+  "hook": "받는 처분은 함부로 못 뺏고, 빼앗는 처분은 절차를 꼼꼼히 — 부담만 따로 싸울 수 있다.",
+  "blocks": [
+   {
+    "t": "p",
+    "x": "**수익적 처분**을 취소할 때는 당사자가 입을 불이익과 공익을 **비교형량**해야 한다(행정기본법 제18조②). **침익적 처분**은 사전통지·의견청취 절차가 엄격하다."
+   },
+   {
+    "t": "table",
+    "head": [
+     "부관",
+     "뜻",
+     "따로 싸울 수 있나"
+    ],
+    "rows": [
+     [
+      "조건",
+      "성취되면 효력 발생·소멸",
+      "X"
+     ],
+     [
+      "기한",
+      "효력의 시작·종료 시점",
+      "X"
+     ],
+     [
+      "부담",
+      "상대방에게 부과하는 의무",
+      "**O (판례)**"
+     ],
+     [
+      "철회권 유보",
+      "사정 생기면 철회하겠다",
+      "X"
+     ],
+     [
+      "법률효과 일부배제",
+      "일부 효력만 인정 (학설)",
+      "X"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "**기속행위에는 법률의 근거가 있을 때만** 부관을 붙일 수 있다(제17조②). 재량행위에는 원칙적으로 붙일 수 있다(①)."
+   }
+  ],
+  "trap": "부관 5종 중 **'부담'만 독립 쟁송** 가능. 나머지는 본 처분 취소로 다툰다. '법률효과의 일부배제'는 법문에 없는 **학설상 유형**이다.",
+  "quiz": {
+   "q": "부관 중 부담은 그것만 따로 행정소송으로 다툴 수 있다.",
+   "a": true,
+   "why": "부담은 독립한 처분으로 보아 **쟁송 가능**하다(판례). 조건·기한 등은 본 처분을 통해 다툰다."
+  },
+  "ref": "행정기본법 제17조·제18조②, 판례(부담의 독립 쟁송성)"
+ },
+ {
+  "id": 6,
+  "part": "행정작용 · 처분",
+  "title": "행정행위의 효력 4가지",
+  "hook": "처분이 나면 '일단 유효'로 통하고, 시간이 지나면 '더 이상 못 싸운다'.",
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "효력",
+     "내용",
+     "키워드"
+    ],
+    "rows": [
+     [
+      "구속력",
+      "국민·행정청을 처분 내용에 묶음",
+      "구성요건적 효력"
+     ],
+     [
+      "공정력",
+      "취소·철회 전까지 유효로 통용",
+      "**적법 추정 아님**"
+     ],
+     [
+      "존속력",
+      "불가쟁력 + 불가변력",
+      "기간 경과·변경 제한"
+     ],
+     [
+      "강제력",
+      "이행 확보(대집행·강제징수)",
+      "자력집행력"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "행정기본법 제15조: 처분은 권한 있는 기관이 취소·철회하거나 기간이 지나기 전까지 **유효한 것으로 통용**된다. 다만 **무효인 처분은 처음부터 효력이 없다**."
+   }
+  ],
+  "trap": "공정력 ≠ **적법성 추정**. 공정력은 '일단 유효로 통용'되는 것이고, 적법성 추정은 별개다(적법성은 행정청이 입증해야 한다). 무효 처분에는 공정력이 생기지 않는다(행정기본법 제15조 단서).",
+  "quiz": {
+   "q": "공정력이란 처분이 적법하다고 추정되는 효력이다.",
+   "a": false,
+   "why": "공정력은 **유효한 것으로 통용**되는 효력이다. 적법성 추정은 별개의 개념이고, 행정청이 적법성을 입증해야 한다."
+  },
+  "ref": "행정기본법 제15조"
+ },
+ {
+  "id": 7,
+  "part": "행정작용 · 처분",
+  "title": "무효 vs 취소 — 중대명백설",
+  "hook": "하자가 '중대'하고 '명백'해야 처음부터 없는 처분 — 둘 중 하나만 크면 취소 사유.",
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "",
+     "무효",
+     "취소"
+    ],
+    "rows": [
+     [
+      "판단 기준",
+      "중대 + **명백**",
+      "그 밖의 위법"
+     ],
+     [
+      "제소기간",
+      "없음 (무효확인)",
+      "90일 / 1년"
+     ],
+     [
+      "불가쟁력",
+      "생기지 않음",
+      "기간 지나면 다툼 불가"
+     ],
+     [
+      "치유·전환",
+      "불가",
+      "가능"
+     ],
+     [
+      "승계",
+      "불가",
+      "가능"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "권한 없는 자의 처분, 절대적 무효사유 등 **중대한 하자**라도, 외관상 명백하지 않으면 **취소 사유**에 그친다."
+   }
+  ],
+  "trap": "**'중대'와 '명백' 둘 다** 필요하다. 중대하기만 하면 당연무효라고 하는 선택지가 대표 함정. 중대명백설은 **판례**이지 법문이 아니다.",
+  "quiz": {
+   "q": "하자가 중대하면 명백하지 않아도 당연무효다.",
+   "a": false,
+   "why": "중대성과 명백성을 **모두** 갖춰야 무효다. 명백하지 않으면 취소 사유다."
+  },
+  "ref": "판례(중대명백설), 행정소송법 제19조·제35조"
+ },
+ {
+  "id": 8,
+  "part": "행정작용 · 처분",
+  "title": "직권취소 vs 철회",
+  "hook": "위법한 처분은 '처음부터 없던 일로'(취소), 적법한 처분은 '앞으로 그만'(철회).",
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "",
+     "취소",
+     "철회"
+    ],
+    "rows": [
+     [
+      "대상",
+      "위법·부당한 처분",
+      "**적법**한 처분"
+     ],
+     [
+      "효과",
+      "원칙 소급 (정당한 사유 시 장래)",
+      "장래"
+     ],
+     [
+      "근거",
+      "행정기본법 제18조",
+      "제19조"
+     ],
+     [
+      "제한",
+      "수익적 처분은 이익 형량(②)",
+      "공익 형량(②)"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "철회 사유 3가지: ① **법률이 정한 철회 사유** ② 법령 변경·사정변경으로 존속 필요 없음 ③ **중대한 공익**을 위한 필요(제19조①)."
+   }
+  ],
+  "trap": "**'5년 제척기간'은 제재처분에만** 적용된다(제23조). 모든 처분의 직권취소가 5년이면 못 한다는 선택지는 함정이다. 일반 처분 취소에는 법정 제척기간이 없다.",
+  "quiz": {
+   "q": "행정기본법상 모든 처분의 직권취소는 5년이 지나면 할 수 없다.",
+   "a": false,
+   "why": "5년 제척기간은 **제재처분**(인허가 정지·취소 등)에 대한 규정이다(제23조). 일반 처분의 취소에는 그런 법정 기간이 없다."
+  },
+  "ref": "행정기본법 제18조·제19조·제23조"
+ },
+ {
+  "id": 9,
+  "part": "행정작용 · 처분",
+  "title": "행정기본법 숫자 도장깨기",
+  "hook": "2023년 시행 이후 시험은 '행정기본법 숫자'에서 갈린다 — 숫자만 잡고 바로 OX.",
+  "blocks": [
+   {
+    "t": "chips",
+    "items": [
+     [
+      "5년",
+      "제재처분 제척기간 (제23조)"
+     ],
+     [
+      "30일",
+      "이의신청 (제36조①)"
+     ],
+     [
+      "14일 + 10일",
+      "이의신청 결과 통지 (제36조②)"
+     ],
+     [
+      "90일",
+      "이의신청 뒤 심판·소송 (제36조④)"
+     ],
+     [
+      "60일 · 5년",
+      "처분 재심사 신청 (제37조③)"
+     ],
+     [
+      "90 · 180일",
+      "재심사 결과 통지 (제37조④)"
+     ],
+     [
+      "1년 · 2년",
+      "재결·판결 뒤 새 제재처분 (제23조③)"
+     ],
+     [
+      "20일",
+      "인허가의제 협의 회신 (제24조④)"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "**신설 제도**: 자동적 처분(제20조), 이의신청(제36조), 처분의 재심사(제37조), 인허가의제 기준(제24조), 공법상 계약(제27조)."
+   }
+  ],
+  "trap": "**자동적 처분은 재량행위에 쓸 수 없다**(제20조 단서). 재심사는 **제재처분·행정상 강제에 적용되지 않고**, 확정판결이 있으면 신청 불가. '유지' 결정은 다시 불복할 수 없다(제37조⑤).",
+  "quiz": {
+   "q": "자동적 처분은 재량행위에도 할 수 있다.",
+   "a": false,
+   "why": "완전 자동화 시스템으로 하는 처분은 **재량이 없는 경우**에만 가능하다(행정기본법 제20조 단서)."
+  },
+  "ref": "행정기본법 제20조·제23조·제24조·제36조·제37조"
+ },
+ {
+  "id": 10,
+  "part": "절차 · 정보공개",
+  "title": "행정절차법 3종 세트",
+  "hook": "빼앗기 전에 '말할 기회'를 주고, 끝나면 '왜 그랬는지'를 적어 준다.",
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "절차",
+     "언제",
+     "핵심 숫자"
+    ],
+    "rows": [
+     [
+      "사전통지",
+      "의무 부과·권익 제한 처분",
+      "의견제출기한 **10일 이상**"
+     ],
+     [
+      "청문 통지",
+      "청문을 열 때",
+      "시작 **10일 전**까지"
+     ],
+     [
+      "의견청취",
+      "청문 · 공청회 · 의견제출",
+      "인허가 취소 등은 청문"
+     ],
+     [
+      "이유제시",
+      "처분할 때",
+      "예외 3가지"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "사전통지 생략 3사유: ① **긴급** ② 자격 없음이 **재판 등으로 객관적 증명** ③ 성질상 의견청취가 현저히 곤란·불필요(제21조④)."
+   }
+  ],
+  "trap": "사전통지를 생략해도 처분할 때 **생략 사유는 알려야** 한다(제21조⑥). 이유제시 예외 중 '단순·반복·경미'와 '긴급'은 **사후에 요청하면** 제시해야 한다(제23조②).",
+  "quiz": {
+   "q": "청문을 할 때는 청문이 시작되는 날부터 10일 전까지 통지해야 한다.",
+   "a": true,
+   "why": "행정절차법 제21조②가 **10일 전** 통지를 요구한다. 의견제출기한은 10일 이상(③)이다."
+  },
+  "ref": "행정절차법 제21조·제22조·제23조·제26조"
+ },
+ {
+  "id": 11,
+  "part": "절차 · 정보공개",
+  "title": "행정지도 & 신고",
+  "hook": "행정지도는 '부탁'이라 거절할 수 있고, 신고는 '알리면 끝'이 원칙이다.",
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "",
+     "행정지도",
+     "신고"
+    ],
+    "rows": [
+     [
+      "성질",
+      "사실행위 (원칙적으로 처분 아님)",
+      "통지"
+     ],
+     [
+      "원칙",
+      "임의성·최소한 (제48조)",
+      "자체완성적 → 접수로 효력"
+     ],
+     [
+      "예외",
+      "—",
+      "수리를 요하면 수리해야 효력"
+     ],
+     [
+      "불이익",
+      "불응 이유로 불이익 금지(②)",
+      "—"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "**수리를 요하는 신고**는 법률에 '수리가 필요하다'고 **명시**된 경우다(행정기본법 제34조). 그 외에는 신고서가 요건을 갖추면 **접수로 효력**이 생긴다."
+   }
+  ],
+  "trap": "'수리'가 **행정기관 내부 업무처리 절차**로 규정된 경우는 수리를 요하는 신고가 아니다(제34조 괄호). 행정지도에 불응했다고 인허가를 거부하면 위법이다.",
+  "quiz": {
+   "q": "행정기관은 행정지도에 따르지 않았다는 이유로 불이익한 조치를 할 수 있다.",
+   "a": false,
+   "why": "행정절차법 제48조②가 **금지**한다. 행정지도는 원칙적으로 임의적 사실행위다."
+  },
+  "ref": "행정절차법 제40조·제48조~제50조, 행정기본법 제34조"
+ },
+ {
+  "id": 12,
+  "part": "절차 · 정보공개",
+  "title": "정보공개법 — 10일, 그다음 10일",
+  "hook": "청구하면 10일 안에 답하고, 늦어지면 10일만 더 — 비밀 부분만 가리고 나머지는 공개.",
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "쟁점",
+     "내용"
+    ],
+    "rows": [
+     [
+      "청구권자",
+      "모든 국민 (제5조)"
+     ],
+     [
+      "결정기간",
+      "10일 + 10일 연장 (제11조)"
+     ],
+     [
+      "부분공개",
+      "분리 가능하면 나머지 공개 (제14조)"
+     ],
+     [
+      "이의신청",
+      "통지일 또는 청구 후 20일 경과일부터 30일 (제18조①)"
+     ],
+     [
+      "이의신청 결정",
+      "7일 + 7일 연장 (제18조③)"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "이의신청은 **임의 절차**다. 거치지 않고 바로 행정심판·행정소송을 제기할 수 있다(제19조②·제20조)."
+   }
+  ],
+  "trap": "비공개 대상 개인정보라도 **직무를 수행한 공무원의 성명·직위**는 공개 대상(제9조①6호 라목). 제3자의 비공개 요청은 통지받은 날부터 **3일**이다(제21조①).",
+  "quiz": {
+   "q": "정보공개 여부는 원칙적으로 청구를 받은 날부터 10일 이내에 결정한다.",
+   "a": true,
+   "why": "제11조①. 부득이한 사유가 있으면 **10일 범위에서 한 번** 연장할 수 있다(②)."
+  },
+  "ref": "공공기관의 정보공개에 관한 법률 제5조·제11조·제14조·제18조"
+ },
+ {
+  "id": 13,
+  "part": "강제 · 과태료 · 조사",
+  "title": "행정상 강제 4형제",
+  "hook": "대신 해주고 돈 받기(대집행), 돈으로 찌르기(이행강제금), 손으로 하기(직접강제), 재산 떼기(강제징수).",
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "수단",
+     "대상 의무",
+     "방식"
+    ],
+    "rows": [
+     [
+      "대집행",
+      "**대체적 작위**",
+      "대신 이행 + 비용 징수"
+     ],
+     [
+      "이행강제금",
+      "부작위·비대체적",
+      "금전 부과, 반복 가능"
+     ],
+     [
+      "직접강제",
+      "비대체적",
+      "실력으로 같은 상태 실현"
+     ],
+     [
+      "강제징수",
+      "**금전급부**",
+      "재산 압류·매각"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "**즉시강제**는 급박한 장해를 곧바로 제거하는 별도 수단이다(행정기본법 제30조①5호). '4형제'와 구별해 외운다."
+   }
+  ],
+  "trap": "대집행은 **다른 수단으로는 이행 확보가 곤란**할 때만. 이행강제금은 의무를 이행하면 **새 부과는 중지**되지만 **이미 부과한 것은 징수**한다(제31조⑤).",
+  "quiz": {
+   "q": "이행강제금은 의무자가 이행하면 이미 부과한 것도 징수하지 않는다.",
+   "a": false,
+   "why": "새로운 부과만 즉시 중지되고, **이미 부과한 이행강제금은 징수**한다(행정기본법 제31조⑤)."
+  },
+  "ref": "행정기본법 제30조·제31조·제32조·제33조"
+ },
+ {
+  "id": 14,
+  "part": "강제 · 과태료 · 조사",
+  "title": "과태료 — 질서위반행위규제법",
+  "hook": "과태료는 벌이 아니라 '질서 요금' — 그래도 고의·과실은 필요하고, 5년 지나면 못 문다.",
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "쟁점",
+     "내용"
+    ],
+    "rows": [
+     [
+      "성립",
+      "고의 또는 과실 필요 (제7조)"
+     ],
+     [
+      "책임연령",
+      "14세 미만 X (제9조)"
+     ],
+     [
+      "사전통지",
+      "10일 이상 의견제출 (제16조)"
+     ],
+     [
+      "자진납부",
+      "20% 범위 내 감경 (영 제5조)"
+     ],
+     [
+      "제척기간",
+      "위반행위 종료일부터 5년 (제19조)"
+     ],
+     [
+      "이의제기",
+      "통지 받은 날부터 60일 (제20조①)"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "이의제기가 있으면 과태료 부과처분은 **효력을 잃고**(제20조②), 행정청이 **14일 내** 법원에 통보해 **과태료 재판(비송)**으로 넘어간다."
+   }
+  ],
+  "trap": "이의제기 기간은 30일이 아니라 **60일**. 자진납부 감경은 '20% 범위 내'이지 **무조건 20%가 아니다**. 과태료는 형벌이 아니므로 죄형법정주의 대신 **질서위반행위 법정주의**가 적용된다.",
+  "quiz": {
+   "q": "과태료에 불복하는 이의제기는 통지를 받은 날부터 30일 이내에 해야 한다.",
+   "a": false,
+   "why": "**60일**이다(제20조①). 30일은 정보공개 이의신청 기간이라 헷갈리기 쉽다."
+  },
+  "ref": "질서위반행위규제법 제7조·제16조·제18조·제19조·제20조, 같은 법 시행령 제5조"
+ },
+ {
+  "id": 15,
+  "part": "강제 · 과태료 · 조사",
+  "title": "행정조사기본법 — 7일 전, 중복 금지",
+  "hook": "조사는 '법령 근거 + 미리 알리기'가 기본, 같은 일로 두 번 괴롭히면 안 된다.",
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "쟁점",
+     "내용"
+    ],
+    "rows": [
+     [
+      "근거",
+      "법령등에 규정 필요 (제5조)"
+     ],
+     [
+      "자발적 협조",
+      "거부 가능 (제5조 단서·제20조)"
+     ],
+     [
+      "중복조사",
+      "동일 사안·동일 대상 재조사 금지 (제15조)"
+     ],
+     [
+      "사전통지",
+      "조사개시 **7일 전** (제17조)"
+     ],
+     [
+      "현장조사",
+      "해 뜨기 전·진 뒤 금지 (제11조②)"
+     ],
+     [
+      "결과통지",
+      "확정일부터 7일 내 (제24조)"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "중복조사 금지의 예외: 이미 조사한 대상에 대해 **위법행위를 의심할 새로운 증거**를 확보한 경우(제15조① 단서)."
+   }
+  ],
+  "trap": "7일은 **조사개시 7일 전** — 행정절차법 사전통지(10일)와 다른 숫자다. 사전통지 예외는 **증거인멸 우려·지정통계·자발적 협조**(제17조① 단서).",
+  "quiz": {
+   "q": "자발적인 협조로 하는 행정조사는 조사대상자가 문서·전화·구두로 거부할 수 있다.",
+   "a": true,
+   "why": "제20조①. 응답하지 않으면 **거부한 것으로 본다**(②)."
+  },
+  "ref": "행정조사기본법 제4조·제5조·제11조·제15조·제17조·제20조"
+ },
+ {
+  "id": 16,
+  "part": "구제 · 심판과 소송",
+  "title": "행정심판 vs 행정소송 한눈 비교",
+  "hook": "심판은 '행정이 자기 일을 다시 보는 것', 소송은 '법원이 보는 것' — 숫자가 하나씩 다르다.",
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "",
+     "행정심판",
+     "행정소송"
+    ],
+    "rows": [
+     [
+      "기관",
+      "행정심판위원회",
+      "법원"
+     ],
+     [
+      "심사 범위",
+      "위법 + **부당**",
+      "**위법만**"
+     ],
+     [
+      "기간",
+      "90일 / 180일",
+      "90일 / 1년"
+     ],
+     [
+      "전치",
+      "임의적 원칙 (필요적 예외)",
+      "—"
+     ],
+     [
+      "집행정지",
+      "**중대한** 손해",
+      "**회복하기 어려운** 손해"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "필요적 전치: 법률이 '재결을 거쳐야 소송 제기 가능'이라고 정한 경우(행정소송법 제18조① 단서). 그때도 **60일** 지나도 재결이 없으면 바로 소송할 수 있다(②)."
+   }
+  ],
+  "trap": "**무효등확인심판·부작위 의무이행심판**에는 청구기간 규정이 적용되지 않는다(심판법 제27조⑦). 소송의 1년은 '정당한 사유'가 있으면 예외(소송법 제20조②).",
+  "quiz": {
+   "q": "행정심판은 처분이 있은 날부터 180일이 지나면 원칙적으로 청구할 수 없다.",
+   "a": true,
+   "why": "제27조③. 다만 **정당한 사유**가 있으면 예외다. 안 날부터는 90일(①)이다."
+  },
+  "ref": "행정심판법 제27조·제30조, 행정소송법 제18조·제20조·제23조"
+ },
+ {
+  "id": 17,
+  "part": "구제 · 심판과 소송",
+  "title": "취소소송 3대 요건 + 피고",
+  "hook": "누가(원고) 무엇을(대상) 언제까지(기간) — 그리고 누구를 상대로(피고).",
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "요건",
+     "내용",
+     "조문"
+    ],
+    "rows": [
+     [
+      "대상적격",
+      "처분등 (재결 포함), 부작위는 별도",
+      "제19조"
+     ],
+     [
+      "원고적격",
+      "취소를 구할 **법률상 이익**",
+      "제12조"
+     ],
+     [
+      "협의의 소익",
+      "효력이 소멸해도 회복되는 이익",
+      "제12조 후단"
+     ],
+     [
+      "피고적격",
+      "처분청 / 승계 시 승계청",
+      "제13조"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "대상적격이 없는 것: **부작위**(부작위위법확인소송), 행정입법, 공법상 계약, 사실행위 — 판례가 개별적으로 처분성을 판단한다."
+   }
+  ],
+  "trap": "재결취소소송은 **재결 자체의 고유 위법**만 다툰다(제19조 단서). 원고적격은 '법률상 이익' — 사실상·경제적 이익만으로는 부족하다.",
+  "quiz": {
+   "q": "취소소송의 피고는 원칙적으로 그 처분을 행한 행정청이다.",
+   "a": true,
+   "why": "제13조①. 처분 후 권한이 승계되면 **승계한 행정청**이 피고가 된다."
+  },
+  "ref": "행정소송법 제12조·제13조·제19조"
+ },
+ {
+  "id": 18,
+  "part": "구제 · 심판과 소송",
+  "title": "집행정지 & 사정판결",
+  "hook": "이겨도 처분은 계속된다 — 그래서 '멈춰 달라'가 집행정지, '이겼지만 못 취소'가 사정판결.",
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "",
+     "집행정지 (제23조)",
+     "사정판결 (제28조)"
+    ],
+    "rows": [
+     [
+      "요건",
+      "회복하기 어려운 손해 + 긴급한 필요",
+      "위법하지만 취소가 현저히 공공복리에 부적합"
+     ],
+     [
+      "소극 요건",
+      "공공복리 중대 영향 시 불허",
+      "—"
+     ],
+     [
+      "시점",
+      "본안 계속 중",
+      "본안 판결"
+     ],
+     [
+      "결과",
+      "효력·집행 정지",
+      "청구 **기각** + 주문에 위법 명시"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "집행정지는 **이유 소명**이 필요하고(④), 효력정지는 집행·절차 정지만으로 목적을 달성할 수 있으면 허용되지 않는다(② 단서)."
+   }
+  ],
+  "trap": "사정판결로 기각되면 소송비용은 **피고(국가·공공단체) 부담**(제32조). 사정판결은 '각하'가 아니라 **'기각'**이다.",
+  "quiz": {
+   "q": "사정판결로 청구가 기각되면 소송비용은 원고가 부담한다.",
+   "a": false,
+   "why": "제32조가 **피고 부담**으로 정한다. 위법한 처분을 한 쪽이 비용을 진다."
+  },
+  "ref": "행정소송법 제23조·제28조·제32조"
+ },
+ {
+  "id": 19,
+  "part": "구제 · 심판과 소송",
+  "title": "판결의 효력 3가지",
+  "hook": "취소되면 '없던 일'(형성력), 행정청은 '다시는 못 그렇게'(기속력), 같은 소송은 '끝'(기판력).",
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "효력",
+     "내용",
+     "근거"
+    ],
+    "rows": [
+     [
+      "형성력",
+      "확정판결로 처분 효력 소멸, **제3자에게도** 효력",
+      "제29조①"
+     ],
+     [
+      "기속력",
+      "당사자 행정청 + **관계행정청** 기속",
+      "제30조①"
+     ],
+     [
+      "재처분 의무",
+      "거부처분 취소 시 다시 처분",
+      "제30조②"
+     ],
+     [
+      "간접강제",
+      "재처분 안 하면 배상 명령",
+      "제34조"
+     ],
+     [
+      "기판력",
+      "같은 사안 재소송 금지",
+      "학설·판례"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "취소판결의 효력은 **소급**된다. 다만 형성력은 판결 확정 시 발생하고, 제3자에게도 미친다."
+   }
+  ],
+  "trap": "기속력은 판결 '주문'이 아니라 **'취지'**에 따른다. 간접강제는 **거부처분 취소판결**의 재처분 의무를 이행하지 않을 때만 나온다.",
+  "quiz": {
+   "q": "취소판결의 기속력은 그 사건의 당사자인 행정청만 구속한다.",
+   "a": false,
+   "why": "**관계 행정청**도 기속된다(제30조①)."
+  },
+  "ref": "행정소송법 제29조·제30조·제34조"
+ },
+ {
+  "id": 20,
+  "part": "배상 · 보상",
+  "title": "국가배상 & 손실보상",
+  "hook": "위법하면 '배상', 적법해도 손해를 냈으면 '보상' — 요건도 근거 법률도 다르다.",
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "",
+     "국가배상 (제2조)",
+     "영조물 (제5조)",
+     "손실보상"
+    ],
+    "rows": [
+     [
+      "요건",
+      "공무원 직무·고의/과실·위법",
+      "설치·관리 **하자**",
+      "**적법**한 공용침해"
+     ],
+     [
+      "성질",
+      "과실책임",
+      "**무과실책임**",
+      "보상"
+     ],
+     [
+      "근거",
+      "국가배상법",
+      "국가배상법",
+      "헌법 제23조③ + 개별법"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "**경과실**만 있는 공무원은 개인 책임이 없다 → 국가만 배상한다. 국가의 구상은 **공무원의 고의·중과실**일 때(제2조②), 영조물은 **책임질 자가 따로 있을 때**(제5조②) 가능하다."
+   }
+  ],
+  "trap": "손실보상은 **국가배상법이 아니라** 헌법 제23조③과 개별법(공익사업법 등)이 근거다. 2025년 개정으로 전사·순직 군인 등의 **유족 위자료** 청구가 가능해졌다(제2조③).",
+  "quiz": {
+   "q": "영조물의 설치·관리 하자로 인한 배상책임에는 공무원의 고의·과실이 필요하다.",
+   "a": false,
+   "why": "영조물 책임은 **무과실책임**이다(제5조). 하자와 손해의 인과관계만 있으면 된다."
+  },
+  "ref": "국가배상법 제2조·제5조, 헌법 제23조③"
+ }
+];
+const LOCK = { enabled:true, hash:"5b2d6b98" };
+
+/* ================= 유틸 ================= */
+const $ = (id) => document.getElementById(id);
+const track = $("track"), stage = $("stage");
+const N = CARDS.length;
+let idx = 0;
+const state = { answers: {} };
+
+function esc(s){
+  return String(s == null ? "" : s)
+    .replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")
+    .replace(/"/g,"&quot;");
+}
+function bold(s){
+  return esc(s).replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>");
+}
+
+/* ================= 카드 렌더 ================= */
+function blockHTML(b){
+  if (b.t === "p")    return '<p class="p">' + bold(b.x) + '</p>';
+  if (b.t === "flow") return '<div class="flow">' + b.steps.map((s,i) =>
+      (i ? '<div class="farrow">↓</div>' : '') +
+      '<div class="fstep"><span class="fn">' + (i+1) + '</span><span>' + bold(s) + '</span></div>'
+    ).join("") + '</div>';
+  if (b.t === "list") return '<ul class="list">' + b.items.map(x => '<li>' + bold(x) + '</li>').join("") + '</ul>';
+  if (b.t === "chips") return '<div class="chips">' + b.items.map(([k,v]) =>
+      '<div class="chip"><b>' + esc(k) + '</b><span>' + esc(v) + '</span></div>').join("") + '</div>';
+  if (b.t === "table"){
+    const head = b.head && b.head.length
+      ? '<thead><tr>' + b.head.map(h => '<th>' + esc(h) + '</th>').join("") + '</tr></thead>' : '';
+    const rows = b.rows.map(r =>
+      '<tr><th scope="row">' + bold(r[0]) + '</th>' +
+      r.slice(1).map(c => '<td>' + bold(c) + '</td>').join("") + '</tr>').join("");
+    return '<div class="tbl-wrap"><table class="tbl">' + head + '<tbody>' + rows + '</tbody></table></div>';
+  }
+  return "";
+}
+
+function cardHTML(c, i){
+  const isFirst = i === 0;
+  return '<section class="card" data-i="' + i + '" aria-roledescription="카드" aria-label="' + esc(c.title) + '">' +
+    '<div class="card-inner">' +
+      '<span class="part">' + esc(c.part) + '<span class="no">#' + (i+1) + '</span></span>' +
+      '<h2>' + esc(c.title) + '</h2>' +
+      '<div class="hook">' + esc(c.hook) + '</div>' +
+      '<div class="body">' + (c.blocks || []).map(blockHTML).join("") + '</div>' +
+      '<div class="trap"><span class="lbl">함정 주의</span>' + bold(c.trap) + '</div>' +
+      '<div class="quiz" data-answer="' + (c.quiz.a ? "1" : "0") + '">' +
+        '<div class="qhead">OX 퀴즈 · 눌러서 바로 확인</div>' +
+        '<div class="qtext">' + esc(c.quiz.q) + '</div>' +
+        '<div class="ox">' +
+          '<button class="oxbtn o" data-ox="1">O <small>맞다</small></button>' +
+          '<button class="oxbtn x" data-ox="0">X <small>아니다</small></button>' +
+        '</div>' +
+        '<div class="verdict">' +
+          '<div class="vhead"></div>' +
+          '<div class="why"></div>' +
+        '</div>' +
+      '</div>' +
+      (c.ref ? '<div class="ref">근거 · ' + esc(c.ref) + '</div>' : '') +
+    '</div>' +
+  '</section>';
+}
+
+function render(){
+  track.innerHTML = CARDS.map(cardHTML).join("");
+  buildTOC();
+  restoreAnswers();
+  updateScore();
+}
+
+/* ================= 이동 ================= */
+function go(n, opts){
+  const o = opts || {};
+  n = Math.max(0, Math.min(N - 1, n));
+  const changed = n !== idx;
+  idx = n;
+  track.style.transform = "translate3d(" + (-idx * 100) + "%,0,0)";
+  const card = track.querySelector('.card[data-i="' + idx + '"]');
+  if (card && (changed || o.reset)) card.scrollTop = 0;
+
+  $("curNo").textContent = idx + 1;
+  $("nowTitle").textContent = CARDS[idx].title;
+  $("bar").style.width = ((idx + 1) / N * 100) + "%";
+  $("prevBtn").disabled = idx === 0;
+  $("nextBtn").textContent = idx === N - 1 ? "처음으로 ↻" : "다음 →";
+
+  document.querySelectorAll(".toc-item").forEach((el, i) => {
+    el.classList.toggle("cur", i === idx);
+    if (i === idx) el.setAttribute("aria-current", "true"); else el.removeAttribute("aria-current");
+  });
+  try { localStorage.setItem("alc_pos", String(idx)); } catch(e){}
+  try { history.replaceState(null, "", "#" + (idx + 1)); } catch(e){}
+}
+const next = () => { if (idx === N - 1) go(0); else go(idx + 1); };
+const prev = () => go(idx - 1);
+
+/* ================= 퀴즈 ================= */
+function showAnswer(card, pick){
+  if (card.classList.contains("done")) return;
+  const right = (card.dataset.answer === "1") === (pick === 1);
+  card.classList.add("done", right ? "right" : "wrong");
+  const ok = card.querySelector(".oxbtn.o"), no = card.querySelector(".oxbtn.x");
+  ok.disabled = true; no.disabled = true;
+  (pick === 1 ? ok : no).classList.add("picked");
+  const c = CARDS[Number(card.dataset.i)];
+  card.querySelector(".vhead").textContent = right ? "정답입니다 🎉" : "아쉬워요 — 정답은 " + (c.quiz.a ? "O" : "X");
+  card.querySelector(".why").innerHTML = bold(c.quiz.why);
+  state.answers[c.id] = right ? 1 : 0;
+  try { localStorage.setItem("alc_ox", JSON.stringify(state.answers)); } catch(e){}
+  updateScore();
+  const item = document.querySelectorAll(".toc-item")[Number(card.dataset.i)];
+  if (item) item.querySelector(".td").classList.add("on");
+  if (navigator.vibrate) { try { navigator.vibrate(right ? 12 : [8,40,8]); } catch(e){} }
+}
+function restoreAnswers(){
+  try {
+    const saved = JSON.parse(localStorage.getItem("alc_ox") || "{}");
+    Object.keys(saved).forEach(k => { state.answers[k] = saved[k]; });
+  } catch(e){}
+  CARDS.forEach((c, i) => {
+    if (!(c.id in state.answers)) return;
+    const card = track.querySelector('.card[data-i="' + i + '"]');
+    if (!card) return;
+    const right = state.answers[c.id] === 1;
+    card.classList.add("done", right ? "right" : "wrong");
+    card.querySelectorAll(".oxbtn").forEach(b => b.disabled = true);
+    card.querySelector(".vhead").textContent = right ? "정답입니다 🎉" : "아쉬워요 — 정답은 " + (c.quiz.a ? "O" : "X");
+    card.querySelector(".why").innerHTML = bold(c.quiz.why);
+    const picked = card.querySelector('.oxbtn[data-ox="' + (c.quiz.a ? 1 : 0) + '"]');
+    if (right && picked) picked.classList.add("picked");
+  });
+}
+function updateScore(){
+  const done = CARDS.filter(c => c.id in state.answers).length;
+  const right = CARDS.filter(c => state.answers[c.id] === 1).length;
+  const el = $("score");
+  if (el) el.textContent = "푼 카드 " + done + "/" + CARDS.length + (done ? " · 정답 " + right : "");
+}
+
+/* ================= 목차 ================= */
+function buildTOC(){
+  let html = "", lastPart = null;
+  CARDS.forEach((c, i) => {
+    if (c.part !== lastPart){
+      html += '<div class="grp">' + esc(c.part) + '</div>';
+      lastPart = c.part;
+    }
+    html += '<button class="toc-item" data-goto="' + i + '">' +
+              '<span class="tn">' + (i+1) + '</span>' +
+              '<span class="tt">' + esc(c.title) + '</span>' +
+              '<span class="td"></span>' +
+            '</button>';
+  });
+  $("toc").innerHTML = html;
+}
+
+/* ================= 테마 ================= */
+function applyTheme(t){
+  document.documentElement.setAttribute("data-theme", t);
+  $("themeBtn").textContent = t === "dark" ? "☀️" : "🌙";
+  $("themeBtn").setAttribute("aria-label", t === "dark" ? "라이트 모드로 전환" : "다크 모드로 전환");
+  const m = $("metaTheme");
+  if (m) m.setAttribute("content", t === "dark" ? "#0d1016" : "#f2f3f7");
+  try { localStorage.setItem("alc_theme", t); } catch(e){}
+}
+function initTheme(){
+  let t = null;
+  try { t = localStorage.getItem("alc_theme"); } catch(e){}
+  if (!t) t = (window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches) ? "dark" : "light";
+  applyTheme(t);
+}
+
+/* ================= 서랍 ================= */
+function openDrawer(v){
+  document.body.classList.toggle("drawer-open", v);
+  $("tocBtn").setAttribute("aria-expanded", v ? "true" : "false");
+}
+
+/* ================= 스와이프 ================= */
+let drag = null;
+function onDown(e){
+  if (e.target.closest("button, a, input")) return;
+  if (e.pointerType === "mouse" && e.button !== 0) return;
+  drag = { x:e.clientX, y:e.clientY, t:Date.now(), dx:0, axis:null, id:e.pointerId };
+  try { stage.setPointerCapture(e.pointerId); } catch (err) {}
+  track.style.transition = "none";
+}
+function onMove(e){
+  if (!drag || e.pointerId !== drag.id) return;
+  const dx = e.clientX - drag.x, dy = e.clientY - drag.y;
+  if (!drag.axis){
+    if (Math.abs(dx) < 6 && Math.abs(dy) < 6) return;
+    drag.axis = Math.abs(dx) > Math.abs(dy) * 1.15 ? "x" : "y";
+    if (drag.axis === "y"){ endDrag(false); return; }
+  }
+  if (drag.axis !== "x") return;
+  drag.dx = dx;
+  let d = dx;
+  if ((idx === 0 && dx > 0) || (idx === N - 1 && dx < 0)) d = dx * 0.3;
+  track.style.transform = "translate3d(calc(" + (-idx * 100) + "% + " + d + "px),0,0)";
+}
+function endDrag(commit, e){
+  if (!drag) return;
+  const dx = drag.dx, dt = Date.now() - drag.t;
+  const v = Math.abs(dx) / Math.max(dt, 1);
+  const width = stage.clientWidth || 360;
+  const threshold = Math.min(90, width * 0.18);
+  track.style.transition = "";
+  const moved = drag.axis === "x";
+  drag = null;
+  if (!moved) { go(idx); return; }
+  if (commit === false) { go(idx); return; }
+  if (dx <= -threshold || (v > 0.55 && dx < -24)) next();
+  else if (dx >= threshold || (v > 0.55 && dx > 24)) prev();
+  else go(idx);
+}
+
+/* ================= 초기화 ================= */
+function boot(){
+  initTheme();
+  render();
+  let start = 0;
+  const h = parseInt((location.hash || "").replace("#",""), 10);
+  try {
+    const saved = parseInt(localStorage.getItem("alc_pos") || "0", 10);
+    start = (h > 0 && h <= N) ? h - 1 : (isNaN(saved) ? 0 : saved);
+  } catch(e){ start = (h > 0 && h <= N) ? h - 1 : 0; }
+  go(Math.max(0, Math.min(N - 1, start)), { reset:true });
+
+  $("nextBtn").addEventListener("click", next);
+  $("prevBtn").addEventListener("click", prev);
+  $("tocBtn").addEventListener("click", () => openDrawer(true));
+  $("closeBtn").addEventListener("click", () => openDrawer(false));
+  $("scrim").addEventListener("click", () => openDrawer(false));
+  $("themeBtn").addEventListener("click", () =>
+    applyTheme(document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark"));
+  $("toc").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-goto]");
+    if (!b) return;
+    go(Number(b.dataset.goto));
+    openDrawer(false);
+  });
+  $("resetBtn").addEventListener("click", () => {
+    state.answers = {};
+    try { localStorage.removeItem("alc_ox"); } catch(e){}
+    render(); go(0, { reset:true }); openDrawer(false);
+  });
+  $("jumpQuizBtn").addEventListener("click", () => {
+    const i = CARDS.findIndex(c => !(c.id in state.answers));
+    if (i >= 0) go(i, { reset:true }); else go(0);
+    openDrawer(false);
+  });
+  track.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-ox]");
+    if (!b) return;
+    showAnswer(b.closest(".quiz"), Number(b.dataset.ox));
+  });
+
+  stage.addEventListener("pointerdown", onDown);
+  stage.addEventListener("pointermove", onMove);
+  stage.addEventListener("pointerup", (e) => endDrag(true, e));
+  stage.addEventListener("pointercancel", () => endDrag(false));
+  stage.addEventListener("lostpointercapture", () => endDrag(false));
+  stage.addEventListener("dragstart", (e) => e.preventDefault());
+
+  document.addEventListener("keydown", (e) => {
+    if (document.body.classList.contains("drawer-open") && e.key === "Escape"){ openDrawer(false); return; }
+    if (e.key === "ArrowRight") next();
+    else if (e.key === "ArrowLeft") prev();
+    else if (e.key === "Home") go(0);
+    else if (e.key === "End") go(N - 1);
+  });
+
+  if (idx === 0){
+    const t = $("toast");
+    setTimeout(() => t.classList.add("show"), 900);
+    setTimeout(() => t.classList.remove("show"), 4600);
+  }
+}
+
+/* ================= 잠금(옵션) ================= */
+function fnv1a(str){
+  let h = 0x811c9dc5;
+  for (let i = 0; i < str.length; i++){
+    h ^= str.charCodeAt(i);
+    h = (h + ((h << 1) + (h << 4) + (h << 7) + (h << 8) + (h << 24))) >>> 0;
+  }
+  return ("0000000" + h.toString(16)).slice(-8);
+}
+function initLock(){
+  if (!LOCK.enabled){ document.body.classList.remove("locked"); return; }
+  document.body.classList.add("locked");
+  const input = $("lockInput"), err = $("lockErr");
+  function tryOpen(){
+    if (fnv1a(input.value.trim()) === LOCK.hash){
+      document.body.classList.remove("locked");
+      input.blur();
+      go(idx);
+    } else {
+      err.textContent = "비밀번호가 맞지 않습니다";
+      input.value = "";
+      input.focus();
+    }
+  }
+  $("lockBtn").addEventListener("click", tryOpen);
+  input.addEventListener("keydown", (e) => { if (e.key === "Enter") tryOpen(); });
+}
+
+/* 퀴즈 홈으로 돌아가는 링크: 단독 오프라인 파일(file://)에서는 숨긴다 */
+if (location.protocol === "file:"){
+  const backs = document.querySelectorAll("[data-back]");
+  for (let i = 0; i < backs.length; i++) backs[i].style.display = "none";
+}
+
+initLock();
+boot();
+</script>
+</body>
+</html>
