@@ -1,0 +1,1061 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#f6f7f9">
+<meta name="color-scheme" content="light dark">
+<title>한국사능력검정시험 심화 핵심퀴즈</title>
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --text:#171b21; --sub:#68707c; --line:#e3e7ee;
+  --accent:#8a5a2b; --accent-weak:#f6ecdf; --ok:#0f7a55; --ok-bg:#e6f6ee; --ok-line:#9dd9c0;
+  --no:#c0342b; --no-bg:#fdecea; --no-line:#f0b1ab; --chip:#eef1f6; --shadow:0 1px 2px rgba(15,23,42,.06),0 8px 24px rgba(15,23,42,.05);
+}
+html[data-theme="dark"]{
+  --bg:#0f1216; --card:#191d23; --text:#e9ecf1; --sub:#98a1ad; --line:#282e36;
+  --accent:#e0ab6a; --accent-weak:#2e2417; --ok:#5ed0a4; --ok-bg:#12281f; --ok-line:#2f6b52;
+  --no:#ff8a80; --no-bg:#2a1614; --no-line:#7a3a35; --chip:#212730; --shadow:0 1px 2px rgba(0,0,0,.4);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--text);
+  font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",Roboto,sans-serif;
+  font-size:16px;line-height:1.62;letter-spacing:-0.01em;word-break:keep-all;overflow-wrap:break-word}
+body{padding-bottom:calc(70px + env(safe-area-inset-bottom))}
+button{font-family:inherit;font-size:inherit;color:inherit;border:0;background:none;cursor:pointer}
+a{color:inherit}
+.app{max-width:560px;margin:0 auto;padding:0 16px}
+.topbar{display:flex;align-items:center;gap:10px;padding:12px 0 2px}
+.homebtn{display:inline-flex;align-items:center;gap:5px;background:var(--card);border:1px solid var(--line);
+  border-radius:999px;padding:7px 13px;font-size:12.5px;font-weight:800;color:var(--sub);
+  text-decoration:none;box-shadow:var(--shadow)}
+.homebtn:active{transform:scale(.98)}
+header.top{background:var(--bg);padding:8px 0 4px;display:flex;align-items:center;gap:10px}
+header.top h1{font-size:20px;margin:0;font-weight:850;letter-spacing:-0.03em;line-height:1.25}
+header.top .sub{font-size:11.5px;color:var(--sub);font-weight:600;margin-top:3px}
+.spacer{flex:1}
+.iconbtn{width:38px;height:38px;border-radius:12px;background:var(--card);border:1px solid var(--line);
+  display:flex;align-items:center;justify-content:center;font-size:16px;box-shadow:var(--shadow);flex:none}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;box-shadow:var(--shadow)}
+.mt{margin-top:12px}
+.mt-s{margin-top:8px}
+.muted{color:var(--sub);font-size:13px}
+.chip{display:inline-block;background:var(--chip);color:var(--sub);border-radius:999px;
+  padding:3px 10px;font-size:11.5px;font-weight:700;letter-spacing:0}
+.chip.blue{background:var(--accent-weak);color:var(--accent)}
+h2.sec{font-size:14px;margin:22px 0 8px;color:var(--sub);font-weight:800;letter-spacing:-0.01em}
+.hero{background:linear-gradient(160deg,#8a5a2b,#b98a4e);color:#fff;border-radius:22px;padding:18px;
+  box-shadow:0 10px 26px rgba(138,90,43,.22)}
+html[data-theme="dark"] .hero{background:linear-gradient(160deg,#4a3520,#6b4a28);box-shadow:none}
+.hero .k{font-size:12px;opacity:.88;font-weight:700}
+.hero .big{font-size:26px;font-weight:850;letter-spacing:-0.03em;margin-top:4px}
+.hero .bar{height:8px;border-radius:999px;background:rgba(255,255,255,.28);margin-top:14px;overflow:hidden}
+.hero .bar > i{display:block;height:100%;background:#fff;border-radius:999px;width:0;transition:width .35s ease}
+.hero .row{display:flex;justify-content:space-between;font-size:12px;margin-top:8px;opacity:.92;font-weight:600}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:13px 14px;box-shadow:var(--shadow)}
+.stat .v{font-size:20px;font-weight:850;letter-spacing:-0.02em}
+.stat .l{font-size:12px;color:var(--sub);font-weight:600;margin-top:1px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:54px;
+  border-radius:16px;font-weight:800;font-size:16px;background:var(--card);border:1px solid var(--line);
+  box-shadow:var(--shadow);transition:transform .06s ease}
+.btn:active{transform:scale(.985)}
+.btn.primary{background:var(--accent);color:#fff;border-color:transparent;box-shadow:0 8px 20px rgba(138,90,43,.25)}
+html[data-theme="dark"] .btn.primary{color:#151009}
+.btn.ghost{background:transparent;box-shadow:none}
+.btn.small{min-height:44px;font-size:14px;border-radius:13px}
+.srow{display:flex;align-items:center;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}
+.srow:last-child{border-bottom:0}
+.srow .nm{font-weight:750;font-size:15px}
+.srow .track{height:6px;background:var(--chip);border-radius:999px;margin-top:6px;overflow:hidden}
+.srow .track > i{display:block;height:100%;background:var(--accent);border-radius:999px;width:0}
+.srow .pct{font-size:13px;font-weight:800;color:var(--sub);min-width:44px;text-align:right}
+.subcard{display:flex;align-items:center;gap:14px;width:100%;text-align:left;padding:16px;
+  border-radius:18px;background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);margin-bottom:10px}
+.subcard .badge{width:42px;height:42px;border-radius:13px;background:var(--accent-weak);color:var(--accent);
+  display:flex;align-items:center;justify-content:center;font-weight:900;font-size:15px;flex:none}
+.subcard > div{min-width:0}
+.subcard .t{font-weight:800;font-size:15.5px;line-height:1.35}
+.subcard .d{font-size:12.5px;color:var(--sub);margin-top:2px}
+.mini{display:inline-block;font-size:11px;font-weight:900;color:var(--accent);background:var(--accent-weak);
+  border-radius:999px;padding:1px 7px;vertical-align:2px;margin-left:4px}
+.arrow{margin-left:auto;color:var(--sub);font-size:18px;flex:none}
+/* quiz */
+.qhead{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+.qhead .chip{max-width:34vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.qbar{height:6px;border-radius:999px;background:var(--chip);overflow:hidden;margin:2px 0 14px}
+.qbar > i{display:block;height:100%;background:var(--accent);border-radius:999px;transition:width .3s ease}
+.passage{background:var(--chip);color:var(--text);border-radius:14px;padding:12px 14px 14px;
+  font-size:15px;line-height:1.78;margin-bottom:14px;border:1px solid var(--line);min-height:44px}
+.passage .plabel{display:inline-block;font-size:10.5px;font-weight:900;letter-spacing:.04em;color:var(--accent);
+  background:var(--accent-weak);border-radius:6px;padding:1px 7px;margin-bottom:6px}
+.passage .ptext{white-space:pre-wrap;color:var(--text)}
+.passage u,.qtext u,.choice u{text-decoration:underline;text-underline-offset:3px;
+  text-decoration-thickness:1.5px;font-weight:800;color:inherit}
+.passage:empty{display:none}
+.qtext{font-size:17px;font-weight:750;line-height:1.6;letter-spacing:-0.02em;margin:6px 0 16px;white-space:pre-wrap}
+.choices{display:flex;flex-direction:column;gap:9px}
+.choice{display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;
+  background:var(--card);border:1.5px solid var(--line);border-radius:15px;padding:14px;
+  min-height:56px;font-size:15.5px;line-height:1.5;transition:background .15s,border-color .15s,transform .06s}
+.choice:active{transform:scale(.992)}
+.choice .num{font-weight:900;color:var(--sub);flex:none;width:20px}
+.choice:disabled{color:var(--text);opacity:1;cursor:default}
+.choice.ok{background:var(--ok-bg);border-color:var(--ok-line)}
+.choice.ok .num{color:var(--ok)}
+.choice.no{background:var(--no-bg);border-color:var(--no-line)}
+.choice.no .num{color:var(--no)}
+.choice.dim{opacity:.45}
+#view-quiz{padding-bottom:104px}
+.exp{margin-top:14px;border-radius:16px;padding:15px;border:1px solid var(--line);background:var(--card);
+  animation:slide .22s ease}
+@keyframes slide{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.exp .res{display:flex;align-items:center;gap:8px;font-weight:850;font-size:15px;margin-bottom:8px}
+.exp .res.ok{color:var(--ok)} .exp .res.no{color:var(--no)}
+.exp .ans{font-size:13.5px;color:var(--sub);margin-bottom:10px}
+.exp .body{font-size:14.5px;line-height:1.78;white-space:pre-wrap}
+.exp .body b{color:var(--accent)}
+.qfoot{position:fixed;left:0;right:0;bottom:calc(60px + env(safe-area-inset-bottom));padding:10px 16px 12px;
+  background:linear-gradient(to top,var(--bg) 65%,transparent)}
+.qfoot .app{padding:0}
+/* memo */
+.memo{margin-top:14px;border:1px solid var(--line);border-radius:16px;padding:13px;background:var(--card)}
+.memohead{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.memohead .mtitle{font-size:12.5px;font-weight:800;color:var(--sub);letter-spacing:-0.01em}
+.memohead .mstate{margin-left:auto;font-size:11.5px;color:var(--sub);font-weight:600}
+.memo textarea{display:block;width:100%;min-height:66px;resize:vertical;border-radius:12px;
+  border:1px solid var(--line);background:var(--bg);color:var(--text);padding:10px 12px;
+  font-family:inherit;font-size:15px;line-height:1.6;letter-spacing:-0.01em}
+.memo textarea::placeholder{color:var(--sub);opacity:.75}
+.memo textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-weak)}
+.memorow{display:flex;gap:8px;justify-content:flex-end;margin-top:8px}
+.memorow button{font-size:12.5px;font-weight:800;color:var(--sub);background:var(--chip);
+  padding:7px 12px;border-radius:10px}
+.memorow button#memoSaveBtn{color:var(--accent);background:var(--accent-weak)}
+.memotext{margin-top:8px;font-size:13.5px;line-height:1.68;background:var(--chip);border-radius:12px;
+  padding:10px 12px;white-space:pre-wrap;border-left:3px solid var(--accent);word-break:break-word}
+/* lists */
+.item{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;padding:14px;border-radius:16px;
+  background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);margin-bottom:10px}
+.item .qt{font-size:14.5px;font-weight:700;line-height:1.5;margin-top:6px;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.empty{text-align:center;padding:48px 16px;color:var(--sub);font-size:14px}
+.empty .ic{font-size:34px;margin-bottom:10px;opacity:.7}
+/* bottom nav */
+nav.tabbar{position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--card);
+  border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+nav.tabbar .in{max-width:560px;margin:0 auto;display:flex}
+nav.tabbar button{flex:1;height:60px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;
+  color:var(--sub);font-size:11px;font-weight:700}
+nav.tabbar button.on{color:var(--accent)}
+nav.tabbar svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.hidden{display:none!important}
+.result{text-align:center;padding:26px 16px}
+.result .score{font-size:44px;font-weight:900;letter-spacing:-0.04em}
+.result .score small{font-size:16px;color:var(--sub);font-weight:700}
+.result .msg{font-size:14.5px;color:var(--sub);margin-top:6px}
+.bmstar{font-size:15px;color:var(--accent)}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(76px + env(safe-area-inset-bottom));
+  background:#111;color:#fff;padding:9px 16px;border-radius:999px;font-size:13px;z-index:50;opacity:0;
+  transition:opacity .2s;pointer-events:none}
+.toast.show{opacity:.92}
+
+/* ---------- 입장 비밀번호 잠금 ---------- */
+body.locked{overflow:hidden}
+body.locked .app, body.locked .tabbar, body.locked .toast{display:none!important}
+#lockScreen{position:fixed;inset:0;z-index:200;display:flex;align-items:center;justify-content:center;
+  padding:22px;background:var(--bg)}
+#lockScreen.hidden{display:none!important}
+#lockScreen .lockbox{width:100%;max-width:340px;background:var(--card);border:1px solid var(--line);
+  border-radius:22px;padding:26px 22px 22px;box-shadow:var(--shadow);text-align:center}
+#lockScreen .lockicon{font-size:34px;line-height:1}
+#lockScreen h2{font-size:18px;margin:12px 0 4px;font-weight:850;letter-spacing:-.02em;line-height:1.35}
+#lockScreen .lockdesc{font-size:13px;color:var(--sub);margin:0 0 18px;font-weight:600}
+#lockInput{width:100%;height:56px;border-radius:16px;border:1px solid var(--line);background:var(--bg);
+  color:var(--text);font-size:22px;font-weight:800;text-align:center;letter-spacing:.3em;
+  padding:0 0 0 .3em;outline:none;-webkit-appearance:none}
+#lockInput:focus{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-weak)}
+#lockScreen .err{min-height:20px;color:var(--no);font-size:12.5px;font-weight:700;margin:10px 0 0}
+#lockBtn{margin-top:6px}
+#lockScreen .lockfoot{margin-top:14px;font-size:11.5px;color:var(--sub)}
+@keyframes shake{0%,100%{transform:translateX(0)}20%{transform:translateX(-7px)}40%{transform:translateX(7px)}60%{transform:translateX(-4px)}80%{transform:translateX(4px)}}
+#lockScreen .shake{animation:shake .32s ease}
+</style>
+</head>
+<body class="locked">
+<div id="lockScreen">
+  <div class="lockbox" id="lockBox">
+    <div class="lockicon">🔒</div>
+    <h2>한국사능력검정시험<br>심화 핵심퀴즈</h2>
+    <p class="lockdesc">입장 비밀번호를 입력해 주세요</p>
+    <input id="lockInput" type="password" inputmode="numeric" pattern="[0-9]*" autocomplete="off"
+           autocapitalize="off" autocorrect="off" spellcheck="false" maxlength="20" aria-label="입장 비밀번호">
+    <div class="err" id="lockErr"></div>
+    <button class="btn primary" id="lockBtn">열기</button>
+    <div class="lockfoot">학습 기록·메모는 이 기기의 브라우저에만 저장됩니다.</div>
+  </div>
+</div>
+
+<div class="app">
+  <div class="topbar">
+    <a class="homebtn" href="./index.html">← 9급 퀴즈 홈으로</a>
+    <div class="spacer"></div>
+    <button class="iconbtn" id="themeBtn" aria-label="화면 모드 전환">🌙</button>
+  </div>
+  <header class="top">
+    <div>
+      <h1>한능검 심화 핵심퀴즈</h1>
+      <div class="sub" id="appSub">60문항 · 전 시대 25문항 랜덤</div>
+    </div>
+  </header>
+
+  <div id="view-home">
+    <section class="hero">
+      <div class="k">전체 진도</div>
+      <div class="big" id="homeBig">0 / 60</div>
+      <div class="bar"><i id="homeBar"></i></div>
+      <div class="row"><span id="homePct">정답률 0%</span><span id="homeLeft">남은 문항 60</span></div>
+    </section>
+
+    <div class="grid2 mt">
+      <div class="stat"><div class="v" id="stSolved">0</div><div class="l">푼 문항</div></div>
+      <div class="stat"><div class="v" id="stRate">0%</div><div class="l">전체 정답률</div></div>
+      <div class="stat"><div class="v" id="stWrong">0</div><div class="l">오답 문항</div></div>
+      <div class="stat"><div class="v" id="stMark">0</div><div class="l">북마크</div></div>
+      <div class="stat"><div class="v" id="stMemo">0</div><div class="l">메모한 문제</div></div>
+      <div class="stat"><div class="v" id="stLeft">60</div><div class="l">남은 문항</div></div>
+    </div>
+
+    <div class="mt"><button class="btn primary" id="btnDeck">🎲 전 시대 25문항 랜덤 덱</button></div>
+    <div class="grid2 mt-s">
+      <button class="btn small" id="btnResume">전 시대 계속 풀기</button>
+      <button class="btn small" id="btnWrongQuick">오답만 풀기</button>
+    </div>
+
+    <h2 class="sec">시대별로 풀기</h2>
+    <p class="muted" style="margin:0 2px 10px">한 시대를 고르면 그 시대 문항을 모두 섞어 출제합니다. 전 시대 덱은 60문항을 한 번씩 섞어 두고 25문항씩 꺼내므로, 한 바퀴를 다 돌기 전에는 같은 문제가 다시 나오지 않습니다.</p>
+    <div id="eraListHome"></div>
+
+    <h2 class="sec">시대별 정답률</h2>
+    <div class="card" id="rateList"></div>
+
+    <div class="mt">
+      <button class="btn ghost small" id="btnReset">진도·메모 초기화</button>
+    </div>
+    <p class="muted" style="margin:14px 2px 26px">※ 이 앱은 인터넷 연결 없이 동작하며, 학습 기록과 메모는 이 기기의 브라우저에만 저장됩니다.</p>
+  </div>
+
+  <div id="view-eras" class="hidden">
+    <p class="muted" style="margin:0 0 12px">시대를 고르면 해당 시대 문항을 무작위로 섞어 시작합니다. 조선·개항기처럼 문항이 많은 시대는 25문항까지, 나머지 시대는 가진 문항을 모두 출제합니다.</p>
+    <div id="eraList"></div>
+  </div>
+
+  <div id="view-quiz" class="hidden">
+    <div class="qhead">
+      <button class="iconbtn" id="quizBack" aria-label="나가기" style="width:34px;height:34px">←</button>
+      <span class="chip blue" id="qEra">고려</span>
+      <span class="chip hidden" id="qMode">무한</span>
+      <span class="chip" id="qTag">빈출</span>
+      <div class="spacer"></div>
+      <span class="muted" id="qCount">1 / 25</span>
+    </div>
+    <div class="qbar"><i id="qBar"></i></div>
+    <div id="qBody"></div>
+    <div class="qfoot" id="qFoot"></div>
+  </div>
+
+  <div id="view-result" class="hidden">
+    <div class="card result">
+      <div class="muted" id="resLabel">전 시대</div>
+      <div class="score" id="resScore">0<small> / 25</small></div>
+      <div class="msg" id="resMsg"></div>
+    </div>
+    <div class="mt"><button class="btn primary" id="resContinue">🎲 새 랜덤 세트로 계속 풀기</button></div>
+    <div class="mt-s"><button class="btn" id="resRetry">이 세트 다시 풀기</button></div>
+    <div class="mt-s"><button class="btn" id="resWrong">틀린 문항만 풀기</button></div>
+    <div class="mt-s"><button class="btn ghost small" id="resHome">홈으로</button></div>
+  </div>
+
+  <div id="view-wrong" class="hidden">
+    <p class="muted" style="margin:0 0 12px">틀린 문항을 모았습니다. 맞히면 목록에서 빠집니다. 눌러서 다시 풀고 메모도 남길 수 있습니다.</p>
+    <button class="btn primary small" id="wrongAllBtn" style="margin-bottom:12px">오답 다시 풀기</button>
+    <div id="wrongList"></div>
+  </div>
+
+  <div id="view-bookmark" class="hidden">
+    <p class="muted" style="margin:0 0 12px">문제 화면의 ☆ 버튼으로 담아 둔 문항입니다.</p>
+    <div id="bookmarkList"></div>
+  </div>
+
+  <div id="view-memo" class="hidden">
+    <p class="muted" style="margin:0 0 12px">문제마다 적어 둔 메모입니다. 눌러서 바로 다시 풀고 이어서 쓸 수 있습니다.</p>
+    <button class="btn primary small" id="memoAllBtn" style="margin-bottom:12px">메모한 문제 복습하기</button>
+    <div id="memoList"></div>
+  </div>
+</div>
+
+<nav class="tabbar">
+  <div class="in">
+    <button data-tab="home" class="on">
+      <svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg>홈
+    </button>
+    <button data-tab="eras">
+      <svg viewBox="0 0 24 24"><path d="M4 5h7v14H4z"/><path d="M13 5h7v14h-7z"/></svg>시대
+    </button>
+    <button data-tab="wrong">
+      <svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M8 9l8 6M16 9l-8 6"/></svg>오답
+    </button>
+    <button data-tab="bookmark">
+      <svg viewBox="0 0 24 24"><path d="M12 4l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 9.7l5.4-.8z"/></svg>북마크
+    </button>
+    <button data-tab="memo">
+      <svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg>메모
+    </button>
+  </div>
+</nav>
+<div class="toast" id="toast"></div>
+
+<script>
+const DATA = [{"id":"P01","era":"선사·고조선·여러 나라","tag":"신석기 시대 생활","passage":"이 시대 사람들은 강가나 바닷가에 움집을 짓고 정착 생활을 시작하였다. {{빗살무늬 토기}}에 곡식을 저장하였고, 가락바퀴와 뼈바늘로 실을 뽑아 옷을 지었다. 조와 피 같은 곡물을 재배하였으며, 사냥과 물고기잡이도 함께 하였다.","question":"이 시대의 생활 모습으로 옳은 것은?","choices":["주로 동굴이나 바위 그늘에서 살며 사냥과 채집으로 생활하였다.","비파형 동검과 반달 돌칼을 만들어 사용하였다.","거푸집을 이용하여 세형 동검을 제작하였다.","명도전과 반량전 같은 중국 화폐를 사용하였다.","빗살무늬 토기를 만들어 식량을 저장하였다."],"answer":4,"explanation":"제시문은 농경이 시작되고 정착 생활이 이루어진 신석기 시대의 모습이다. 신석기 시대에는 빗살무늬 토기, 갈돌과 갈판, 가락바퀴가 대표 유물로 등장하였고, 사람들은 움집에 살았다. 동굴이나 바위 그늘에 살며 뗀석기를 쓴 것은 구석기 시대이고, 비파형 동검과 반달 돌칼은 청동기 시대, 세형 동검과 명도전·반량전은 철기 시대의 유물이다."},{"id":"P02","era":"선사·고조선·여러 나라","tag":"청동기 시대 계급 발생","passage":"이 시대 사람들은 큰 돌을 이용해 지배자의 무덤인 {{고인돌}}을 만들었다. 농경이 본격화되면서 반달 돌칼로 곡식의 이삭을 거두었고, 비파형 동검과 미송리식 토기가 만들어졌다. 마을 주변에는 도랑을 둘러 방어 시설을 갖추기도 하였다.","question":"이 시대에 볼 수 있는 모습으로 옳은 것은?","choices":["계급이 발생하여 지배자와 피지배자가 나뉘었다.","철제 농기구를 사용하여 생산력이 크게 늘어났다.","소도에서 천군이 하늘에 제사를 지냈다.","주로 동굴에서 살며 뗀석기를 사용하였다.","빗살무늬 토기에 식량을 저장하였다."],"answer":0,"explanation":"제시문은 고인돌, 반달 돌칼, 비파형 동검 등이 등장하는 청동기 시대의 모습이다. 농업 생산력이 늘어 잉여 생산물이 생기면서 계급이 나뉘었고, 지배자의 무덤으로 고인돌이 만들어졌다. 빗살무늬 토기는 신석기 시대, 철제 농기구와 소도·천군은 철기 시대 이후, 뗀석기를 쓰며 동굴에 산 것은 구석기 시대의 생활 모습이다."},{"id":"P03","era":"선사·고조선·여러 나라","tag":"고조선 8조법","passage":"{{사람을 죽인 자는 사형에 처한다}}. 남에게 상해를 입힌 자는 곡식으로 갚는다. 도둑질한 자는 노비로 삼는다. …… 이 법은 백성들이 서로 해치지 않도록 하고, 재산을 소중히 여기는 풍속을 만들었다.","question":"이 법을 시행한 나라에 대한 설명으로 옳은 것은?","choices":["화백 회의에서 국가의 중대사를 결정하였다.","골품에 따라 관직 승진과 생활을 제한하였다.","영고라는 제천 행사를 열고 1책 12법을 시행하였다.","8조법으로 사회 질서를 유지하며 철제 농기구를 사용하였다.","지방에 22담로를 두고 왕족을 파견하였다."],"answer":3,"explanation":"제시문은 고조선의 8조법이다. 고조선은 8조법으로 사회 질서를 유지하였고, 후기에는 철기 문화를 받아들여 농업 생산력이 높아졌다. 영고와 1책 12법은 부여, 골품제와 화백 회의는 신라, 22담로는 백제 무령왕의 지방 통치 방식이다. 8조법에는 살인·상해·절도에 대한 처벌 규정이 담겨 있어 생명과 재산을 보호하려는 뜻을 보여 준다."},{"id":"P04","era":"선사·고조선·여러 나라","tag":"부여의 풍속","passage":"이 나라에서는 왕 아래에 마가, 우가, 저가, 구가가 있어 저마다 별도의 행정 구역을 다스렸다. 해마다 12월이면 {{영고}}라는 제천 행사를 열어 하늘에 제사하고, 사람을 죽인 자는 사형에 처하며 그 가족을 노비로 삼았다.","question":"이 나라의 풍속으로 옳은 것은?","choices":["민며느리제와 가족 공동 무덤이 있었다.","영고를 열고 왕이 죽으면 순장을 하였다.","소도에서 천군이 제사를 주관하였다.","혼인 풍습으로 서옥제가 있었다.","무천을 지내고 책화라는 풍습이 있었다."],"answer":1,"explanation":"제시문은 부여에 대한 기록이다. 부여는 12월에 영고를 열었고, 왕이 죽으면 많은 사람을 함께 묻는 순장을 하였으며, 1책 12법과 마가·우가·저가·구가가 다스리는 사출도를 두었다. 무천과 책화는 동예, 민며느리제는 옥저, 소도와 천군은 삼한, 서옥제는 고구려의 풍습이다."},{"id":"P05","era":"선사·고조선·여러 나라","tag":"삼한의 제정 분리","passage":"이 나라들은 한강 이남에 자리 잡았고, 낙동강 유역에서는 땅이 기름져 벼농사가 발달하였다. 신성 구역인 {{소도}}에는 죄인이 들어가도 잡지 못하였으며, 천군이 그곳에서 제사를 주관하였다. 읍락에서는 신지, 읍차 등의 지배자가 백성을 다스렸다.","question":"이 나라들에 대한 설명으로 옳은 것은?","choices":["무천을 열고 책화로 경계를 침범한 자에게 배상하게 하였다.","서옥제라는 혼인 풍습이 있었다.","제사장인 천군과 정치 지배자의 역할이 분리되어 있었다.","골품제로 관직과 생활을 제한하였다.","왕 아래 마가·우가·저가·구가를 두었다."],"answer":2,"explanation":"제시문은 벼농사가 발달한 삼한, 그중에서도 변한 지역의 모습을 담고 있다. 삼한에는 소도와 천군이 있어 제사와 정치가 분리되었음을 보여 주며, 신지·읍차 같은 지배자가 읍락을 다스렸다. 삼한은 철이 풍부하여 낙랑과 왜에 수출하기도 하였다. 골품제는 신라, 마가·우가·저가·구가는 부여, 무천과 책화는 동예, 서옥제는 고구려의 것이다."},{"id":"A01","era":"삼국·남북국","tag":"광개토대왕 영락 연호","passage":"{{영락 6년}} 병오년에 왜가 신라에 침입하여 성을 함락하고 백성을 노략질하였다. 왕이 보병과 기병 5만을 보내 왜를 격퇴하고, 신라의 왕성에 이르러 ……","question":"이 왕의 재위 기간에 있었던 사실로 옳은 것은?","choices":["낙랑군을 축출하고 서해안으로 진출하였다.","살수에서 수의 군대를 물리쳤다.","천리장성을 쌓아 당의 침입에 대비하였다.","영락이라는 연호를 사용하였다.","평양으로 도읍을 옮기고 남진 정책을 폈다."],"answer":3,"explanation":"제시문은 광개토대왕릉비의 기록으로, 신라에 침입한 왜를 격퇴한 광개토대왕의 활약을 보여 준다. 광개토대왕은 영락 연호를 사용하였고, 백제를 공격하여 한강 이북 지역을 차지하며 영토를 크게 넓혔다. 평양 천도는 장수왕, 낙랑 축출은 미천왕, 살수 대첩은 을지문덕, 천리장성은 영류왕 때의 일이다."},{"id":"A02","era":"삼국·남북국","tag":"백제 무령왕 22담로","passage":"「{{영동대장군 백제 사마왕}}」이라는 글자가 새겨진 지석과 함께, 중국 남조 양나라의 영향을 받은 벽돌무덤에서 금제 관식과 석수가 출토되었다. 이 무덤은 1971년 충남 공주에서 발견되었다.","question":"이 무덤의 주인공이 재위했던 시기의 사실로 옳은 것은?","choices":["지방에 22담로를 두고 왕족을 파견하였다.","수도를 웅진에서 사비로 옮겼다.","한강 하류 지역을 차지하였다.","불교를 공인하였다.","요동으로 진출하여 평양성을 공격하였다."],"answer":0,"explanation":"지석의 사마왕은 백제 무령왕을 가리키며, 공주 송산리 고분군의 벽돌무덤에서 나온 유물은 무령왕릉의 것이다. 무령왕은 22담로에 왕족을 파견하여 지방에 대한 통제를 강화하였고, 중국 남조와 교류하였다. 사비 천도와 한강 하류 확보는 성왕, 불교 공인은 침류왕, 평양성 공격은 근초고왕 때의 일이다."},{"id":"A03","era":"삼국·남북국","tag":"신라 진흥왕 한강 유역","passage":"「삼국사기」에는 왕이 {{대가야}}를 정벌하여 그 땅을 합쳐 넓혔다는 기록이 전한다. 이 왕은 화랑도를 국가적인 조직으로 정비하고, 북한산과 창녕 등에 순수비를 세워 영토를 넓힌 사실을 알렸다.","question":"이 왕의 업적으로 옳은 것은?","choices":["한강 하류 지역을 차지하여 중국과 직접 교류하는 발판을 마련하였다.","매소성에서 당의 군대를 물리쳤다.","지방에 22담로를 두고 왕족을 파견하였다.","평양으로 도읍을 옮겨 남진 정책을 추진하였다.","영락 연호를 사용하고 백제를 공격하였다."],"answer":0,"explanation":"제시문은 대가야를 정복하고 순수비를 세운 신라 진흥왕에 대한 기록이다. 진흥왕은 553년 한강 하류 지역을 차지하여 중국과 직접 교류할 수 있는 발판을 마련하였고, 이후 대가야를 정복하였다. 평양 천도는 장수왕, 영락 연호는 광개토대왕, 매소성 전투는 문무왕, 22담로는 백제 무령왕의 일이다."},{"id":"A04","era":"삼국·남북국","tag":"삼국 통일 과정","passage":"신라는 당과 함께 백제와 고구려를 차례로 멸망시킨 뒤, 한반도 전체를 차지하려는 당의 야심에 맞서 전쟁을 벌였다. 이 전쟁에서 신라는 {{매소성과 기벌포}}에서 당군을 물리치고 삼국 통일을 이루었다.","question":"다음 사건을 시간 순서대로 옳게 나열한 것은?\nㄱ. 매소성 전투에서 당군을 격파하였다.\nㄴ. 나당 연합군이 백제를 멸망시켰다.\nㄷ. 신라가 당과 동맹을 맺었다.\nㄹ. 고구려의 평양성이 함락되었다.","choices":["ㄷ → ㄴ → ㄱ → ㄹ","ㄴ → ㄷ → ㄱ → ㄹ","ㄷ → ㄴ → ㄹ → ㄱ","ㄷ → ㄹ → ㄴ → ㄱ","ㄴ → ㄷ → ㄹ → ㄱ"],"answer":2,"explanation":"신라는 648년 당과 동맹을 맺은 뒤 660년 백제를 멸망시켰고, 668년 고구려의 평양성을 함락하였다. 이후 당이 한반도 전체를 지배하려 하자 675년 매소성에서 당군을 크게 물리쳤다. 따라서 당과의 동맹, 백제 멸망, 고구려 멸망, 매소성 전투의 순서로 이어진다."},{"id":"A05","era":"삼국·남북국","tag":"신문왕 관료전·녹읍 폐지","passage":"「삼국사기」에는 이 왕이 {{김흠돌}}이 반란을 꾀한다는 고변을 받고 그를 비롯한 일족을 처형하였다는 기록이 전한다. 이후 왕권에 맞설 만한 세력이 크게 위축되었다.","question":"이 왕의 재위 시기에 있었던 사실로 옳은 것은?","choices":["관료전을 지급하고 녹읍을 폐지하였다.","화랑도를 국가적인 조직으로 개편하였다.","독서삼품과를 마련하여 유학을 장려하였다.","장보고가 청해진을 설치하도록 허락하였다.","병부와 상대등을 두어 관직 제도를 정비하였다."],"answer":0,"explanation":"김흠돌의 난을 진압한 왕은 통일신라의 신문왕이다. 신문왕은 관료전을 지급하고 녹읍을 폐지하여 관료에 대한 경제적 지배를 강화하였으며, 국학을 설립하고 9주 5소경 체제를 정비하였다. 병부와 상대등 설치는 법흥왕, 화랑도 개편은 진흥왕, 독서삼품과는 원성왕, 청해진 설치는 흥덕왕 때의 일이다."},{"id":"A06","era":"삼국·남북국","tag":"발해의 고구려 계승 의식","passage":"이 나라는 고구려 유민과 말갈인이 함께 세웠으며, 중국 기록에는 {{해동성국}}이라 불린 시기도 있었다. 수도 상경성은 당의 장안성을 본떠 만들어졌고, 정당성 아래 6부를 두었으며 지방은 5경 15부 62주로 나뉘었다.","question":"이 나라에 대한 설명으로 옳은 것은?","choices":["골품제에 따라 관직 승진을 제한하였다.","정동행성이 설치되어 내정을 간섭받았다.","9주 5소경의 지방 제도를 운영하였다.","사출도라 불리는 지방 구역을 두었다.","일본에 보낸 국서에서 고구려의 옛 땅을 회복하려는 뜻을 밝혔다."],"answer":4,"explanation":"제시문은 고구려 유민과 말갈인이 세운 발해에 대한 설명이다. 발해는 문왕 때 일본에 보낸 국서에서 고구려의 옛 땅을 회복하려는 뜻을 밝혔고, 3성 6부와 5경 15부 62주의 통치 조직을 갖추었다. 골품제와 9주 5소경은 신라, 정동행성은 고려, 사출도는 부여의 것이다."},{"id":"A07","era":"삼국·남북국","tag":"통일신라 문화 인물","passage":"통일신라에는 불교와 유학을 공부한 인재들이 다양한 저술과 활동을 남겼다. 이들은 인도와 중앙아시아를 여행하거나, 당에서 문장가로 이름을 떨치거나, 향가를 기록하는 데 쓰인 {{이두}}를 정리하였다.","question":"다음 인물과 활동의 연결이 옳은 것은?","choices":["원효 - 화엄 사상을 정리하고 부석사를 창건하였다.","의상 - 일심 사상으로 화쟁을 주장하였다.","혜초 - 인도와 중앙아시아를 여행하고 「왕오천축국전」을 남겼다.","설총 - 「계원필경」을 지어 당에서 문장가로 이름을 떨쳤다.","최치원 - 이두를 정리하여 향가를 기록하였다."],"answer":2,"explanation":"혜초는 8세기 신라의 승려로, 인도와 중앙아시아를 순례하고 「왕오천축국전」을 남겼다. 원효는 일심 사상과 화쟁을 주장하였고, 의상은 화엄종을 열고 부석사를 창건하였다. 이두를 정리한 것은 설총이며, 「계원필경」은 최치원이 당에서 지은 문집이다."},{"id":"A08","era":"삼국·남북국","tag":"후삼국 통일 순서","passage":"신라 말기에는 지방 호족과 군사 세력이 성장하면서 {{후삼국}}이 형성되었다. 견훤과 궁예가 각각 나라를 세웠고, 왕건이 궁예를 몰아내고 새 나라를 세운 뒤 후백제를 정복하며 다시 하나로 통일하였다.","question":"다음 사건을 시간 순서대로 옳게 나열한 것은?\nㄱ. 왕건이 고려를 건국하였다.\nㄴ. 견훤이 후백제를 세웠다.\nㄷ. 고려가 후백제를 정복하여 후삼국을 통일하였다.\nㄹ. 궁예가 후고구려를 건국하였다.","choices":["ㄴ → ㄱ → ㄹ → ㄷ","ㄹ → ㄴ → ㄷ → ㄱ","ㄴ → ㄹ → ㄷ → ㄱ","ㄴ → ㄹ → ㄱ → ㄷ","ㄹ → ㄴ → ㄱ → ㄷ"],"answer":3,"explanation":"견훤이 900년 후백제를 세웠고, 궁예가 901년 후고구려를 세웠다. 왕건은 918년 궁예를 몰아내고 고려를 건국하였으며, 936년 후백제를 정복하여 후삼국을 통일하였다. 따라서 후백제, 후고구려, 고려 건국, 통일의 순서이다."},{"id":"A09","era":"삼국·남북국","tag":"가야의 철 생산","passage":"이 나라들은 낙동강 유역에 자리 잡고 풍부한 철을 생산하였다. 김해의 {{금관가야}}가 앞서 연맹을 주도하였고, 이후 고령의 대가야가 세력을 떨쳤다. 562년 신라에 정복되어 역사 속으로 사라졌다.","question":"이 나라들에 대한 설명으로 옳은 것은?","choices":["사출도를 두어 지방을 다스렸다.","철을 생산하여 낙랑과 왜에 수출하였다.","한강 유역을 차지하고 중국과 외교하였다.","광개토대왕에게 정복되었다.","8조법을 만들어 사회 질서를 유지하였다."],"answer":1,"explanation":"제시문은 낙동강 유역에서 철을 생산한 가야에 대한 설명이다. 가야는 철이 풍부하여 낙랑과 왜에 수출하였고, 김해의 금관가야와 고령의 대가야가 차례로 연맹을 주도하였다. 한강 유역 확보는 백제와 신라, 8조법은 고조선, 사출도는 부여의 것이다. 금관가야는 532년 법흥왕에게 항복하였고, 대가야는 562년 진흥왕에게 정복되었다."},{"id":"G01","era":"고려","tag":"태조 북진 정책","passage":"「훈요 10조」에는 우리나라의 대업이 반드시 여러 부처의 도움으로 이루어진 것이므로 불교를 소중히 여기라는 내용이 담겨 있다. 또한 이 왕은 신라의 마지막 왕을 {{사심관}}으로 삼아 고을을 다스리게 하였고, 유력 호족과 혼인 관계를 맺어 세력을 아우르고자 하였다.","question":"이 왕의 정책에 대한 설명으로 옳은 것은?","choices":["과거제를 도입하여 유학을 장려하였다.","노비안검법을 실시하여 호족의 세력을 약화시켰다.","전국에 12목을 설치하고 지방관을 파견하였다.","고구려의 옛 땅을 차지하려는 북진 정책을 추진하였다.","쌍성총관부를 공격하여 철령 이북의 땅을 되찾았다."],"answer":3,"explanation":"제시문은 고려 태조 왕건에 대한 기록이다. 왕건은 북진 정책을 추진하여 청천강에서 영흥만에 이르는 지역까지 영토를 넓혔고, 사심관과 기인 제도로 호족을 통제하며 혼인 정책으로 세력을 아우렀다. 노비안검법과 과거제는 광종, 12목 설치는 성종, 쌍성총관부 수복은 공민왕 때의 일이다."},{"id":"G02","era":"고려","tag":"광종 노비안검법·과거제","passage":"「고려사」에 따르면 이 왕은 {{억울하게 노비가 된 자를 조사하여}} 본래 신분을 되찾게 하라는 명을 내렸다. 이어 중국의 제도를 받아들여 관리 등용 시험을 처음 실시하고, 관리의 관복을 정하였다.","question":"이 왕의 정책이 지닌 의미로 옳은 것은?","choices":["무신 집권 체제를 유지하기 위해 교정도감을 두었다.","원의 간섭에서 벗어나기 위해 전민변정도감을 설치하였다.","호족의 경제적·군사적 기반을 약화시켜 왕권을 강화하였다.","농민의 군포 부담을 덜어 주기 위해 균역법을 실시하였다.","지방 호족을 사심관으로 임명하여 중앙에 묶어 두었다."],"answer":2,"explanation":"제시문은 노비안검법과 과거제를 실시한 고려 광종에 대한 기록이다. 광종은 노비안검법으로 호족이 불법으로 차지한 노비를 해방하여 그들의 경제적·군사적 기반을 약화시켰고, 과거제로 유학 지식을 갖춘 신진 관료를 등용하여 왕권을 강화하였다. 균역법은 조선 영조, 사심관은 태조, 교정도감은 최충헌, 전민변정도감은 공민왕 때의 일이다."},{"id":"G03","era":"고려","tag":"성종 12목·시무 28조","passage":"이 왕은 최승로의 {{시무 28조}}를 받아들여 유교 이념에 따라 나라를 다스리고자 하였다. 전국을 12목으로 나누어 지방관을 파견하였고, 향리 제도를 마련하여 지방 세력을 통제하였으며, 국자감을 정비하여 유학을 장려하였다.","question":"이 왕의 정책으로 옳지 않은 것은?","choices":["노비안검법을 실시하여 호족을 견제하였다.","향리 제도를 마련하여 지방 세력을 통제하였다.","최승로의 시무 28조를 받아들였다.","전국에 12목을 설치하고 지방관을 파견하였다.","국자감을 정비하여 유학을 장려하였다."],"answer":0,"explanation":"제시문은 고려 성종의 정책이다. 성종은 최승로의 시무 28조를 받아들여 유교 정치를 펼쳤고, 12목에 지방관을 파견하고 향리 제도를 정비하였으며, 국자감을 정비하였다. 노비안검법은 광종이 실시한 정책으로 성종의 통치와 관련이 없다."},{"id":"G04","era":"고려","tag":"서희 외교 담판·강동 6주","passage":"거란의 1차 침입 때 이 인물은 적장 소손녕과 담판하였다. 소손녕이 너희 나라는 {{고구려의 옛 땅}}에서 일어났으니 우리 영토라고 주장하자, 그는 우리나라는 고구려의 옛 땅을 이어받았을 뿐 아니라 고구려의 뒤를 이은 나라라고 맞섰다.","question":"이 사건 이후에 일어난 사실로 옳은 것은?","choices":["윤관이 여진을 정벌하고 동북 9성을 쌓았다.","홍경래가 평안도에서 봉기하였다.","서희의 외교 담판으로 강동 6주를 확보하였다.","강감찬이 이끄는 군대가 귀주에서 거란군을 크게 물리쳤다.","묘청이 서경에서 난을 일으켰다."],"answer":3,"explanation":"제시문은 거란의 1차 침입(993) 때 서희가 소손녕과 담판한 일을 담고 있다. 이후 거란은 2차(1010)와 3차(1019) 침입을 감행하였고, 3차 침입 때 강감찬이 귀주에서 거란군을 크게 물리쳤다. 강동 6주 확보는 같은 담판의 결과이고, 묘청의 난은 1135년, 윤관의 동북 9성 축조는 1107년, 홍경래의 난은 1811년의 일이다."},{"id":"G05","era":"고려","tag":"무신 집권기 만적의 난","passage":"1170년 정중부 등 무신들이 정변을 일으켜 문신들을 제거하면서 시작된 이 정치 체제는, 이후 최충헌이 권력을 잡으면서 최씨 정권으로 이어졌다. 최씨 정권은 {{교정도감}}을 설치하여 인사와 재정을 장악하고, 삼별초를 조직하여 군사적 기반을 마련하였다.","question":"이 시기에 있었던 사실로 옳은 것은?","choices":["이자겸이 난을 일으켜 왕실과 충돌하였다.","묘청이 서경 천도를 주장하며 난을 일으켰다.","홍경래가 평안도에서 봉기하였다.","임술 농민 봉기가 전국으로 확산되었다.","만적이 개경에서 신분 해방을 도모하였다."],"answer":4,"explanation":"제시문은 1170년 정중부 등의 정변으로 시작된 무신 집권기에 대한 설명이다. 무신 집권기에는 하층민의 신분 상승 운동이 활발하였는데, 사노비 만적이 개경에서 신분 해방을 도모하다가 처형된 일이 대표적이다. 이자겸의 난(1126)과 묘청의 난(1135)은 무신 집권 이전의 일이며, 홍경래의 난(1811)과 임술 농민 봉기(1862)는 조선 후기의 일이다."},{"id":"G06","era":"고려","tag":"삼별초 항쟁","passage":"몽골의 침입이 길어지면서 고려 정부는 {{강화도}}로 도읍을 옮겼다. 최씨 정권은 이곳에서 장기 항전을 이어 갔고, 무신 집권기의 군사 조직은 대몽 항쟁의 핵심 전력이 되었다. 이후 정부가 개경으로 환도하자 이에 반대한 부대가 따로 저항하였다.","question":"이 시기 몽골에 끝까지 저항한 부대의 활동으로 옳은 것은?","choices":["진도와 제주도로 근거지를 옮기며 항전하였다.","서경에서 묘청을 중심으로 난을 일으켰다.","별무반을 편성하여 여진을 정벌하였다.","교정도감을 설치하여 권력을 장악하였다.","전민변정도감을 두어 권문세족의 토지를 조사하였다."],"answer":0,"explanation":"제시문은 몽골 침입과 강화도 천도 이후의 상황을 담고 있다. 개경 환도에 반대한 삼별초는 배중손의 지휘 아래 진도로, 이어 제주도로 옮겨 가며 몽골에 저항하였고, 1273년 몽골과 고려 연합군에 의해 진압되었다. 묘청의 난(1135), 윤관의 별무반(1107), 최씨 정권의 교정도감, 공민왕의 전민변정도감은 각각 다른 시기의 일이다."},{"id":"G07","era":"고려","tag":"공민왕 반원 개혁","passage":"이 왕은 즉위 후 친원 세력을 숙청하고, 정동행성의 이문소를 폐지하였으며, {{쌍성총관부}}를 공격하여 철령 이북의 땅을 되찾았다. 또한 전민변정도감을 설치하여 권문세족이 불법으로 차지한 토지와 노비를 조사하게 하였다.","question":"이 왕의 정책으로 옳지 않은 것은?","choices":["쌍성총관부를 공격하여 철령 이북을 수복하였다.","전민변정도감을 설치하여 권문세족을 견제하였다.","노비안검법을 실시하여 호족의 노비를 해방하였다.","신돈을 등용하여 개혁 정치를 추진하였다.","정동행성 이문소를 폐지하였다."],"answer":2,"explanation":"제시문은 원의 간섭에서 벗어나고자 개혁을 추진한 고려 공민왕에 대한 기록이다. 공민왕은 정동행성 이문소를 폐지하고 쌍성총관부를 수복하였으며, 신돈을 등용하여 전민변정도감을 설치하고 권문세족의 경제적 기반을 약화시켰다. 노비안검법은 고려 광종이 실시한 정책이다."},{"id":"G08","era":"고려","tag":"전시과 제도","passage":"고려는 관리에게 관직의 등급에 따라 토지를 지급하였는데, 처음에는 {{전지와 시지}}를 함께 주었다. 이후 지급 대상과 등급이 여러 차례 조정되었고, 문종 때 18등급으로 정비된 제도가 마련되었다.","question":"고려의 토지 제도에 대한 설명으로 옳은 것은?","choices":["시정전시과는 태조 때 처음 마련되었다.","전시과에서는 관직의 높고 낮음에 따라 전지와 시지를 지급하였다.","개정전시과는 전·현직 관리 모두에게 토지를 지급하였다.","전시과로 받은 토지는 모두 자손에게 세습되었다.","경정전시과는 관리의 등급을 5등급으로 나누었다."],"answer":1,"explanation":"고려의 전시과는 관리에게 관직의 등급에 따라 전지와 시지의 수조권을 지급한 제도이다. 경종 때 시정전시과가 처음 마련되었고, 목종 때 개정전시과는 현직 관리에게만 지급하는 것으로 바뀌었으며, 문종 때 경정전시과가 18등급으로 정비되었다. 지급된 토지는 원칙적으로 세습되지 않았다."},{"id":"G09","era":"고려","tag":"지눌 정혜쌍수·수선사","passage":"「정혜결사문」에는 마음이 곧 부처임을 깨달아 수행의 바탕으로 삼고, 선정과 지혜를 함께 닦아야 한다는 내용이 담겨 있다. 이 글을 남긴 승려는 {{수선사}} 결사를 조직하여 불교계의 개혁을 이끌었다.","question":"이 글을 남긴 승려의 활동으로 옳은 것은?","choices":["교장도감을 설치하여 불교 서적을 간행하였다.","「왕오천축국전」을 남겼다.","화엄종을 열고 부석사를 창건하였다.","「삼국유사」를 편찬하였다.","수선사 결사를 조직하여 불교계를 개혁하였다."],"answer":4,"explanation":"제시문은 지눌이 지은 「정혜결사문」의 내용을 담고 있다. 지눌은 선정과 지혜를 함께 닦는 정혜쌍수, 점진적 수행을 강조한 돈오점수를 주장하였고, 수선사 결사를 조직하여 불교계의 개혁을 이끌었다. 교장도감은 의천, 「왕오천축국전」은 혜초, 부석사는 의상, 「삼국유사」는 일연의 업적이다."},{"id":"G10","era":"고려","tag":"팔만대장경","passage":"이 문화유산은 몽골의 침입 때 부처의 힘으로 나라를 구하고자 하는 염원에서 제작되었으며, 현재 합천 해인사에 보관되어 있다. {{8만여 장의 목판}}에 불경이 새겨져 있고, 유네스코 세계 기록 유산으로 등재되었다.","question":"이 문화유산이 만들어진 시기에 있었던 사실로 옳은 것은?","choices":["거란이 침입하여 개경이 함락되었다.","고려가 강화도로 도읍을 옮겨 몽골에 항전하였다.","이자겸이 난을 일으켜 왕권을 위협하였다.","묘청이 서경 천도를 주장하며 난을 일으켰다.","윤관이 별무반을 이끌고 여진을 정벌하였다."],"answer":1,"explanation":"제시문은 몽골 침입 때 제작된 팔만대장경에 대한 설명이다. 13세기 고려는 몽골의 침입에 맞서 강화도로 도읍을 옮기고 장기 항전을 벌였으며, 이 시기에 부처의 힘으로 나라를 지키려는 염원에서 팔만대장경이 만들어졌다. 이자겸의 난(1126), 묘청의 난(1135), 윤관의 여진 정벌(1107), 거란의 개경 함락(1010)은 모두 13세기 이전의 일이다."},{"id":"J01","era":"조선 전기·후기","tag":"태종 호패법·6조 직계제","passage":"이 왕은 왕자의 난을 거쳐 즉위한 뒤, 왕권을 강화하기 위해 {{6조 직계제}}를 실시하여 의정부의 권한을 줄였고, 사병을 혁파하여 군사권을 장악하였다.","question":"이 왕의 재위 시기에 있었던 사실로 옳은 것은?","choices":["호패법을 실시하여 인구를 파악하였다.","경국대전이 완성되었다.","4군 6진이 개척되었다.","직전법이 시행되었다.","훈민정음이 창제되었다."],"answer":0,"explanation":"제시문은 왕자의 난을 거쳐 즉위한 태종에 대한 기록이다. 태종은 6조 직계제를 실시하고 사병을 혁파하여 왕권을 강화하였으며, 호패법을 실시하여 인구와 조세 부담을 파악하였다. 훈민정음 창제와 4군 6진 개척은 세종, 경국대전 완성은 성종, 직전법 시행은 세조 때의 일이다."},{"id":"J02","era":"조선 전기·후기","tag":"세종 4군 6진","passage":"「{{훈민정음}}」 서문에는 우리나라의 말이 중국과 달라 한자와는 서로 통하지 아니하므로, 어리석은 백성이 말하고자 하는 바가 있어도 제 뜻을 펴지 못하는 사람이 많다는 내용이 실려 있다.","question":"이 글을 남긴 왕의 재위 시기에 있었던 사실로 옳은 것은?","choices":["대동법이 경기도에서 처음 시행되었다.","6조 직계제가 실시되었다.","4군 6진을 개척하여 북방 영토를 넓혔다.","경국대전이 완성되어 통치의 기본 법전이 마련되었다.","직전법이 시행되어 현직 관리에게만 수조권이 지급되었다."],"answer":2,"explanation":"제시문은 세종이 1443년 창제하고 1446년 반포한 훈민정음의 서문이다. 세종은 집현전을 두어 학문을 장려하고 측우기와 자격루를 만들게 하였으며, 최윤덕과 김종서를 보내 4군 6진을 개척하였다. 6조 직계제는 태종, 경국대전 완성은 성종, 직전법은 세조, 대동법 시행은 광해군 때의 일이다."},{"id":"J03","era":"조선 전기·후기","tag":"경국대전 완성","passage":"이 법전은 세조 때 편찬을 시작하여 성종 때 완성되었으며, 이전·호전·예전·병전·형전·공전의 {{6전 체제}}로 구성되었다. 이후 조선의 기본 법전으로 자리 잡아 여러 차례 증보되었다.","question":"이 법전이 완성된 시기의 사실로 옳은 것은?","choices":["속대전이 편찬되었다.","대전통편이 편찬되었다.","최승로의 시무 28조가 받아들여졌다.","홍문관이 설치되어 집현전의 기능을 이어받았다.","균역법이 실시되었다."],"answer":3,"explanation":"제시문은 세조 때 편찬을 시작하여 성종 때 완성된 「경국대전」에 대한 설명이다. 성종은 경국대전을 완성하여 조선 통치의 기본 법전을 마련하였고, 집현전을 계승한 홍문관을 설치하였으며, 「동국통감」을 편찬하였다. 시무 28조는 고려 성종, 균역법과 속대전은 조선 영조, 대전통편은 정조 때의 일이다."},{"id":"J04","era":"조선 전기·후기","tag":"과전법과 직전법","passage":"고려 말 신진 사대부들은 토지 제도를 개편하여 {{과전법}}을 마련하였다. 이 제도에서는 경기도의 토지를 관리에게 지급하고 수조권만 인정하였으며, 소유권은 주지 않았다. 이후 직전법이 시행되면서 현직 관리에게만 토지가 지급되었다.","question":"이 제도에 대한 설명으로 옳은 것은?","choices":["직전법은 성종 때 시행되어 관리의 수조권을 없앴다.","과전법은 조선 건국 이후에 처음 마련되었다.","과전법에서는 관리에게 지급한 토지의 소유권까지 주었다.","과전법은 경기도의 토지를 대상으로 마련되었다.","직전법은 전·현직 관리 모두에게 토지를 지급하였다."],"answer":3,"explanation":"제시문은 고려 말 신진 사대부가 마련한 과전법에 대한 설명이다. 과전법은 경기도의 토지를 관리에게 지급하고 수조권만 인정하였으며, 1391년 공양왕 때 마련되어 조선 건국 후에도 유지되었다. 세조 때 시행된 직전법은 현직 관리에게만 수조권을 지급하였고, 성종 때 관수관급제가 시행되어 국가가 직접 조세를 거두었다."},{"id":"J05","era":"조선 전기·후기","tag":"사화의 전개","passage":"조선 전기에는 훈구 세력과 사림 세력이 대립하면서 여러 차례 {{사화}}가 일어났다. 연산군 때는 김종직의 조의제문이 문제가 되었고, 중종 때는 조광조 등이 추진한 개혁이 훈구 세력의 반발을 샀다.","question":"다음 사화를 시간 순서대로 옳게 나열한 것은?\nㄱ. 기묘사화\nㄴ. 무오사화\nㄷ. 을사사화\nㄹ. 갑자사화","choices":["ㄴ → ㄱ → ㄹ → ㄷ","ㄹ → ㄴ → ㄱ → ㄷ","ㄴ → ㄹ → ㄷ → ㄱ","ㄹ → ㄴ → ㄷ → ㄱ","ㄴ → ㄹ → ㄱ → ㄷ"],"answer":4,"explanation":"무오사화는 1498년 연산군 때 김종직의 조의제문이 문제가 되어 일어났고, 갑자사화는 1504년 연산군 때 폐비 윤씨 사건으로 일어났다. 기묘사화는 1519년 중종 때 조광조 등 사림이 화를 입은 사건이며, 을사사화는 1545년 명종 때 외척 간의 다툼 속에서 일어났다. 따라서 무오, 갑자, 기묘, 을사의 순서이다."},{"id":"J06","era":"조선 전기·후기","tag":"임진왜란","passage":"1592년 일본의 침략으로 전쟁이 시작되자 이순신은 옥포에서 처음으로 왜선을 격파하였고, 한산도 앞바다에서 {{학익진}}을 펼쳐 큰 승리를 거두었다. 전쟁 중에는 훈련도감이 설치되어 포수·사수·살수로 편성된 삼수병을 양성하였다.","question":"이 전쟁 중에 있었던 사실로 옳은 것은?","choices":["김종서가 6진을 개척하였다.","정봉수가 용골산성에서 몽골군을 물리쳤다.","권율이 행주산성에서 왜군을 물리쳤다.","최영이 홍산에서 왜구를 격퇴하였다.","윤관이 별무반을 이끌고 여진을 정벌하였다."],"answer":2,"explanation":"제시문은 1592년 시작된 임진왜란에 대한 설명이다. 전쟁 중 권율이 행주산성에서 왜군을 크게 물리쳤고, 이순신은 한산도 대첩 등에서 승리를 거두었다. 최영의 홍산 대첩, 윤관의 여진 정벌, 정봉수의 용골산성 전투는 고려 때의 일이며, 김종서의 6진 개척은 조선 세종 때의 일이다."},{"id":"J07","era":"조선 전기·후기","tag":"서원과 사액서원","passage":"16세기 이후 이 교육 기관은 선현에 대한 제사와 후진 양성을 함께 하였고, 주세붕이 세운 백운동서원이 그 시작으로 알려져 있다. 국왕이 이름을 내리고 서적과 토지를 준 {{사액서원}}은 향촌에서 특권을 누렸다.","question":"이 기관에 대한 설명으로 옳지 않은 것은?","choices":["사액서원은 국왕으로부터 이름과 토지를 받았다.","흥선대원군은 이 기관을 크게 늘려 향촌 세력을 키웠다.","향촌의 사족이 주도하여 세웠다.","선현에 대한 제사와 교육을 함께 하였다.","주세붕이 세운 백운동서원이 효시로 알려져 있다."],"answer":1,"explanation":"제시문은 조선 시대 서원에 대한 설명이다. 서원은 선현 제사와 후진 양성을 함께 하였고, 주세붕이 세운 백운동서원이 효시로 알려져 있다. 사액서원은 국왕에게 이름과 토지, 서적을 받아 특권을 누렸으며, 향촌 사족이 주도하여 세웠다. 흥선대원군은 1871년 전국의 서원을 대폭 철폐하여 향촌에서 세력을 키우던 사족을 견제하였다."},{"id":"J08","era":"조선 전기·후기","tag":"광해군 중립 외교·대동법","passage":"이 왕은 임진왜란 이후 황폐해진 산업을 회복하기 위해 양전을 실시하고, 경기도에서 {{대동법}}을 처음 시행하였다. 또한 명과 후금 사이에서 중립 외교를 펼쳤으며, 허준에게 명하여 「동의보감」을 완성하게 하였다.","question":"이 왕과 관련된 사실로 옳지 않은 것은?","choices":["인조반정으로 왕위에서 물러났다.","균역법을 실시하여 군포 부담을 줄였다.","경기도에서 대동법이 처음 실시되었다.","명과 후금 사이에서 중립 외교를 펼쳤다.","「동의보감」이 완성되었다."],"answer":1,"explanation":"제시문은 광해군에 대한 설명이다. 광해군은 전쟁으로 황폐해진 농촌을 회복하기 위해 양전을 실시하고 경기도에서 대동법을 처음 시행하였으며, 명과 후금 사이에서 중립 외교를 펼치고 「동의보감」을 완성하게 하였다. 1623년 인조반정으로 왕위에서 물러났다. 군포를 2필에서 1필로 줄인 균역법은 조선 영조가 실시한 정책이다."},{"id":"J09","era":"조선 전기·후기","tag":"병자호란과 북벌","passage":"이 전쟁은 청의 침입으로 시작되어 {{남한산성}}에서 47일간 항전한 끝에 강화로 마무리되었다. 전쟁 후 조선은 청과 군신 관계를 맺고, 소현세자와 봉림대군 등이 청에 인질로 끌려갔다.","question":"이 전쟁 이후의 사실로 옳은 것은?","choices":["임오군란이 일어났다.","효종이 북벌을 추진하며 어영청을 강화하였다.","선조가 의주로 피난하였다.","광해군이 인조반정으로 축출되었다.","강화도 조약이 체결되었다."],"answer":1,"explanation":"제시문은 1636년 청의 침입으로 일어난 병자호란에 대한 설명이다. 전쟁 후 조선은 청에 굴복하고 소현세자 등이 인질로 잡혀갔으며, 이후 효종은 청에 대한 복수와 북벌을 내세워 어영청을 정예 부대로 강화하였다. 선조의 의주 피난은 임진왜란, 광해군 축출은 1623년 인조반정, 강화도 조약은 1876년, 임오군란은 1882년의 일이다."},{"id":"J10","era":"조선 전기·후기","tag":"영조 균역법·속대전","passage":"이 왕은 군포를 1년에 2필에서 1필로 줄여 백성의 부담을 덜어 주는 {{균역법}}을 실시하였다. 부족한 재정은 결작과 선무군관포 등으로 보충하였으며, 탕평비를 세워 붕당의 폐해를 경계하였다.","question":"이 왕의 재위 시기에 있었던 사실로 옳은 것은?","choices":["「속대전」이 편찬되었다.","「경국대전」이 완성되었다.","「대전통편」이 편찬되었다.","「대전회통」이 편찬되었다.","「삼국유사」가 편찬되었다."],"answer":0,"explanation":"제시문은 군포 부담을 줄인 균역법을 실시한 조선 영조에 대한 설명이다. 영조는 균역법 외에도 탕평비를 세우고 신문고를 부활시켰으며, 「속대전」을 편찬하여 법전 체계를 정비하였다. 「경국대전」은 성종, 「대전통편」은 정조, 「대전회통」은 고종 때 편찬되었고, 「삼국유사」는 고려의 일연이 지었다."},{"id":"J11","era":"조선 전기·후기","tag":"정조 규장각·장용영","passage":"이 왕은 {{규장각}}을 설치하여 인재를 양성하고, 장용영을 두어 왕권을 뒷받침할 군사력을 갖추었다. 또한 수원에 화성을 건설하고, 서얼 출신에게도 관직에 나아갈 길을 열어 주었다.","question":"이 왕의 재위 시기에 있었던 사실로 옳지 않은 것은?","choices":["규장각이 설치되었다.","장용영이 창설되었다.","수원 화성이 건설되었다.","서얼 출신의 관직 진출이 허용되었다.","대동법이 전국적으로 확대되었다."],"answer":4,"explanation":"제시문은 규장각과 장용영을 두고 수원 화성을 건설한 정조에 대한 설명이다. 정조는 규장각을 통해 인재를 양성하고, 장용영으로 왕권을 강화하였으며, 서얼 출신의 관직 진출을 허용하였다. 대동법은 1608년 경기도에서 처음 시행되어 1708년 숙종 때 전국으로 확대되었으므로 정조의 정책이 아니다."},{"id":"J12","era":"조선 전기·후기","tag":"대동법","passage":"각 고을의 공물을 토지 결수에 따라 쌀·베·동전 등으로 거두는 이 제도는 광해군 때 경기도에서 처음 시행되었다. 이후 차츰 범위가 넓어져 숙종 때 전국으로 확대되었고, 관청에 물품을 공급하는 {{공인}}이 등장하는 계기가 되었다.","question":"이 제도에 대한 설명으로 옳지 않은 것은?","choices":["공인이 등장하는 계기가 되었다.","부담이 토지에 집중되어 지주의 반발을 샀다.","호구 수를 기준으로 공물을 거두었다.","광해군 때 경기도에서 처음 시행되었다.","숙종 때 전국으로 확대되었다."],"answer":2,"explanation":"제시문은 공납을 토지 결수에 따라 쌀·베·동전 등으로 내게 한 대동법에 대한 기록이다. 대동법은 광해군 때 경기도에서 처음 시행되어 숙종 때 전국으로 확대되었고, 관청에 물품을 공급하는 공인이 등장하였다. 부담이 토지에 집중되면서 지주들의 반발을 샀다. 공물을 호구 수를 기준으로 거두던 것은 대동법 이전의 방식이므로, 호구 수를 기준으로 삼았다는 설명은 옳지 않다."},{"id":"J13","era":"조선 전기·후기","tag":"실학자와 저서","passage":"조선 후기에는 현실 문제를 해결하려는 {{실학}}이 발달하였다. 이들은 토지 제도, 상공업, 국방 등 여러 분야에서 개혁안을 내놓았고, 청의 문물을 받아들일 것을 주장하거나 지방 행정의 개선을 강조하기도 하였다.","question":"다음 실학자와 저서의 연결이 옳은 것은?","choices":["유형원 - 「반계수록」에서 균전론을 주장하였다.","이익 - 「북학의」에서 소비를 늘려 생산을 자극하자고 하였다.","박지원 - 「성호사설」에서 한전론을 주장하였다.","정약용 - 「열하일기」에서 청의 문물을 소개하였다.","김정호 - 「대동여지도」를 만들고 「동국여지승람」을 편찬하였다."],"answer":0,"explanation":"유형원은 「반계수록」에서 토지를 균등하게 나누는 균전론을 주장하였다. 「북학의」의 소비론은 박제가, 「성호사설」의 한전론은 이익, 「열하일기」는 박지원의 저서이다. 김정호는 「대동여지도」를 제작하였으나 「동국여지승람」은 조선 전기 성현 등이 편찬하였다."},{"id":"J14","era":"조선 전기·후기","tag":"세도정치와 농민 봉기","passage":"이 시기에는 왕실의 외척이 권력을 독점하여 매관매직이 성행하였고, {{삼정이 문란}}해지면서 농민의 부담이 커졌다. 1811년에는 홍경래가 평안도에서 봉기하였고, 1862년에는 진주에서 시작된 농민 봉기가 전국으로 번졌다.","question":"이 시기의 사회 모습으로 옳은 것은?","choices":["서원이 대폭 정리되어 향촌의 유력자들이 몰락하였다.","동학 농민 운동으로 집강소가 설치되었다.","대동법이 처음 시행되었다.","공명첩과 납속책으로 신분 상승을 꾀하는 사람이 늘었다.","균역법이 실시되어 군포 부담이 줄었다."],"answer":3,"explanation":"제시문은 외척이 권력을 독점한 세도정치 시기의 모습을 담고 있다. 이 시기에는 매관매직이 성행하고 삼정이 문란해졌으며, 공명첩이나 납속책으로 신분을 상승하려는 사람이 늘어나 양반의 수가 크게 증가하였다. 홍경래의 난(1811)과 임술 농민 봉기(1862)도 이 시기에 일어났다. 균역법은 영조, 서원 철폐는 흥선대원군, 집강소는 1894년 동학 농민 운동 때의 일이며, 대동법은 1608년에 시작되었다."},{"id":"M01","era":"개항기·대한제국·일제강점기","tag":"흥선대원군 개혁","passage":"이 인물은 집권 후 경복궁을 다시 지으면서 당백전을 발행하였고, 전국에 600여 개에 이르던 서원을 47개만 남기고 철폐하였다. 또한 양반에게도 군포를 부과하는 {{호포법}}을 실시하고, 척화비를 세워 서양과의 통상을 거부하는 뜻을 밝혔다.","question":"이 인물의 정책으로 옳지 않은 것은?","choices":["경복궁 중건을 위해 당백전을 발행하였다.","척화비를 세워 통상 수교 거부 의지를 밝혔다.","균역법을 실시하여 군포를 2필에서 1필로 줄였다.","서원을 대폭 철폐하였다.","호포법을 실시하여 양반에게도 군포를 부과하였다."],"answer":2,"explanation":"제시문은 흥선대원군의 개혁 정책에 대한 설명이다. 흥선대원군은 서원을 철폐하고 호포법을 실시하여 양반의 특권을 축소하였으며, 경복궁 중건을 위해 당백전을 발행하고 척화비를 세워 통상 수교 거부 의지를 드러냈다. 균역법은 조선 영조가 실시한 정책이므로 흥선대원군의 정책이 아니다."},{"id":"M02","era":"개항기·대한제국·일제강점기","tag":"강화도 조약","passage":"이 조약은 1876년 강화도에서 체결된 조선 최초의 근대적 조약이다. 조선은 자주국이며 일본과 대등한 권리를 가진다는 조항과 함께, {{부산 외 2개 항구}}를 열어 일본의 무역을 허락하고, 일본 선박이 해안을 측량하도록 허용하였다.","question":"이 조약의 내용으로 옳은 것은?","choices":["일본군의 주둔을 허용하였다.","부산 외에 원산과 인천을 개항하였다.","청의 알선으로 체결되었다.","거중조정 조항이 포함되었다.","일본의 치외법권을 인정하지 않았다."],"answer":1,"explanation":"제시문은 1876년 체결된 강화도 조약에 대한 설명이다. 이 조약으로 조선은 부산 외에 원산과 인천을 개항하고, 일본에 해안 측량권과 치외법권을 허용하였으며, 일본 공사의 서울 주재를 인정하였다. 청의 알선으로 맺어진 조미 수호 통상 조약에는 거중조정 조항이 들어갔고, 일본군의 주둔은 1882년 임오군란 이후 체결된 제물포 조약에서 허용되었다."},{"id":"M03","era":"개항기·대한제국·일제강점기","tag":"갑신정변","passage":"1884년, 개화파 인사들은 청의 간섭에서 벗어나 자주적인 근대 국가를 세우려고 우정총국 개국 축하연을 기회로 정변을 일으켰다. 이들은 {{14개조 정강}}을 발표하며 청에 대한 사대 폐지와 인민 평등권 확립, 지조법 개혁 등을 주장하였으나 3일 만에 실패하였다.","question":"이 사건에 대한 설명으로 옳은 것은?","choices":["구식 군인에 대한 차별이 원인이 되었다.","동학 농민군과 정부의 전주 화약 이후에 일어났다.","대한제국이 선포되는 직접적 계기가 되었다.","청군의 개입으로 실패하고 톈진 조약이 체결되는 계기가 되었다.","흥선대원군이 다시 집권하는 계기가 되었다."],"answer":3,"explanation":"제시문은 1884년 김옥균 등 급진 개화파가 일으킨 갑신정변에 대한 설명이다. 갑신정변은 청군의 개입으로 3일 만에 실패하였고, 이때 청과 일본이 군대를 파견한 것이 톈진 조약 체결의 계기가 되었다. 흥선대원군의 재집권과 구식 군인의 차별은 임오군란의 배경이며, 전주 화약은 1894년 동학 농민 운동, 대한제국 선포는 1897년의 일이다."},{"id":"M04","era":"개항기·대한제국·일제강점기","tag":"동학 농민 운동 전개","passage":"1894년, 고부에서 농민들이 군수의 학정에 맞서 봉기한 뒤 이 운동은 전국으로 번졌다. 농민군은 황토현에서 관군을 물리치고 전주성을 점령하였으며, 정부와 화약을 맺은 뒤 {{집강소}}를 설치하여 폐정 개혁을 추진하였다.","question":"다음 사건을 시간 순서대로 옳게 나열한 것은?\nㄱ. 농민군이 전주성을 점령한 뒤 정부와 화약을 맺었다.\nㄴ. 고부에서 농민들이 군수의 학정에 맞서 봉기하였다.\nㄷ. 일본군과 관군이 우금치에서 농민군을 공격하였다.\nㄹ. 농민군이 황토현에서 관군을 물리쳤다.","choices":["ㄹ → ㄴ → ㄷ → ㄱ","ㄴ → ㄹ → ㄱ → ㄷ","ㄴ → ㄱ → ㄹ → ㄷ","ㄹ → ㄴ → ㄱ → ㄷ","ㄴ → ㄹ → ㄷ → ㄱ"],"answer":1,"explanation":"동학 농민 운동은 1894년 고부에서 군수의 학정에 맞서 시작되었다. 농민군은 황토현 전투에서 관군을 물리치고 전주성까지 점령한 뒤 정부와 전주 화약을 맺었고, 이후 집강소를 설치하여 폐정 개혁을 추진하였다. 일본군이 개입하자 다시 봉기하였으나 우금치 전투에서 패배하였다. 따라서 고부 봉기, 황토현 전투, 전주 화약, 우금치 전투의 순서이다."},{"id":"M05","era":"개항기·대한제국·일제강점기","tag":"갑오개혁","passage":"이 개혁은 1894년 일본의 압력 속에 추진되었으며, {{군국기무처}}를 중심으로 이루어진 제1차 개혁에서는 신분제를 폐지하고 과거제를 없애는 등 사회 전반의 개혁을 시도하였다.","question":"이 개혁이 추진된 시기에 있었던 사실로 옳은 것은?","choices":["청일 전쟁이 일어나 일본이 조선에 대한 영향력을 높였다.","임오군란이 일어나 흥선대원군이 재집권하였다.","갑신정변으로 개화파 정부가 수립되었다.","러일 전쟁에서 일본이 승리하였다.","을사늑약이 체결되어 외교권이 박탈되었다."],"answer":0,"explanation":"제시문은 1894년 군국기무처를 중심으로 추진된 갑오개혁에 대한 설명이다. 갑오개혁은 청일 전쟁이 일어난 1894년에 시작되었고, 신분제와 과거제를 폐지하고 재정을 호조로 일원화하는 등 근대적 개혁을 추진하였다. 임오군란(1882)과 갑신정변(1884)은 그 이전, 러일 전쟁(1904)과 을사늑약(1905)은 그 이후의 일이다."},{"id":"M06","era":"개항기·대한제국·일제강점기","tag":"대한제국 선포","passage":"1897년, 고종은 환구단에서 하늘에 제사를 지내고 황제의 자리에 올라 이 나라를 선포하였다. 이어 원수부를 설치하여 군사권을 장악하고, {{구본신참}}을 내세워 개혁을 추진하였으며, 대한국 국제를 반포하였다.","question":"이 나라가 선포되기까지의 과정으로 옳은 것은?","choices":["을미사변 이후 고종이 러시아 공사관으로 피신한 뒤 선포되었다.","갑신정변의 결과로 선포되었다.","동학 농민 운동의 요구로 선포되었다.","청일 전쟁의 강화 조건으로 선포되었다.","을사늑약 이후 독립을 선언하며 선포되었다."],"answer":0,"explanation":"제시문은 1897년 고종이 환구단에서 제사를 지내고 선포한 대한제국에 대한 설명이다. 1895년 을미사변으로 명성황후가 시해되자 고종은 1896년 러시아 공사관으로 피신하는 아관파천을 단행하였고, 이후 환궁하여 대한제국을 선포하였다. 대한제국은 원수부를 두고 구본신참을 내세워 광무개혁을 추진하였다."},{"id":"M07","era":"개항기·대한제국·일제강점기","tag":"독립협회","passage":"이 단체는 1896년 서재필 등이 창립하여 자주 국권과 자유 민권, 자강 개혁을 내걸고 활동하였다. 만민 공동회를 열어 정부의 친러 정책을 비판하였고, 관민 공동회에서 {{헌의 6조}}를 결의하였으며, 러시아의 절영도 조차 요구를 저지하였다.","question":"이 단체의 활동으로 옳지 않은 것은?","choices":["대성학교를 세워 민족 교육을 실시하였다.","만민 공동회를 열어 여론을 모았다.","관민 공동회에서 헌의 6조를 결의하였다.","러시아의 절영도 조차 요구를 저지하였다.","중추원을 개편하여 의회를 설치하려 하였다."],"answer":0,"explanation":"제시문은 1896년 창립된 독립협회에 대한 설명이다. 독립협회는 만민 공동회와 관민 공동회를 열어 자주 국권과 민권 신장을 주장하였고, 헌의 6조를 결의하며 중추원을 개편하여 의회를 설치하려 하였다. 또한 러시아의 절영도 조차 요구를 저지하였다. 대성학교는 1908년 신민회 계열 인사들이 세운 학교로 독립협회의 활동과 거리가 있다."},{"id":"M08","era":"개항기·대한제국·일제강점기","tag":"을사늑약과 국권 피탈","passage":"1905년, 일본은 이 조약을 강제로 체결하여 대한제국의 {{외교권}}을 빼앗았다. 이에 저항하여 민영환 등이 자결하고, 장지연이 「황성신문」에 논설을 실어 조약의 부당함을 알렸다.","question":"이 조약 이후의 사실로 옳은 것은?","choices":["갑신정변이 일어났다.","대한제국이 선포되었다.","강화도 조약이 체결되었다.","고종이 헤이그에 특사를 파견한 것이 빌미가 되어 강제 퇴위하였다.","동학 농민 운동이 일어났다."],"answer":3,"explanation":"제시문은 1905년 외교권을 박탈한 을사늑약에 대한 설명이다. 을사늑약 이후 고종은 1907년 헤이그 만국 평화 회의에 특사를 파견하여 조약의 부당함을 알리려 하였고, 이가 빌미가 되어 강제 퇴위하였다. 그 뒤 정미의병이 일어나 13도 창의군이 서울 진공 작전을 벌였고, 1910년 국권이 완전히 빼앗겼다. 동학 농민 운동(1894), 갑신정변(1884), 대한제국 선포(1897), 강화도 조약(1876)은 모두 그 이전의 일이다."},{"id":"M09","era":"개항기·대한제국·일제강점기","tag":"1910년대 무단 통치","passage":"이 시기 일제는 헌병 경찰을 앞세운 무단 통치를 시행하였고, 조선 태형령을 시행하고 {{회사령}}을 공포하여 민족 기업의 성장을 막았다. 또한 토지 조사 사업을 통해 토지 소유권을 확립한다는 명분으로 농민의 토지를 빼앗았다.","question":"이 시기의 통치 방식에 대한 설명으로 옳지 않은 것은?","choices":["회사령이 공포되어 회사 설립이 허가제가 되었다.","토지 조사 사업으로 토지 소유 관계를 조사하였다.","황국 신민 서사를 강요하고 창씨개명을 실시하였다.","헌병 경찰이 통치의 중심이 되었다.","조선 태형령이 시행되었다."],"answer":2,"explanation":"제시문은 1910년대 무단 통치에 대한 설명이다. 일제는 헌병 경찰을 중심으로 통치하고, 조선 태형령과 회사령을 시행하였으며, 토지 조사 사업으로 토지를 빼앗았다. 황국 신민 서사 암송과 창씨개명은 1930~40년대 민족 말살 통치 시기의 일이다."},{"id":"M10","era":"개항기·대한제국·일제강점기","tag":"3·1 운동","passage":"1919년 3월 1일, {{민족 대표 33인}}이 태화관에서 독립 선언서를 낭독하고, 학생과 시민들이 만세 시위를 벌였다. 이 운동은 전국과 국외로 퍼졌으며, 일제가 이른바 문화 통치를 내세우는 계기가 되었다.","question":"이 운동의 결과로 옳은 것은?","choices":["독립 협회가 창립되었다.","신민회가 조직되었다.","광주 학생 항일 운동이 일어났다.","한국광복군이 창설되었다.","대한민국 임시 정부가 수립되는 계기가 되었다."],"answer":4,"explanation":"제시문은 1919년 3·1 운동에 대한 설명이다. 3·1 운동은 전국과 국외로 확산되었고, 이 운동을 계기로 상하이에서 대한민국 임시 정부가 수립되었다. 일제는 3·1 운동 이후 무단 통치를 바꾸어 문화 통치를 내세웠다. 독립 협회(1896), 신민회(1907), 광주 학생 항일 운동(1929), 한국광복군(1940)은 각각 다른 시기의 일이다."},{"id":"M11","era":"개항기·대한제국·일제강점기","tag":"대한민국 임시 정부","passage":"이 정부는 1919년 상하이에서 수립되어 {{연통제}}와 교통국을 두어 국내와 연락하였고, 독립 공채를 발행하여 자금을 마련하였다. 1940년에는 충칭에서 한국광복군을 창설하여 무장 투쟁을 이어 갔다.","question":"이 정부의 활동으로 옳지 않은 것은?","choices":["연통제를 실시하여 국내와 비밀리에 연락하였다.","독립 공채를 발행하여 자금을 마련하였다.","한국광복군을 창설하였다.","대통령에 이승만을 선출하였다.","조선 건국 준비 위원회를 조직하였다."],"answer":4,"explanation":"제시문은 1919년 수립된 대한민국 임시 정부에 대한 설명이다. 임시 정부는 연통제와 교통국을 두어 국내와 연락하고 독립 공채를 발행하였으며, 이승만을 초대 대통령으로 선출하였다. 1940년에는 충칭에서 한국광복군을 창설하였다. 조선 건국 준비 위원회는 1945년 광복 직후 여운형 등이 조직한 단체이다."},{"id":"M12","era":"개항기·대한제국·일제강점기","tag":"의열단","passage":"이 단체는 1919년 만주 지린에서 조직되었고, 신채호가 「{{조선 혁명 선언}}」을 작성하여 민중 직접 혁명을 주장하였다. 단원들은 김상옥의 종로 경찰서 폭탄 투척, 나석주의 동양 척식 주식회사 폭탄 투척 등 의열 투쟁을 벌였다.","question":"이 단체에 대한 설명으로 옳지 않은 것은?","choices":["의열 투쟁으로 식민 통치 기관을 공격하였다.","이봉창과 윤봉길이 상하이에서 의거를 일으켰다.","만주에서 조직되어 국내와 만주를 오가며 활동하였다.","김원봉 등이 조직하였다.","신채호가 조선 혁명 선언을 작성하였다."],"answer":1,"explanation":"제시문은 1919년 만주 지린에서 김원봉 등이 조직한 의열단에 대한 설명이다. 의열단은 신채호의 「조선 혁명 선언」을 행동 지침으로 삼아 김상옥과 나석주 등의 의열 투쟁을 벌였다. 이봉창의 일왕 행렬 폭탄 투척과 윤봉길의 훙커우 공원 의거는 1930년대 한인 애국단의 활동이다."},{"id":"M13","era":"개항기·대한제국·일제강점기","tag":"1920년대 사회 운동","passage":"1920년대에는 실력을 키워 민족의 역량을 기르자는 운동이 전개되었다. 평양에서 조만식 등을 중심으로 토산품 애용을 권하는 {{물산 장려 운동}}이 일어났고, 교육 기회를 넓히려는 민립 대학 설립 운동도 추진되었다.","question":"이 시기의 사회 운동으로 옳지 않은 것은?","choices":["민립 대학 설립 운동이 전개되었다.","진주에서 형평 운동이 일어났다.","원산에서 노동자 총파업이 일어났다.","대구에서 국채 보상 운동이 시작되었다.","물산 장려 운동이 전개되었다."],"answer":3,"explanation":"제시문은 1920년대 실력 양성 운동에 대한 설명이다. 이 시기에는 물산 장려 운동과 민립 대학 설립 운동이 전개되었고, 진주에서는 백정에 대한 차별 철폐를 주장하는 형평 운동이 일어났으며, 1929년에는 원산에서 노동자 총파업이 벌어졌다. 브나로드 운동은 1930년대에 전개되었다. 국채 보상 운동은 1907년 대구에서 시작된 운동이다."},{"id":"M14","era":"개항기·대한제국·일제강점기","tag":"민족 말살 통치","passage":"이 시기 일제는 황국 신민 서사를 강요하고, 창씨개명을 실시하였으며, {{국가 총동원법}}을 공포하여 조선인을 전쟁에 동원하였다. 또한 신사 참배를 강요하고, 조선어 사용을 억압하였다.","question":"이 시기의 사실로 옳지 않은 것은?","choices":["국가 총동원법을 공포하였다.","신사 참배를 강요하였다.","회사령을 공포하여 회사 설립을 허가제로 하였다.","황국 신민 서사를 강요하였다.","창씨개명을 실시하였다."],"answer":2,"explanation":"제시문은 1930~40년대 민족 말살 통치에 대한 설명이다. 일제는 황국 신민 서사 암송과 신사 참배를 강요하고, 창씨개명을 실시하였으며, 국가 총동원법으로 인력과 물자를 수탈하였다. 회사령은 1910년에 공포된 것으로 1910년대 무단 통치 시기의 정책이다."},{"id":"H01","era":"광복 이후~현대","tag":"광복 직후 좌우 합작","passage":"1945년 12월 모스크바에서 열린 삼국 외상 회의에서 신탁 통치안이 결정되자 좌우 세력의 반응이 갈렸다. 이후 미소 공동 위원회가 열렸으나 의견이 맞지 않아 결렬되었고, 여운형과 김규식 등은 {{좌우 합작}} 운동을 추진하였다.","question":"이 시기의 사실로 옳은 것은?","choices":["좌우 합작 위원회가 구성되어 통일 정부 수립을 도모하였다.","5·10 총선거가 실시되어 대한민국 정부가 수립되었다.","6·25 전쟁이 일어났다.","4·19 혁명이 일어났다.","유신 헌법이 공포되었다."],"answer":0,"explanation":"제시문은 광복 직후 모스크바 삼국 외상 회의와 미소 공동 위원회를 둘러싼 상황을 담고 있다. 1946년 여운형과 김규식 등은 좌우 합작 위원회를 구성하여 통일 정부 수립을 도모하였다. 5·10 총선거(1948), 6·25 전쟁(1950), 4·19 혁명(1960), 유신 헌법(1972)은 모두 그 이후의 일이다."},{"id":"H02","era":"광복 이후~현대","tag":"6·25 전쟁 전개","passage":"1950년 6월 북한군의 남침으로 시작된 이 전쟁은 {{낙동강 방어선}}까지 밀렸다가 인천 상륙 작전으로 전세가 뒤집혔다. 이후 중국군이 개입하면서 다시 서울을 빼앗겼고, 1953년 7월 휴전 협정으로 끝났다.","question":"다음 사건을 시간 순서대로 옳게 나열한 것은?\nㄱ. 인천 상륙 작전이 성공하였다.\nㄴ. 북한군이 낙동강 방어선까지 남하하였다.\nㄷ. 중국군이 개입하여 서울이 다시 빼앗겼다.\nㄹ. 휴전 협정이 체결되었다.","choices":["ㄱ → ㄴ → ㄹ → ㄷ","ㄴ → ㄱ → ㄹ → ㄷ","ㄴ → ㄱ → ㄷ → ㄹ","ㄱ → ㄴ → ㄷ → ㄹ","ㄴ → ㄷ → ㄱ → ㄹ"],"answer":2,"explanation":"6·25 전쟁은 1950년 6월 북한군의 남침으로 시작되었다. 북한군이 낙동강 방어선까지 남하하였으나 9월 인천 상륙 작전이 성공하면서 전세가 바뀌었다. 중국군이 개입하자 서울을 다시 빼앗겼고, 1953년 7월 휴전 협정이 체결되었다. 따라서 낙동강, 인천 상륙, 중국군 개입, 휴전의 순서이다."},{"id":"H03","era":"광복 이후~현대","tag":"4·19 혁명","passage":"1960년 3월, 이승만 정부는 대통령과 부통령을 뽑는 선거에서 부정을 저질렀다. 마산에서 시위 도중 실종된 학생의 시신이 발견되자 시민들의 분노가 커졌고, 대학 교수단과 학생들의 시위가 이어지면서 결국 {{대통령이 하야하였다}}.","question":"이 사건의 결과로 옳은 것은?","choices":["5·16 군사 정변이 일어났다.","3·15 부정 선거가 실시되었다.","신군부가 계엄을 전국으로 확대하였다.","내각 책임제를 채택한 헌법 개정으로 장면 내각이 출범하였다.","유신 체제가 시작되었다."],"answer":3,"explanation":"제시문은 1960년 3·15 부정 선거에 항의하는 4·19 혁명에 대한 설명이다. 이 혁명으로 이승만 대통령이 하야하고, 내각 책임제를 채택한 헌법 개정을 거쳐 장면 내각이 출범하였다. 유신 체제는 1972년, 5·16 군사 정변은 1961년, 5·18 민주화 운동 당시의 계엄 확대는 1980년의 일이다."},{"id":"H04","era":"광복 이후~현대","tag":"5·16 군사 정변과 경제 개발","passage":"1961년, 군부 세력이 정변을 일으켜 {{국가 재건 최고 회의}}를 설치하고 정치에 개입하였다. 이들은 경제 개발 5개년 계획을 추진하여 수출 주도형 공업화를 이루고자 하였고, 1965년에는 일본과 국교를 정상화하는 협정을 맺었다.","question":"이 시기의 사실로 옳지 않은 것은?","choices":["한일 협정이 체결되었다.","베트남 전쟁에 파병되었다.","금융 실명제가 실시되었다.","국가 재건 최고 회의가 설치되었다.","경제 개발 5개년 계획이 추진되었다."],"answer":2,"explanation":"제시문은 1961년 5·16 군사 정변 이후의 상황을 담고 있다. 국가 재건 최고 회의를 설치한 군부는 경제 개발 5개년 계획을 추진하고 1965년 한일 협정을 체결하였으며, 베트남 전쟁에 파병하였다. 금융 실명제는 1993년 김영삼 정부에서 실시되었다."},{"id":"H05","era":"광복 이후~현대","tag":"유신 체제와 부마 항쟁","passage":"1972년, 대통령은 동원령을 내려 국회를 해산하고 헌법 개정안을 국민 투표에 부쳤다. 새 헌법에는 대통령의 권한이 크게 강화되고, 대통령을 {{통일 주체 국민 회의}}에서 선출하는 내용이 담겼다.","question":"이 체제에서 있었던 사실로 옳은 것은?","choices":["4·19 혁명이 일어났다.","부마 민주 항쟁이 일어났다.","6월 민주 항쟁이 일어났다.","5·18 민주화 운동이 일어났다.","3·15 부정 선거가 실시되었다."],"answer":1,"explanation":"제시문은 1972년 10월 유신에 대한 설명이다. 유신 체제에서는 대통령의 권한이 강화되고 대통령을 통일 주체 국민 회의에서 선출하였으며, 긴급 조치로 국민의 기본권이 제한되었다. 이 체제 말기인 1979년 부산과 마산에서 부마 민주 항쟁이 일어났다. 5·18 민주화 운동(1980), 6월 민주 항쟁(1987), 4·19 혁명과 3·15 부정 선거(1960)는 유신 체제 이전이나 이후의 일이다."},{"id":"H06","era":"광복 이후~현대","tag":"5·18 민주화 운동","passage":"1980년 5월, 신군부는 계엄을 전국으로 확대하고 비상 계엄령을 선포하였다. 이에 맞서 광주에서는 시민들이 자발적으로 {{시민군}}을 조직하여 계엄군에 저항하였고, 5월 27일 새벽 계엄군의 진압으로 많은 희생이 발생하였다.","question":"이 사건이 일어나기 직전에 있었던 사실로 옳은 것은?","choices":["박정희 대통령이 김재규에게 암살되었다.","4·19 혁명으로 이승만이 하야하였다.","3·1 운동이 일어났다.","유신 헌법이 공포되었다.","6월 민주 항쟁이 일어났다."],"answer":0,"explanation":"제시문은 1980년 5·18 민주화 운동에 대한 설명이다. 1979년 10월 박정희 대통령이 김재규에게 암살된 뒤 신군부가 12·12 사태로 권력을 장악하였고, 1980년 5월 계엄을 전국으로 확대하였다. 이에 맞서 광주 시민들이 시민군을 조직하여 저항하였다. 4·19 혁명(1960), 유신 헌법(1972), 6월 민주 항쟁(1987)은 각각 다른 시기의 일이다."},{"id":"H07","era":"광복 이후~현대","tag":"6월 민주 항쟁","passage":"1987년, 박종철 고문 치사 사건의 진상이 알려지고, 정부가 {{4·13 호헌 조치}}로 대통령 직선제 개헌 요구를 막자 시민들의 저항이 거세졌다. 이한열이 최루탄에 맞아 쓰러진 뒤 시위는 전국으로 확산되었고, 결국 정부는 대통령 직선제를 받아들였다.","question":"이 사건의 결과로 옳은 것은?","choices":["유신 헌법이 공포되었다.","내각 책임제 헌법이 개정되었다.","국가 보위 비상 대책 위원회가 설치되었다.","신군부가 계엄을 전국으로 확대하였다.","5년 단임의 대통령 직선제를 내용으로 한 헌법이 마련되었다."],"answer":4,"explanation":"제시문은 1987년 6월 민주 항쟁에 대한 설명이다. 박종철 고문 치사 사건과 4·13 호헌 조치, 이한열의 희생을 계기로 전국적인 시위가 일어났고, 정부는 6·29 선언으로 대통령 직선제를 받아들였다. 그 결과 5년 단임의 대통령 직선제를 담은 헌법이 마련되었다. 유신 헌법(1972), 내각 책임제 개헌(1960), 국가 보위 비상 대책 위원회(1980)는 다른 시기의 일이다."},{"id":"H08","era":"광복 이후~현대","tag":"남북 관계의 전개","passage":"냉전이 끝나면서 남북 관계에도 변화가 생겼다. 남과 북은 1991년 유엔에 동시에 가입하였고, 그해 말 {{남북 기본 합의서}}를 채택하여 화해와 불가침, 교류 협력을 약속하였다. 이후 2000년과 2018년에 남북 정상 회담이 열려 공동 선언이 발표되었다.","question":"다음 남북 사이의 합의를 시간 순서대로 옳게 나열한 것은?\nㄱ. 남북 기본 합의서를 채택하였다.\nㄴ. 6·15 남북 공동 선언을 발표하였다.\nㄷ. 판문점 선언을 발표하였다.\nㄹ. 남북이 유엔에 동시에 가입하였다.","choices":["ㄹ → ㄴ → ㄱ → ㄷ","ㄹ → ㄱ → ㄴ → ㄷ","ㄱ → ㄹ → ㄴ → ㄷ","ㄹ → ㄱ → ㄷ → ㄴ","ㄱ → ㄹ → ㄷ → ㄴ"],"answer":1,"explanation":"남과 북은 1991년 9월 유엔에 동시에 가입하였고, 그해 12월 남북 기본 합의서를 채택하였다. 2000년 남북 정상 회담에서 6·15 남북 공동 선언이 발표되었고, 2018년에는 판문점 선언이 발표되었다. 따라서 유엔 동시 가입, 남북 기본 합의서, 6·15 공동 선언, 판문점 선언의 순서이다."}];
+const ERA_SHORT = {
+  "선사·고조선·여러 나라":"선사·고조선",
+  "삼국·남북국":"삼국·남북국",
+  "고려":"고려",
+  "조선 전기·후기":"조선",
+  "개항기·대한제국·일제강점기":"개항기·일제",
+  "광복 이후~현대":"현대"
+};
+const ERA_BADGE = {
+  "선사·고조선·여러 나라":"선",
+  "삼국·남북국":"삼",
+  "고려":"고",
+  "조선 전기·후기":"조",
+  "개항기·대한제국·일제강점기":"개",
+  "광복 이후~현대":"현"
+};
+const ERAS = [];
+DATA.forEach(q => { if(ERAS.indexOf(q.era) < 0) ERAS.push(q.era); });
+const KEY = "jbsw9_history_v1";
+const ROMAN = ["①","②","③","④","⑤"];
+const ALL = "__ALL__";
+const SET_SIZE = 25;   // 전 시대 덱에서 한 세트로 꺼내는 문항 수
+
+let state = load();
+let session = null;    // {ids, label, i, answers, total, scope, endless, pass, cumOk, cumTotal}
+let answeredThis = false;
+let cur = null;        // {q, choices, answer, order}
+let memoTimer = null;
+
+/* ---------- storage ---------- */
+function load(){
+  try{
+    const raw = localStorage.getItem(KEY);
+    if(raw){
+      const s = JSON.parse(raw);
+      if(s && typeof s === "object"){
+        const m = {};
+        if(s.m && typeof s.m === "object"){
+          for(const k in s.m){
+            const v = s.m[k];
+            if(v && typeof v === "object" && typeof v.text === "string") m[k] = {text:v.text, t:Number(v.t)||0};
+            else if(typeof v === "string") m[k] = {text:v, t:0};
+          }
+        }
+        return {
+          a:(s.a && typeof s.a === "object") ? s.a : {},
+          bm:Array.isArray(s.bm) ? s.bm.slice() : [],
+          m:m,
+          theme:s.theme || "",
+          deck:(s.deck && typeof s.deck === "object") ? s.deck : {}
+        };
+      }
+    }
+  }catch(e){}
+  return {a:{}, bm:[], m:{}, theme:"", deck:{}};
+}
+function save(){
+  try{ localStorage.setItem(KEY, JSON.stringify(state)); }catch(e){}
+}
+
+/* ---------- theme ---------- */
+function applyTheme(){
+  const t = state.theme || (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  document.documentElement.setAttribute("data-theme", t);
+  document.getElementById("themeBtn").textContent = t === "dark" ? "☀️" : "🌙";
+  const meta = document.querySelector('meta[name="theme-color"]');
+  if(meta) meta.setAttribute("content", t === "dark" ? "#0f1216" : "#f4f6f9");
+}
+document.getElementById("themeBtn").onclick = () => {
+  const now = document.documentElement.getAttribute("data-theme");
+  state.theme = now === "dark" ? "light" : "dark";
+  save(); applyTheme();
+};
+
+/* ---------- helpers ---------- */
+const byId = id => DATA.find(q => q.id === id);
+function eraStats(era){
+  const list = DATA.filter(q => q.era === era);
+  let solved = 0, ok = 0;
+  list.forEach(q => { const r = state.a[q.id]; if(r){ solved++; if(r.ok) ok++; } });
+  return {total:list.length, solved, ok, rate: solved ? Math.round(ok/solved*100) : 0};
+}
+function overall(){
+  let solved = 0, ok = 0;
+  DATA.forEach(q => { const r = state.a[q.id]; if(r){ solved++; if(r.ok) ok++; } });
+  return {total:DATA.length, solved, ok, wrong:solved-ok, rate: solved ? Math.round(ok/solved*100) : 0};
+}
+function wrongIds(){ return DATA.filter(q => state.a[q.id] && !state.a[q.id].ok).map(q => q.id); }
+function toast(msg){
+  const el = document.getElementById("toast");
+  el.textContent = msg; el.classList.add("show");
+  clearTimeout(el._t); el._t = setTimeout(() => el.classList.remove("show"), 1600);
+}
+function rand(n){ return Math.floor(Math.random() * n); }
+function shuffle(arr){
+  const a = arr.slice();
+  for(let i = a.length - 1; i > 0; i--){
+    const j = rand(i + 1);
+    const t = a[i]; a[i] = a[j]; a[j] = t;
+  }
+  return a;
+}
+function esc(s){
+  return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+}
+/* {{...}} marks the underlined key phrase inside a passage or question */
+function rich(s){
+  return esc(s).replace(/\{\{([\s\S]*?)\}\}/g, '<u>$1</u>');
+}
+function showOnly(id){
+  ["view-home","view-eras","view-quiz","view-result","view-wrong","view-bookmark","view-memo"].forEach(v => {
+    document.getElementById(v).classList.toggle("hidden", v !== id);
+  });
+  window.scrollTo(0,0);
+}
+
+/* ---------- per-question memo ---------- */
+function memoText(id){
+  const m = state.m[id];
+  return m ? String(m.text || "") : "";
+}
+function memoStore(id, text){
+  text = String(text == null ? "" : text);
+  if(!text.replace(/\s/g, "")){
+    if(state.m[id]){ delete state.m[id]; save(); }
+    return;
+  }
+  state.m[id] = {text:text, t:Date.now()};
+  save();
+}
+function memoQueue(id, text){
+  if(memoTimer) clearTimeout(memoTimer);
+  memoTimer = setTimeout(() => {
+    memoTimer = null;
+    memoStore(id, text);
+    setMemoState("저장됨");
+  }, 350);
+}
+function memoFlush(id, text){
+  if(memoTimer){ clearTimeout(memoTimer); memoTimer = null; }
+  memoStore(id, text);
+}
+function memoDelete(id){
+  if(state.m[id]){ delete state.m[id]; save(); return true; }
+  return false;
+}
+function memoIds(){
+  return Object.keys(state.m).filter(id => byId(id) && memoText(id).replace(/\s/g,""));
+}
+function setMemoState(txt){
+  const el = document.getElementById("memoState");
+  if(el) el.textContent = txt;
+}
+
+/* ---------- navigation ---------- */
+const tabs = document.querySelectorAll("nav.tabbar button");
+tabs.forEach(b => b.onclick = () => {
+  const t = b.dataset.tab;
+  tabs.forEach(x => x.classList.toggle("on", x === b));
+  if(t === "home"){ renderHome(); showOnly("view-home"); }
+  if(t === "eras"){ renderEras(); showOnly("view-eras"); }
+  if(t === "wrong"){ renderWrong(); showOnly("view-wrong"); }
+  if(t === "bookmark"){ renderBookmark(); showOnly("view-bookmark"); }
+  if(t === "memo"){ renderMemo(); showOnly("view-memo"); }
+});
+
+/* ---------- home ---------- */
+function renderHome(){
+  const o = overall();
+  document.getElementById("homeBig").textContent = o.solved + " / " + o.total;
+  document.getElementById("homeBar").style.width = Math.round(o.solved/o.total*100) + "%";
+  document.getElementById("homePct").textContent = "정답률 " + o.rate + "%";
+  document.getElementById("homeLeft").textContent = "남은 문항 " + (o.total - o.solved);
+  document.getElementById("stSolved").textContent = o.solved;
+  document.getElementById("stRate").textContent = o.rate + "%";
+  document.getElementById("stWrong").textContent = o.wrong;
+  document.getElementById("stMark").textContent = state.bm.length;
+  document.getElementById("stMemo").textContent = memoIds().length;
+  document.getElementById("stLeft").textContent = o.total - o.solved;
+
+  document.getElementById("rateList").innerHTML = ERAS.map(e => {
+    const st = eraStats(e);
+    const pct = st.total ? Math.round(st.ok/st.total*100) : 0;
+    return '<div class="srow"><div style="flex:1">' +
+      '<div class="nm">' + esc(ERA_SHORT[e]) + '</div>' +
+      '<div class="track"><i style="width:' + pct + '%"></i></div>' +
+      '<div class="muted" style="margin-top:4px">' + st.solved + '/' + st.total + ' 풀이 · ' + st.rate + '%</div>' +
+      '</div><div class="pct">' + pct + '%</div></div>';
+  }).join("");
+
+  document.getElementById("eraListHome").innerHTML = eraCards(true);
+  bindEraCards();
+  document.getElementById("btnWrongQuick").disabled = wrongIds().length === 0;
+}
+function eraCards(withAll){
+  const items = ERAS.map(e => {
+    const st = eraStats(e);
+    const n = Math.min(SET_SIZE, st.total);
+    return '<button class="subcard" data-era="' + esc(e) + '">' +
+      '<div class="badge">' + (ERA_BADGE[e] || e.slice(0,1)) + '</div>' +
+      '<div><div class="t">' + esc(e) + '<span class="mini">' + n + '문항</span></div>' +
+      '<div class="d">총 ' + st.total + '문항 · 정답률 ' + st.rate + '% (푼 ' + st.solved + ')</div></div>' +
+      '<div class="arrow">›</div></button>';
+  }).join("");
+  return items + (withAll ? '<button class="subcard" data-era="__ALL__">' +
+    '<div class="badge" style="background:#f3e6cf;color:#8a5a2b">全</div>' +
+    '<div><div class="t">전 시대 덱<span class="mini">25문항</span></div>' +
+    '<div class="d">60문항을 섞어 25문항씩 중복 없이 · 정답률 ' + overall().rate + '%</div></div><div class="arrow">›</div></button>' : "");
+}
+function bindEraCards(){
+  document.querySelectorAll("[data-era]").forEach(el => {
+    el.onclick = () => startSet(el.dataset.era, {endless:true});
+  });
+}
+
+/* ---------- eras view ---------- */
+function renderEras(){
+  document.getElementById("eraList").innerHTML = eraCards(true);
+  bindEraCards();
+}
+
+/* ---------- session ---------- */
+function poolIds(scope){
+  if(scope === ALL) return DATA.map(q => q.id);
+  return DATA.filter(q => q.era === scope).map(q => q.id);
+}
+function scopeName(scope){ return scope === ALL ? "전 시대" : String(ERA_SHORT[scope] || scope); }
+function setSizeFor(scope){ return Math.min(SET_SIZE, poolIds(scope).length); }
+
+/* 시대별·전체 60문항 풀을 한 번씩 섞은 ‘덱’을 두고 앞에서 꺼낸다.
+   덱이 바닥나면 다시 섞어 채우므로, 한 바퀴를 돌기 전에는 같은 문제가 다시 나오지 않는다. */
+function drawFromDeck(scope){
+  const pool = poolIds(scope);
+  if(!pool.length) return [];
+  const take = Math.min(SET_SIZE, pool.length);
+  let deck = Array.isArray(state.deck[scope]) ? state.deck[scope].filter(id => pool.indexOf(id) >= 0) : [];
+  deck = shuffle(deck);
+  if(deck.length < take){
+    const rest = shuffle(pool.filter(id => deck.indexOf(id) < 0));
+    deck = deck.concat(rest);
+  }
+  const picked = deck.splice(0, take);
+  state.deck[scope] = deck;
+  return picked;
+}
+function drawSet(scope){
+  /* drawFromDeck already returns a shuffled order. Keep it: the leftovers of the
+     current 60-question round come first, so a question never repeats until the
+     whole round has been seen. */
+  const ids = drawFromDeck(scope);
+  save();
+  return ids;
+}
+
+function startSet(scope, opts){
+  opts = opts || {};
+  const pool = poolIds(scope);
+  if(!pool.length){ toast("문항이 없습니다"); return; }
+  const ids = drawSet(scope);
+  if(opts.avoid && ids.length > 1 && ids[0] === opts.avoid){
+    const j = 1 + rand(ids.length - 1);
+    const t = ids[0]; ids[0] = ids[j]; ids[j] = t;
+  }
+  startSession(ids, opts.label || (scopeName(scope) + " 랜덤 " + ids.length + "문항"), {
+    scope: scope,
+    endless: !!opts.endless,
+    pass: opts.pass || 1,
+    cumOk: opts.cumOk || 0,
+    cumTotal: opts.cumTotal || 0
+  });
+}
+
+function startSession(ids, label, meta){
+  if(!ids || !ids.length){ toast("문항이 없습니다"); return; }
+  meta = meta || {};
+  session = {
+    ids: ids.slice(), label: label || "", i: 0, answers: {}, total: ids.length,
+    scope: meta.scope || null, endless: !!meta.endless,
+    pass: meta.pass || 1, cumOk: meta.cumOk || 0, cumTotal: meta.cumTotal || 0
+  };
+  answeredThis = false;
+  tabs.forEach(x => x.classList.remove("on"));
+  showOnly("view-quiz");
+  renderQuiz();
+}
+
+function buildDisplay(q){
+  const order = shuffle(q.choices.map((_, i) => i));
+  const choices = order.map(i => q.choices[i]);
+  return {q:q, order:order, choices:choices, answer:order.indexOf(q.answer)};
+}
+
+function memoPanelHtml(id){
+  const txt = memoText(id);
+  return '<div class="memo" id="memoPanel">' +
+    '<div class="memohead"><span class="mtitle">📝 나만의 메모</span><span class="mstate" id="memoState">' +
+      (txt ? "저장됨" : "입력하면 자동 저장") + '</span></div>' +
+    '<textarea id="memoInput" rows="3" placeholder="헷갈린 점, 암기 포인트, 오답 이유를 적어 두세요. 입력하면 자동 저장됩니다."></textarea>' +
+    '<div class="memorow"><button id="memoDelBtn">메모 삭제</button><button id="memoSaveBtn">저장</button></div>' +
+    '</div>';
+}
+
+function renderQuiz(){
+  answeredThis = false;
+  const q = byId(session.ids[session.i]);
+  cur = buildDisplay(q);
+  const prev = state.a[q.id];
+
+  document.getElementById("qEra").textContent = ERA_SHORT[q.era] || q.era;
+  document.getElementById("qTag").textContent = q.tag;
+  const mode = document.getElementById("qMode");
+  mode.classList.toggle("hidden", !session.endless);
+  mode.textContent = "무한 " + session.pass + "세트";
+  document.getElementById("qCount").textContent =
+    (session.i+1) + " / " + session.total + (session.endless ? " · " + session.pass + "세트" : "");
+  document.getElementById("qBar").style.width = Math.round(session.i/session.total*100) + "%";
+
+  let html = "";
+  if(q.passage && String(q.passage).trim()){
+    html += '<div class="passage" id="passageBox"><div class="plabel">지문</div>' +
+            '<div class="ptext">' + rich(q.passage) + '</div></div>';
+  }
+  html += '<div class="qtext">' + rich(q.question) + '</div>';
+  html += '<div class="choices" id="choices">' + cur.choices.map((c, i) =>
+      '<button class="choice" data-i="' + i + '">' +
+        '<span class="num">' + ROMAN[i] + '</span>' +
+        '<span>' + rich(c) + '</span></button>').join("") + '</div>';
+  html += '<div id="expWrap"></div>';
+  html += memoPanelHtml(q.id);
+  document.getElementById("qBody").innerHTML = html;
+
+  document.querySelectorAll("#choices .choice").forEach(btn => {
+    btn.onclick = () => pick(parseInt(btn.dataset.i, 10));
+  });
+  bindMemo(q.id);
+
+  renderFoot(false);
+  if(prev){
+    document.getElementById("expWrap").innerHTML =
+      '<div class="muted" style="margin-top:12px">이전에 ' + (prev.ok ? "맞힌" : "틀린") +
+      ' 문항입니다. 다시 풀면 새로 기록됩니다.</div>';
+  }
+}
+
+function bindMemo(id){
+  const ta = document.getElementById("memoInput");
+  if(!ta) return;
+  ta.value = memoText(id);
+  ta.oninput = () => { setMemoState("입력 중…"); memoQueue(id, ta.value); };
+  ta.onblur = () => { memoFlush(id, ta.value); setMemoState("저장됨"); };
+  const sv = document.getElementById("memoSaveBtn");
+  if(sv) sv.onclick = () => {
+    memoFlush(id, ta.value);
+    setMemoState(memoText(id) ? "저장됨" : "입력하면 자동 저장");
+    toast(memoText(id) ? "메모를 저장했습니다" : "메모를 비웠습니다");
+  };
+  const dl = document.getElementById("memoDelBtn");
+  if(dl) dl.onclick = () => {
+    if(!state.m[id]){ toast("이 문제에는 메모가 없습니다"); return; }
+    if(confirm("이 문제의 메모를 삭제할까요?")){
+      memoDelete(id);
+      ta.value = "";
+      setMemoState("입력하면 자동 저장");
+      toast("메모를 삭제했습니다");
+    }
+  };
+}
+
+function pick(i){
+  if(answeredThis) return;
+  answeredThis = true;
+  const q = cur.q;
+  const ok = (i === cur.answer);
+  session.answers[q.id] = ok;
+  state.a[q.id] = {ok:ok, sel:cur.order[i], t:Date.now()};
+  save();
+
+  const ta = document.getElementById("memoInput");
+  if(ta) memoFlush(q.id, ta.value);
+
+  document.querySelectorAll("#choices .choice").forEach(btn => {
+    const bi = parseInt(btn.dataset.i, 10);
+    btn.classList.remove("dim");
+    if(bi === cur.answer) btn.classList.add("ok");
+    else if(bi === i) btn.classList.add("no");
+    else btn.classList.add("dim");
+    btn.disabled = true;
+  });
+
+  const ansLine = "정답 " + ROMAN[cur.answer] + " · " + esc(cur.choices[cur.answer]);
+
+  const exp = document.getElementById("expWrap");
+  exp.innerHTML =
+    '<div class="exp"><div class="res ' + (ok ? "ok" : "no") + '">' +
+      (ok ? "정답입니다" : "오답입니다") + '</div>' +
+      '<div class="ans">' + ansLine + '</div>' +
+      '<div class="body">' + esc(q.explanation) + '</div>' +
+      '<button class="btn ghost small" id="bmBtn" style="justify-content:flex-start;padding:0;margin-top:10px;width:auto;min-height:0;color:var(--sub);font-size:13px">' +
+        (state.bm.includes(q.id) ? "★ 북마크 해제" : "☆ 북마크에 담기") + '</button>' +
+      '</div>';
+  document.getElementById("bmBtn").onclick = () => {
+    const k = state.bm.indexOf(q.id);
+    if(k >= 0){ state.bm.splice(k,1); toast("북마크를 해제했습니다"); }
+    else { state.bm.push(q.id); toast("북마크에 담았습니다"); }
+    save();
+    document.getElementById("bmBtn").textContent = state.bm.includes(q.id) ? "★ 북마크 해제" : "☆ 북마크에 담기";
+  };
+
+  renderFoot(true);
+  setTimeout(() => {
+    const el = document.querySelector(".exp");
+    if(el && el.getBoundingClientRect().bottom > window.innerHeight - 40){
+      el.scrollIntoView({behavior:"smooth", block:"center"});
+    }
+  }, 60);
+}
+
+function renderFoot(active){
+  const last = session.i >= session.total - 1;
+  const label = last ? (session.endless ? "세트 결과 보기" : "결과 보기") : "다음 문제";
+  document.getElementById("qFoot").innerHTML =
+    '<div class="app"><button class="btn primary" id="nextBtn" ' + (active ? "" : "disabled") + '>' + label + '</button></div>';
+  const btn = document.getElementById("nextBtn");
+  btn.style.opacity = active ? "1" : ".45";
+  btn.onclick = () => {
+    if(!active) return;
+    if(last) finish();
+    else { session.i++; renderQuiz(); window.scrollTo({top:0, behavior:"smooth"}); }
+  };
+}
+
+/* ---------- result ---------- */
+function finish(){
+  const ids = session.ids;
+  let ok = 0;
+  ids.forEach(id => { if(session.answers[id]) ok++; });
+  const total = ids.length;
+  const rate = Math.round(ok/total*100);
+  session.cumOk += ok;
+  session.cumTotal += total;
+
+  document.getElementById("resLabel").textContent = session.label + (session.endless ? " · " + session.pass + "세트" : "");
+  document.getElementById("resScore").innerHTML = ok + "<small> / " + total + "</small>";
+  let msg = "정답률 " + rate + "%";
+  if(rate === 100) msg += " · 완벽합니다!";
+  else if(rate >= 80) msg += " · 아주 좋습니다. 틀린 문항만 확인하세요.";
+  else if(rate >= 60) msg += " · 해설을 한 번 더 읽어 보세요.";
+  else msg += " · 오답노트로 반복 학습을 권합니다.";
+  if(session.endless) msg += " · 누적 " + session.cumOk + " / " + session.cumTotal;
+  document.getElementById("resMsg").textContent = msg;
+
+  const wrong = ids.filter(id => session.answers[id] === false);
+  const wb = document.getElementById("resWrong");
+  wb.classList.toggle("hidden", wrong.length === 0);
+  wb.onclick = () => startSession(shuffle(wrong), "틀린 문항 다시 풀기", {});
+
+  const cont = document.getElementById("resContinue");
+  if(session.scope){
+    cont.classList.remove("hidden");
+    cont.textContent = "🎲 " + scopeName(session.scope) + " 새 세트로 계속 풀기";
+    cont.onclick = () => startSet(session.scope, {
+      endless: session.endless,
+      pass: session.endless ? session.pass + 1 : session.pass,
+      cumOk: session.cumOk,
+      cumTotal: session.cumTotal,
+      avoid: ids[total - 1]
+    });
+  } else {
+    cont.classList.add("hidden");
+    cont.onclick = null;
+  }
+
+  document.getElementById("resRetry").onclick = () => startSession(shuffle(ids), session.label, {
+    scope: session.scope, endless: session.endless, pass: session.pass,
+    cumOk: session.cumOk - ok, cumTotal: session.cumTotal - total
+  });
+
+  showOnly("view-result");
+  renderHome();
+}
+
+document.getElementById("resHome").onclick = () => {
+  renderHome(); tabs.forEach((x,i) => x.classList.toggle("on", i===0)); showOnly("view-home");
+};
+document.getElementById("quizBack").onclick = () => {
+  renderHome(); tabs.forEach((x,i) => x.classList.toggle("on", i===0)); showOnly("view-home");
+};
+
+/* ---------- wrong / bookmark / memo lists ---------- */
+function qItem(id, markable){
+  const q = byId(id); const r = state.a[id];
+  const memo = memoText(id);
+  const badge = r ? (r.ok ? '<span class="chip" style="background:var(--ok-bg);color:var(--ok)">정답</span>'
+                         : '<span class="chip" style="background:var(--no-bg);color:var(--no)">오답</span>')
+                  : '<span class="chip">미풀이</span>';
+  return '<div class="item" data-open="' + id + '" role="button" tabindex="0">' +
+    '<div style="flex:1"><div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap">' + badge +
+    '<span class="chip">' + esc(ERA_SHORT[q.era] || q.era) + '</span>' +
+    (memo ? '<span class="chip blue">메모</span>' : '') + '</div>' +
+    '<div class="qt">' + esc(q.question) + '</div>' +
+    (memo ? '<div class="memotext">' + esc(memo) + '</div>' : '') +
+    '</div>' +
+    (markable ? '<button data-unmark="' + id + '" class="bmstar" aria-label="북마크 해제" style="padding:4px 2px">★</button>' : '<span class="arrow">›</span>') +
+    '</div>';
+}
+
+function renderWrong(){
+  const ids = wrongIds();
+  const wrap = document.getElementById("wrongList");
+  const allBtn = document.getElementById("wrongAllBtn");
+  allBtn.disabled = ids.length === 0;
+  allBtn.style.opacity = ids.length ? "1" : ".45";
+  allBtn.onclick = () => { if(ids.length) startSession(shuffle(ids), "오답 다시 풀기", {}); };
+  if(!ids.length){
+    wrap.innerHTML = '<div class="empty"><div class="ic">✓</div>지금은 오답이 없습니다.<br>틀린 문항이 생기면 여기에 모입니다.</div>';
+    return;
+  }
+  wrap.innerHTML = ids.map(id => qItem(id, false)).join("");
+  wrap.querySelectorAll("[data-open]").forEach(el => el.onclick = () => startSession([el.dataset.open], "오답 1문항", {}));
+}
+
+function renderBookmark(){
+  const wrap = document.getElementById("bookmarkList");
+  if(!state.bm.length){
+    wrap.innerHTML = '<div class="empty"><div class="ic">☆</div>담아 둔 문항이 없습니다.<br>문제를 푼 뒤 ☆ 북마크에 담아 보세요.</div>';
+    return;
+  }
+  wrap.innerHTML = state.bm.map(id => qItem(id, true)).join("");
+  wrap.querySelectorAll("[data-open]").forEach(el => el.onclick = () => startSession([el.dataset.open], "북마크 1문항", {}));
+  wrap.querySelectorAll("[data-unmark]").forEach(el => {
+    el.onclick = (ev) => {
+      ev.stopPropagation();
+      const id = el.dataset.unmark;
+      const k = state.bm.indexOf(id);
+      if(k >= 0) state.bm.splice(k,1);
+      save(); renderBookmark(); renderHome(); toast("북마크를 해제했습니다");
+    };
+  });
+}
+
+function memoItem(id){
+  const q = byId(id);
+  const r = state.a[id];
+  const badge = r ? (r.ok ? '<span class="chip" style="background:var(--ok-bg);color:var(--ok)">정답</span>'
+                         : '<span class="chip" style="background:var(--no-bg);color:var(--no)">오답</span>')
+                  : '<span class="chip">미풀이</span>';
+  return '<div class="item" data-open="' + id + '" role="button" tabindex="0">' +
+    '<div style="flex:1"><div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap">' + badge +
+    '<span class="chip">' + esc(ERA_SHORT[q.era] || q.era) + '</span><span class="chip blue">메모</span></div>' +
+    '<div class="qt">' + esc(q.question) + '</div>' +
+    '<div class="memotext">' + esc(memoText(id)) + '</div>' +
+    '</div>' +
+    '<button data-delmemo="' + id + '" class="bmstar" aria-label="메모 삭제" style="padding:4px 2px;color:var(--no)">✕</button>' +
+    '</div>';
+}
+
+function renderMemo(){
+  const ids = memoIds().sort((a,b) => (state.m[b].t||0) - (state.m[a].t||0));
+  const wrap = document.getElementById("memoList");
+  const allBtn = document.getElementById("memoAllBtn");
+  allBtn.disabled = ids.length === 0;
+  allBtn.style.opacity = ids.length ? "1" : ".45";
+  allBtn.onclick = () => { if(ids.length) startSession(shuffle(ids), "메모 복습", {}); };
+  if(!ids.length){
+    wrap.innerHTML = '<div class="empty"><div class="ic">📝</div>아직 메모가 없습니다.<br>문제를 풀면서 메모를 적으면 여기에 모입니다.</div>';
+    return;
+  }
+  wrap.innerHTML = ids.map(id => memoItem(id)).join("");
+  wrap.querySelectorAll("[data-open]").forEach(el => el.onclick = () => startSession([el.dataset.open], "메모 1문항", {}));
+  wrap.querySelectorAll("[data-delmemo]").forEach(el => {
+    el.onclick = (ev) => {
+      ev.stopPropagation();
+      const id = el.dataset.delmemo;
+      if(confirm("이 문제의 메모를 삭제할까요?")){
+        memoDelete(id);
+        renderMemo(); renderHome(); toast("메모를 삭제했습니다");
+      }
+    };
+  });
+}
+
+/* ---------- home buttons ---------- */
+document.getElementById("btnDeck").onclick = () => startSet(ALL, {endless:true});
+document.getElementById("btnResume").onclick = () => startSet(ALL, {endless:true, label:"전 시대 이어서 풀기"});
+document.getElementById("btnWrongQuick").onclick = () => {
+  const ids = wrongIds();
+  if(ids.length) startSession(shuffle(ids), "오답 다시 풀기", {});
+};
+document.getElementById("btnReset").onclick = () => {
+  const memoN = memoIds().length;
+  if(confirm("학습 기록(푼 문항·오답·북마크 " + state.bm.length + "개)과 메모 " + memoN + "개를 모두 지울까요?\n이 작업은 되돌릴 수 없습니다.")){
+    state.a = {}; state.bm = []; state.m = {}; state.deck = {}; save();
+    renderHome(); toast("진도와 메모를 초기화했습니다");
+  }
+};
+
+/* ---------- 입장 비밀번호 잠금 (SHA-256) ---------- */
+var _shaK = null, _shaH0 = null;
+function _shaInit(){
+  _shaK = []; _shaH0 = [];
+  var isComposite = {}, n = 0, c, i, maxWord = Math.pow(2, 32);
+  for(c = 2; n < 64; c++){
+    if(!isComposite[c]){
+      for(i = 0; i < 313; i += c) isComposite[i] = c;
+      _shaH0[n] = (Math.pow(c, .5) * maxWord) | 0;
+      _shaK[n++] = (Math.pow(c, 1/3) * maxWord) | 0;
+    }
+  }
+}
+function _utf8Bytes(str){
+  var out = [], i, c, c2, cp;
+  for(i = 0; i < str.length; i++){
+    c = str.charCodeAt(i);
+    if(c < 0x80) out.push(c);
+    else if(c < 0x800){ out.push(0xc0 | (c >> 6), 0x80 | (c & 63)); }
+    else if(c >= 0xd800 && c <= 0xdbff && i + 1 < str.length){
+      c2 = str.charCodeAt(++i);
+      cp = 0x10000 + ((c - 0xd800) << 10) + (c2 - 0xdc00);
+      out.push(0xf0 | (cp >> 18), 0x80 | ((cp >> 12) & 63), 0x80 | ((cp >> 6) & 63), 0x80 | (cp & 63));
+    } else { out.push(0xe0 | (c >> 12), 0x80 | ((c >> 6) & 63), 0x80 | (c & 63)); }
+  }
+  return out;
+}
+function sha256Bin(ascii){
+  if(!_shaK) _shaInit();
+  var rr = function(v, a){ return (v >>> a) | (v << (32 - a)); };
+  var i, j, b, result = "", words = [], hash;
+  var bitLen = ascii.length * 8;
+  ascii += "\x80";
+  while(ascii.length % 64 - 56) ascii += "\x00";
+  for(i = 0; i < ascii.length; i++){
+    j = ascii.charCodeAt(i);
+    if(j >> 8) return "";
+    words[i >> 2] |= j << (((3 - i) % 4) * 8);
+  }
+  words[words.length] = (bitLen / Math.pow(2, 32)) | 0;
+  words[words.length] = bitLen | 0;
+  hash = _shaH0.slice();
+  for(j = 0; j < words.length;){
+    hash = hash.slice(0, 8);
+    var w = words.slice(j, j += 16);
+    var oldHash = hash.slice();
+    for(i = 0; i < 64; i++){
+      var w15 = w[i - 15], w2 = w[i - 2];
+      var a = hash[0], e = hash[4];
+      var t1 = hash[7] + (rr(e, 6) ^ rr(e, 11) ^ rr(e, 25)) + ((e & hash[5]) ^ ((~e) & hash[6])) + _shaK[i];
+      w[i] = (i < 16) ? w[i] : (w[i - 16] + (rr(w15, 7) ^ rr(w15, 18) ^ (w15 >>> 3)) + w[i - 7] + (rr(w2, 17) ^ rr(w2, 19) ^ (w2 >>> 10))) | 0;
+      t1 = (t1 + w[i]) | 0;
+      var t2 = (rr(a, 2) ^ rr(a, 13) ^ rr(a, 22)) + ((a & hash[1]) ^ (a & hash[2]) ^ (hash[1] & hash[2]));
+      hash = [((t1 + t2) | 0)].concat(hash);
+      hash[4] = (hash[4] + t1) | 0;
+    }
+    for(i = 0; i < 8; i++) hash[i] = (hash[i] + oldHash[i]) | 0;
+  }
+  for(i = 0; i < 8; i++){
+    for(j = 3; j + 1; j--){
+      b = (hash[i] >> (j * 8)) & 255;
+      result += (b < 16 ? "0" : "") + b.toString(16);
+    }
+  }
+  return result;
+}
+function sha256Hex(str){
+  var bytes = _utf8Bytes(str), bin = "", i;
+  for(i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+  return sha256Bin(bin);
+}
+function sha256HexAsync(str){
+  try{
+    if(window.crypto && window.crypto.subtle && window.crypto.subtle.digest && window.TextEncoder){
+      return window.crypto.subtle.digest("SHA-256", new TextEncoder().encode(str)).then(function(buf){
+        var arr = new Uint8Array(buf), out = "", i;
+        for(i = 0; i < arr.length; i++) out += (arr[i] < 16 ? "0" : "") + arr[i].toString(16);
+        return out;
+      }).catch(function(){ return sha256Hex(str); });
+    }
+  }catch(e){}
+  return Promise.resolve(sha256Hex(str));
+}
+
+(function(){
+  var PASS_HASH = "9642cc69668e22a357d0ae826b52dde2c54b15b2a4fa09c2555a9889cc713cad";
+  var LOCK_KEY = "jbsw9_lock_v1";
+  var screen = document.getElementById("lockScreen");
+  var box = document.getElementById("lockBox");
+  var input = document.getElementById("lockInput");
+  var button = document.getElementById("lockBtn");
+  var errEl = document.getElementById("lockErr");
+  if(!screen || !input) return;
+
+  function saved(){ try{ return localStorage.getItem(LOCK_KEY) === "1"; }catch(e){ return false; } }
+  function unlockScreen(){
+    document.body.classList.remove("locked");
+    screen.classList.add("hidden");
+    input.value = "";
+    errEl.textContent = "";
+    try{ window.scrollTo(0, 0); }catch(e){}
+  }
+  function lockScreen(){
+    document.body.classList.add("locked");
+    screen.classList.remove("hidden");
+    setTimeout(function(){ try{ input.focus(); }catch(e){} }, 200);
+  }
+  function fail(msg){
+    errEl.textContent = msg;
+    input.value = "";
+    box.classList.remove("shake");
+    void box.offsetWidth;
+    box.classList.add("shake");
+    try{ input.focus(); }catch(e){}
+  }
+  function attempt(){
+    var v = input.value.trim();
+    if(!v){ fail("비밀번호를 입력해 주세요"); return; }
+    button.disabled = true;
+    sha256HexAsync(v).then(function(hex){
+      button.disabled = false;
+      if(hex === PASS_HASH){
+        try{ localStorage.setItem(LOCK_KEY, "1"); }catch(e){}
+        unlockScreen();
+      } else {
+        fail("비밀번호가 올바르지 않습니다");
+      }
+    }).catch(function(){
+      button.disabled = false;
+      fail("확인 중 문제가 생겼습니다. 다시 시도해 주세요");
+    });
+  }
+  button.onclick = attempt;
+  input.addEventListener("keydown", function(ev){ if(ev.key === "Enter"){ ev.preventDefault(); attempt(); } });
+  screen.addEventListener("submit", function(ev){ ev.preventDefault(); });
+  if(saved()) unlockScreen(); else lockScreen();
+})();
+
+/* ---------- init ---------- */
+applyTheme();
+document.getElementById("appSub").textContent = "핵심퀴즈 " + DATA.length + "문항 · 전 시대 25문항 랜덤";
+renderHome();
+showOnly("view-home");
+</script>
+</body>
+</html>
