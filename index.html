@@ -1,0 +1,2344 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#f6f7f9">
+<meta name="color-scheme" content="light dark">
+<title>전북 사회복지 9급 핵심퀴즈</title>
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --text:#171b21; --sub:#68707c; --line:#e3e7ee;
+  --accent:#2f6fed; --accent-weak:#e8efff; --ok:#0f7a55; --ok-bg:#e6f6ee; --ok-line:#9dd9c0;
+  --no:#c0342b; --no-bg:#fdecea; --no-line:#f0b1ab; --chip:#eef1f6; --shadow:0 1px 2px rgba(15,23,42,.06),0 8px 24px rgba(15,23,42,.05);
+}
+html[data-theme="dark"]{
+  --bg:#0f1216; --card:#191d23; --text:#e9ecf1; --sub:#98a1ad; --line:#282e36;
+  --accent:#7fa4ff; --accent-weak:#1d2740; --ok:#5ed0a4; --ok-bg:#12281f; --ok-line:#2f6b52;
+  --no:#ff8a80; --no-bg:#2a1614; --no-line:#7a3a35; --chip:#212730; --shadow:0 1px 2px rgba(0,0,0,.4);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--text);
+  font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",Roboto,sans-serif;
+  font-size:16px;line-height:1.62;letter-spacing:-0.01em;word-break:keep-all;overflow-wrap:break-word}
+body{padding-bottom:calc(70px + env(safe-area-inset-bottom))}
+button{font-family:inherit;font-size:inherit;color:inherit;border:0;background:none;cursor:pointer}
+.app{max-width:560px;margin:0 auto;padding:0 16px}
+header.top{position:sticky;top:0;z-index:20;background:var(--bg);padding:14px 0 8px;display:flex;align-items:center;gap:10px}
+header.top h1{font-size:18px;margin:0;font-weight:800;letter-spacing:-0.02em}
+header.top .sub{font-size:11.5px;color:var(--sub);font-weight:600;margin-top:1px}
+.spacer{flex:1}
+.iconbtn{width:38px;height:38px;border-radius:12px;background:var(--card);border:1px solid var(--line);
+  display:flex;align-items:center;justify-content:center;font-size:16px;box-shadow:var(--shadow)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;box-shadow:var(--shadow)}
+.mt{margin-top:12px}
+.mt-s{margin-top:8px}
+.muted{color:var(--sub);font-size:13px}
+.chip{display:inline-block;background:var(--chip);color:var(--sub);border-radius:999px;
+  padding:3px 10px;font-size:11.5px;font-weight:700;letter-spacing:0}
+.chip.blue{background:var(--accent-weak);color:var(--accent)}
+h2.sec{font-size:14px;margin:22px 0 8px;color:var(--sub);font-weight:800;letter-spacing:-0.01em}
+.hero{background:linear-gradient(160deg,#2f6fed,#5b8bff);color:#fff;border-radius:22px;padding:18px;
+  box-shadow:0 10px 26px rgba(47,111,237,.22)}
+html[data-theme="dark"] .hero{background:linear-gradient(160deg,#27417a,#33528f);box-shadow:none}
+.hero .k{font-size:12px;opacity:.85;font-weight:700}
+.hero .big{font-size:26px;font-weight:850;letter-spacing:-0.03em;margin-top:4px}
+.hero .bar{height:8px;border-radius:999px;background:rgba(255,255,255,.28);margin-top:14px;overflow:hidden}
+.hero .bar > i{display:block;height:100%;background:#fff;border-radius:999px;width:0;transition:width .35s ease}
+.hero .row{display:flex;justify-content:space-between;font-size:12px;margin-top:8px;opacity:.9;font-weight:600}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:13px 14px;box-shadow:var(--shadow)}
+.stat .v{font-size:20px;font-weight:850;letter-spacing:-0.02em}
+.stat .l{font-size:12px;color:var(--sub);font-weight:600;margin-top:1px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:54px;
+  border-radius:16px;font-weight:800;font-size:16px;background:var(--card);border:1px solid var(--line);
+  box-shadow:var(--shadow);transition:transform .06s ease}
+.btn:active{transform:scale(.985)}
+.btn.primary{background:var(--accent);color:#fff;border-color:transparent;box-shadow:0 8px 20px rgba(47,111,237,.25)}
+html[data-theme="dark"] .btn.primary{color:#0f1216}
+.btn.ghost{background:transparent;box-shadow:none}
+.btn.small{min-height:44px;font-size:14px;border-radius:13px}
+.srow{display:flex;align-items:center;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}
+.srow:last-child{border-bottom:0}
+.srow .nm{font-weight:750;font-size:15px}
+.srow .track{height:6px;background:var(--chip);border-radius:999px;margin-top:6px;overflow:hidden}
+.srow .track > i{display:block;height:100%;background:var(--accent);border-radius:999px;width:0}
+.srow .pct{font-size:13px;font-weight:800;color:var(--sub);min-width:44px;text-align:right}
+.subcard{display:flex;align-items:center;gap:14px;width:100%;text-align:left;padding:18px 16px;
+  border-radius:18px;background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);margin-bottom:10px}
+.subcard .badge{width:42px;height:42px;border-radius:13px;background:var(--accent-weak);color:var(--accent);
+  display:flex;align-items:center;justify-content:center;font-weight:900;font-size:15px;flex:none}
+.subcard .t{font-weight:800;font-size:16px}
+.subcard .d{font-size:12.5px;color:var(--sub);margin-top:2px}
+.mini{display:inline-block;font-size:11px;font-weight:900;color:var(--accent);background:var(--accent-weak);
+  border-radius:999px;padding:1px 7px;vertical-align:2px;margin-left:4px}
+.arrow{margin-left:auto;color:var(--sub);font-size:18px}
+/* quiz */
+.qhead{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+.qhead .chip{max-width:38vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.qbar{height:6px;border-radius:999px;background:var(--chip);overflow:hidden;margin:2px 0 14px}
+.qbar > i{display:block;height:100%;background:var(--accent);border-radius:999px;transition:width .3s ease}
+.passage{background:var(--chip);color:var(--text);border-radius:14px;padding:12px 14px 14px;
+  font-size:15px;line-height:1.78;margin-bottom:14px;border:1px solid var(--line);min-height:44px}
+.passage .plabel{display:inline-block;font-size:10.5px;font-weight:900;letter-spacing:.04em;color:var(--accent);
+  background:var(--accent-weak);border-radius:6px;padding:1px 7px;margin-bottom:6px}
+.passage .ptext{white-space:pre-wrap;color:var(--text)}
+.passage u,.qtext u,.choice u{text-decoration:underline;text-underline-offset:3px;
+  text-decoration-thickness:1.5px;font-weight:800;color:inherit}
+.passage:empty{display:none}
+.qtext{font-size:17px;font-weight:750;line-height:1.6;letter-spacing:-0.02em;margin:6px 0 16px;white-space:pre-wrap}
+.choices{display:flex;flex-direction:column;gap:9px}
+.choice{display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;
+  background:var(--card);border:1.5px solid var(--line);border-radius:15px;padding:14px 14px;
+  min-height:56px;font-size:15.5px;line-height:1.5;transition:background .15s,border-color .15s,transform .06s}
+.choice:active{transform:scale(.992)}
+.choice .num{font-weight:900;color:var(--sub);flex:none;width:18px}
+.choice:disabled{color:var(--text);opacity:1;cursor:default}
+.choice.ok{background:var(--ok-bg);border-color:var(--ok-line)}
+.choice.ok .num{color:var(--ok)}
+.choice.no{background:var(--no-bg);border-color:var(--no-line)}
+.choice.no .num{color:var(--no)}
+.choice.dim{opacity:.45}
+#view-quiz{padding-bottom:104px}
+.exp{margin-top:14px;border-radius:16px;padding:15px;border:1px solid var(--line);background:var(--card);
+  animation:slide .22s ease}
+@keyframes slide{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.exp .res{display:flex;align-items:center;gap:8px;font-weight:850;font-size:15px;margin-bottom:8px}
+.exp .res.ok{color:var(--ok)} .exp .res.no{color:var(--no)}
+.exp .ans{font-size:13.5px;color:var(--sub);margin-bottom:10px}
+.exp .body{font-size:14.5px;line-height:1.75;white-space:pre-wrap}
+.exp .body b{color:var(--accent)}
+.qfoot{position:fixed;left:0;right:0;bottom:calc(60px + env(safe-area-inset-bottom));padding:10px 16px 12px;
+  background:linear-gradient(to top,var(--bg) 65%,transparent)}
+.qfoot .app{padding:0}
+/* memo */
+.memo{margin-top:14px;border:1px solid var(--line);border-radius:16px;padding:13px;background:var(--card)}
+.memohead{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.memohead .mtitle{font-size:12.5px;font-weight:800;color:var(--sub);letter-spacing:-0.01em}
+.memohead .mstate{margin-left:auto;font-size:11.5px;color:var(--sub);font-weight:600}
+.memo textarea{display:block;width:100%;min-height:66px;resize:vertical;border-radius:12px;
+  border:1px solid var(--line);background:var(--bg);color:var(--text);padding:10px 12px;
+  font-family:inherit;font-size:15px;line-height:1.6;letter-spacing:-0.01em}
+.memo textarea::placeholder{color:var(--sub);opacity:.75}
+.memo textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-weak)}
+.memorow{display:flex;gap:8px;justify-content:flex-end;margin-top:8px}
+.memorow button{font-size:12.5px;font-weight:800;color:var(--sub);background:var(--chip);
+  padding:7px 12px;border-radius:10px}
+.memorow button#memoSaveBtn{color:var(--accent);background:var(--accent-weak)}
+.memotext{margin-top:8px;font-size:13.5px;line-height:1.68;background:var(--chip);border-radius:12px;
+  padding:10px 12px;white-space:pre-wrap;border-left:3px solid var(--accent);word-break:break-word}
+/* lists */
+.item{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;padding:14px;border-radius:16px;
+  background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);margin-bottom:10px}
+.item .qt{font-size:14.5px;font-weight:700;line-height:1.5;margin-top:6px;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.empty{text-align:center;padding:48px 16px;color:var(--sub);font-size:14px}
+.empty .ic{font-size:34px;margin-bottom:10px;opacity:.7}
+/* bottom nav */
+nav.tabbar{position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--card);
+  border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+nav.tabbar .in{max-width:560px;margin:0 auto;display:flex}
+nav.tabbar button{flex:1;height:60px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;
+  color:var(--sub);font-size:11px;font-weight:700}
+nav.tabbar button.on{color:var(--accent)}
+nav.tabbar svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.hidden{display:none!important}
+.result{text-align:center;padding:26px 16px}
+.result .score{font-size:44px;font-weight:900;letter-spacing:-0.04em}
+.result .score small{font-size:16px;color:var(--sub);font-weight:700}
+.result .msg{font-size:14.5px;color:var(--sub);margin-top:6px}
+.bmstar{font-size:15px;color:var(--accent)}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(76px + env(safe-area-inset-bottom));
+  background:#111;color:#fff;padding:9px 16px;border-radius:999px;font-size:13px;z-index:50;opacity:0;
+  transition:opacity .2s;pointer-events:none}
+.toast.show{opacity:.92}
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="top">
+    <div>
+      <h1 id="appTitle">전북 사회복지 9급</h1>
+      <div class="sub" id="appSub">핵심퀴즈 100문항 · 과목별 무한 랜덤</div>
+    </div>
+    <div class="spacer"></div>
+    <button class="iconbtn" id="themeBtn" aria-label="화면 모드 전환">🌙</button>
+  </header>
+
+  <div id="view-home">
+    <section class="hero">
+      <div class="k">전체 진도</div>
+      <div class="big" id="homeBig">0 / 100</div>
+      <div class="bar"><i id="homeBar"></i></div>
+      <div class="row"><span id="homePct">정답률 0%</span><span id="homeLeft">남은 문항 100</span></div>
+    </section>
+
+    <div class="grid2 mt">
+      <div class="stat"><div class="v" id="stSolved">0</div><div class="l">푼 문항</div></div>
+      <div class="stat"><div class="v" id="stRate">0%</div><div class="l">전체 정답률</div></div>
+      <div class="stat"><div class="v" id="stWrong">0</div><div class="l">오답 문항</div></div>
+      <div class="stat"><div class="v" id="stMark">0</div><div class="l">북마크</div></div>
+      <div class="stat"><div class="v" id="stMemo">0</div><div class="l">메모한 문제</div></div>
+      <div class="stat"><div class="v" id="stLeft">100</div><div class="l">남은 문항</div></div>
+    </div>
+
+    <div class="mt"><button class="btn primary" id="btnEndlessAll">🎲 전체 무한 랜덤 계속 풀기</button></div>
+    <div class="grid2 mt-s">
+      <button class="btn small" id="btnResume">이어서 풀기</button>
+      <button class="btn small" id="btnWrongQuick">오답만 풀기</button>
+    </div>
+
+    <h2 class="sec">과목별 무한 랜덤</h2>
+    <p class="muted" style="margin:0 2px 10px">과목을 고르면 그 과목 25문항이 매번 새 순서·새 선지 순서로 나오고, 한 세트가 끝나면 바로 새 세트로 계속 풀 수 있습니다.</p>
+    <div id="subjectListHome"></div>
+
+    <h2 class="sec">과목별 정답률</h2>
+    <div class="card" id="rateList"></div>
+
+    <div class="mt">
+      <button class="btn ghost small" id="btnReset">진도·메모 초기화</button>
+    </div>
+    <p class="muted" style="margin:14px 2px 26px">※ 이 앱은 인터넷 연결 없이 동작하며, 학습 기록과 메모는 이 기기의 브라우저에만 저장됩니다.</p>
+  </div>
+
+  <div id="view-subjects" class="hidden">
+    <p class="muted" style="margin:0 0 12px">과목을 고르면 25문항 무한 랜덤으로 시작합니다. 문제 순서와 보기 순서가 매번 새로 섞입니다.</p>
+    <div id="subjectList"></div>
+  </div>
+
+  <div id="view-quiz" class="hidden">
+    <div class="qhead">
+      <button class="iconbtn" id="quizBack" aria-label="나가기" style="width:34px;height:34px">←</button>
+      <span class="chip blue" id="qSubject">국어</span>
+      <span class="chip hidden" id="qMode">무한</span>
+      <span class="chip" id="qTag">빈출</span>
+      <div class="spacer"></div>
+      <span class="muted" id="qCount">1 / 25</span>
+    </div>
+    <div class="qbar"><i id="qBar"></i></div>
+    <div id="qBody"></div>
+    <div class="qfoot" id="qFoot"></div>
+  </div>
+
+  <div id="view-result" class="hidden">
+    <div class="card result">
+      <div class="muted" id="resLabel">국어</div>
+      <div class="score" id="resScore">0<small> / 25</small></div>
+      <div class="msg" id="resMsg"></div>
+    </div>
+    <div class="mt"><button class="btn primary" id="resContinue">🎲 새 랜덤 세트로 계속 풀기</button></div>
+    <div class="mt-s"><button class="btn" id="resRetry">이 세트 다시 풀기</button></div>
+    <div class="mt-s"><button class="btn" id="resWrong">틀린 문항만 풀기</button></div>
+    <div class="mt-s"><button class="btn ghost small" id="resHome">홈으로</button></div>
+  </div>
+
+  <div id="view-wrong" class="hidden">
+    <p class="muted" style="margin:0 0 12px">틀린 문항을 모았습니다. 맞히면 목록에서 빠집니다. 눌러서 다시 풀고 메모도 남길 수 있습니다.</p>
+    <button class="btn primary small" id="wrongAllBtn" style="margin-bottom:12px">오답 다시 풀기</button>
+    <div id="wrongList"></div>
+  </div>
+
+  <div id="view-bookmark" class="hidden">
+    <p class="muted" style="margin:0 0 12px">문제 화면의 ☆ 버튼으로 담아 둔 문항입니다.</p>
+    <div id="bookmarkList"></div>
+  </div>
+
+  <div id="view-memo" class="hidden">
+    <p class="muted" style="margin:0 0 12px">문제마다 적어 둔 메모입니다. 눌러서 바로 다시 풀고 이어서 쓸 수 있습니다.</p>
+    <button class="btn primary small" id="memoAllBtn" style="margin-bottom:12px">메모한 문제 복습하기</button>
+    <div id="memoList"></div>
+  </div>
+</div>
+
+<nav class="tabbar">
+  <div class="in">
+    <button data-tab="home" class="on">
+      <svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg>홈
+    </button>
+    <button data-tab="subjects">
+      <svg viewBox="0 0 24 24"><path d="M4 5h7v14H4z"/><path d="M13 5h7v14h-7z"/></svg>과목
+    </button>
+    <button data-tab="wrong">
+      <svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M8 9l8 6M16 9l-8 6"/></svg>오답
+    </button>
+    <button data-tab="bookmark">
+      <svg viewBox="0 0 24 24"><path d="M12 4l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 9.7l5.4-.8z"/></svg>북마크
+    </button>
+    <button data-tab="memo">
+      <svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg>메모
+    </button>
+  </div>
+</nav>
+<div class="toast" id="toast"></div>
+
+<script>
+const DATA = [
+{
+"id": "K01",
+"subject": "국어",
+"tag": "어휘 · 문맥적 쓰임 (빈출)",
+"passage": null,
+"question": "다음 문장 중 '지양'과 '지향'의 쓰임이 옳지 않은 것은?",
+"choices": [
+"잘못된 관행은 마땅히 지양해야 한다.",
+"우리 기관은 시민 중심의 행정을 지향한다.",
+"예산 낭비를 지향하기 위해 노력하였다.",
+"두 나라의 적대 관계를 지양하고 협력으로 나아가야 한다."
+],
+"answer": 2,
+"explain": "지양(止揚)은 '없애 버리거나 더 나은 단계로 끌어올림', 지향(志向)은 '어떤 목표를 향함'이라는 뜻이다. '예산 낭비를 지향하기 위해 노력하였다'는 낭비를 없애려는 뜻이므로 '지양'을 써야 한다. '잘못된 관행은 마땅히 지양해야 한다'는 없앤다는 뜻, '우리 기관은 시민 중심의 행정을 지향한다'는 목표로 삼는다는 뜻, '두 나라의 적대 관계를 지양하고 협력으로 나아가야 한다'는 적대 관계를 극복한다는 뜻으로 모두 '지양'과 '지향'을 바르게 썼다."
+},
+{
+"id": "K02",
+"subject": "국어",
+"tag": "실용 문법 · 한글 맞춤법",
+"passage": null,
+"question": "다음 문장 중 한글 맞춤법에 맞는 것은?",
+"choices": [
+"오늘은 일이 많아 금새 끝내지 못했다.",
+"그렇게 하면 안 되요.",
+"회의는 며칠 전에 끝났다.",
+"몇일 동안 고민한 끝에 결정했다."
+],
+"answer": 2,
+"explain": "'회의는 며칠 전에 끝났다'의 '며칠'이 바른 표기이다. '금새'는 '금시에'가 줄어든 '금세'로 써야 하고, '안 되요'는 '되어'의 준말 '돼'를 써서 '안 돼요'로 해야 한다. '몇일'은 어원적으로 '며칠'이므로 '며칠'로 적는다."
+},
+{
+"id": "K03",
+"subject": "국어",
+"tag": "문장 성분의 호응",
+"passage": null,
+"question": "다음 문장 중 문장 성분의 호응이 바르게 된 것은?",
+"choices": [
+"이 사업의 목적은 지역 경제를 활성화하는 데 있다.",
+"이 사업의 목적은 지역 경제 활성화를 도모하기 위한 것이다.",
+"이 사업은 지역 경제를 활성화하기 위한 시행한다.",
+"이 사업은 지역 경제 활성화가 목적하고 있다."
+],
+"answer": 0,
+"explain": "'이 사업의 목적은 지역 경제를 활성화하는 데 있다'는 '목적은 …하는 데 있다'로 주어와 서술어가 잘 호응한다. '목적은 지역 경제 활성화를 도모하기 위한 것이다'는 '목적'과 '위한 것'이 어울리지 않고, '지역 경제를 활성화하기 위한 시행한다'는 관형형과 서술어가 이어지지 않는 비문이며, '목적하고 있다'는 동사로 쓰이지 않는다."
+},
+{
+"id": "K04",
+"subject": "국어",
+"tag": "독해 · 주제 파악",
+"passage": "최근 여러 지방자치단체가 '공유 냉장고' 사업을 도입하고 있다. 남은 식재료를 버리지 않고 필요한 사람이 가져가도록 하는 이 사업은 음식물 쓰레기를 줄이는 데 효과가 있다는 평가를 받는다. 그러나 위생 관리와 책임 소재가 분명하지 않으면 이용을 꺼리는 사람이 늘고, 결국 사업이 형식적으로 흐를 수 있다. 따라서 운영 기준과 점검 절차를 함께 마련하는 것이 사업의 성패를 가른다.",
+"question": "윗글의 주제로 가장 적절한 것은?",
+"choices": [
+"공유 냉장고 사업의 효과와 원활한 운영을 위한 조건",
+"음식물 쓰레기 처리 시설을 확충하는 방안",
+"지방자치단체의 복지 예산을 확보하는 전략",
+"식재료 구매를 줄이는 가정의 소비 습관"
+],
+"answer": 0,
+"explain": "글은 공유 냉장고 사업이 음식물 쓰레기를 줄이는 효과가 있다는 점을 먼저 제시한 뒤, 위생과 책임 소재 문제를 지적하며 운영 기준과 점검 절차 마련이 성패를 가른다고 마무리한다. 즉 '효과'와 '운영 조건'이 중심이다. 음식물 쓰레기 처리 시설 확충, 복지 예산 확보 전략, 가정의 소비 습관은 글에 나오지 않거나 부분적인 소재에 그친다."
+},
+{
+"id": "K05",
+"subject": "국어",
+"tag": "실용문 · 안내문의 정보 확인",
+"passage": "[2027년 전북 청년 구직활동 지원사업 안내]\n· 대상: 신청일 기준 만 18~34세 미취업 청년으로, 주민등록상 전북에 6개월 이상 거주한 사람\n· 신청 기간: 2027년 1월 5일 ~ 1월 30일 (온라인 접수)\n· 지원 내용: 구직활동비 1인당 50만 원(1회), 응시료 1인당 연 3회·20만 원 한도\n· 문의: 전북청년센터\n※ 다른 지방자치단체의 동일 사업과 중복 수혜 불가",
+"question": "윗 안내문의 내용과 일치하는 것은?",
+"choices": [
+"만 35세인 미취업 청년도 신청할 수 있다.",
+"전북에 6개월 이상 거주한 만 30세 미취업 청년은 신청할 수 있다.",
+"응시료는 횟수 제한 없이 연 20만 원까지 지원받을 수 있다.",
+"다른 지방자치단체의 동일 사업과 중복하여 지원받을 수 있다."
+],
+"answer": 1,
+"explain": "대상은 만 18~34세이면서 전북에 6개월 이상 거주한 미취업 청년이므로 '전북에 6개월 이상 거주한 만 30세 미취업 청년은 신청할 수 있다'가 맞다. 만 35세는 연령 상한(34세)을 넘어 신청할 수 없고, 응시료는 '연 3회·20만 원 한도'로 횟수 제한이 있다. 안내문이 다른 지방자치단체의 동일 사업과 중복 수혜를 금지하므로 중복하여 지원받을 수 있다는 설명도 틀리다."
+},
+{
+"id": "K06",
+"subject": "국어",
+"tag": "추론 · 빈칸에 들어갈 문장",
+"passage": "조직에서 구성원이 자신의 의견을 자유롭게 말하려면, 발언에 따르는 부담이 충분히 낮아야 한다. 발언이 받아들여지지 않더라도 불이익이 없다는 것이 알려지면 사람들은 논의에 적극적으로 참여한다. 반대로 ( ). 따라서 좋은 의사결정은 발언의 결과보다 발언의 안전을 먼저 설계하는 데서 출발한다.",
+"question": "빈칸에 들어갈 말로 가장 적절한 것은?",
+"choices": [
+"발언에 따른 불이익이 분명할수록 침묵이 늘고 논의는 위축된다",
+"발언의 결과를 정확히 예측하는 능력이 중요해진다",
+"권한이 한 곳에 모일수록 의사결정은 빨라진다",
+"회의의 횟수가 많아질수록 구성원의 만족도는 높아진다"
+],
+"answer": 0,
+"explain": "앞 문장은 '불이익이 없다는 것이 알려지면 참여가 늘어난다'는 내용이고, '반대로'로 이어지므로 그 반대 상황, 즉 불이익이 예상되면 발언이 줄어든다는 내용이 와야 한다. '발언에 따른 불이익이 분명할수록 침묵이 늘고 논의는 위축된다'가 여기에 맞고, 뒤의 '발언의 안전을 먼저 설계해야 한다'는 결론도 자연스럽게 연결된다. 발언 결과의 예측 능력, 의사결정 속도, 회의 횟수와 만족도는 앞뒤 문장의 흐름과 이어지지 않는다."
+},
+{
+"id": "K07",
+"subject": "국어",
+"tag": "논리 · 문장 배열",
+"passage": "(가) 그러나 정작 지원이 필요한 사람은 이런 제도를 잘 알지 못한다.\n(나) 제도가 시행된 뒤 신청자가 늘었다는 소식이 알려지면서 관심이 높아졌다.\n(다) 그래서 최근에는 대상자에게 먼저 찾아가 알리는 방식을 도입하기 시작했다.",
+"question": "윗 문장을 자연스러운 순서로 배열한 것은?",
+"choices": [
+"(나) - (가) - (다)",
+"(가) - (나) - (다)",
+"(다) - (가) - (나)",
+"(나) - (다) - (가)"
+],
+"answer": 0,
+"explain": "(나)에서 제도에 대한 관심이 높아진 상황을 제시하고, (가)에서 '그러나'로 그 이면의 문제(필요한 사람이 모른다)를 드러낸 뒤, (다)에서 '그래서'로 그 문제를 해결하려는 움직임을 제시하는 흐름이 자연스럽다. 접속어 '그러나·그래서'가 순서를 결정하는 단서이다."
+},
+{
+"id": "K08",
+"subject": "국어",
+"tag": "비판 · 논지에 대한 반박",
+"passage": "짧은 영상은 정보를 빠르게 전달한다는 점에서 유용하다. 지금은 영상만으로도 필요한 정보를 얻을 수 있으므로, 공공기관도 긴 설명문을 줄이고 짧은 영상 중심으로 안내를 바꾸어야 한다.",
+"question": "글쓴이의 주장을 반박하기 위한 근거로 가장 적절한 것은?",
+"choices": [
+"짧은 영상은 글보다 제작 비용이 적게 든다.",
+"짧은 영상은 최근 청년층에게 가장 인기 있는 매체이다.",
+"영상은 자막과 화면 해설이 없으면 시각·청각 장애인의 접근이 어려울 수 있다.",
+"공공기관의 안내문은 분량이 많을수록 신뢰를 얻는다."
+],
+"answer": 2,
+"explain": "'짧은 영상은 글보다 제작 비용이 적게 든다', '짧은 영상은 최근 청년층에게 가장 인기 있는 매체이다'는 오히려 글쓴이의 주장을 뒷받침한다. 글쓴이는 영상이 유용하므로 영상 중심으로 안내를 바꾸어야 한다고 주장하므로, 이를 반박하려면 영상 중심 전환이 낳을 문제를 보여 주어야 한다. '자막과 화면 해설이 없으면 시각·청각 장애인의 접근이 어려울 수 있다'가 그 근거가 되고, '안내문은 분량이 많을수록 신뢰를 얻는다'는 근거 없는 단정에 그친다."
+},
+{
+"id": "K09",
+"subject": "국어",
+"tag": "실용문 · 조건 적용",
+"passage": "[지원 사업 신청 요건]\n· 가구소득: 기준 중위소득 80% 이하\n· 자산: 3억 5천만 원 이하\n· 연령: 만 39세 이하\n· 거주: 신청일 기준 해당 시에 1년 이상 거주\n· 중복: 동일 목적의 다른 사업 수혜자는 제외",
+"question": "윗 요건을 모두 충족하는 사람은?",
+"choices": [
+"가구소득 70%, 자산 3억 원, 만 42세, 2년 거주",
+"가구소득 85%, 자산 3억 원, 만 35세, 3년 거주",
+"가구소득 78%, 자산 3억 8천만 원, 만 30세, 2년 거주",
+"가구소득 75%, 자산 3억 2천만 원, 만 38세, 1년 6개월 거주, 해당 사업 미수혜"
+],
+"answer": 3,
+"explain": "'가구소득 75%, 자산 3억 2천만 원, 만 38세, 1년 6개월 거주, 해당 사업 미수혜'는 소득(75%≤80%), 자산(3억 2천만≤3억 5천만), 연령(38세≤39세), 거주(1년 6개월≥1년), 중복 요건을 모두 충족한다. 만 42세는 연령 초과, 가구소득 85%는 소득 초과, 자산 3억 8천만 원은 자산 초과로 각각 요건을 벗어난다."
+},
+{
+"id": "K10",
+"subject": "국어",
+"tag": "어휘 · 한자성어의 문맥 적용",
+"passage": "회사는 직원들에게 복지 포인트를 1만 원 올려 주는 대신 식대 지원을 3만 원 줄였다. 직원들은 포인트가 올랐다는 말에 좋아했지만, 실제로 손에 쥐는 금액이 줄었다는 사실은 뒤늦게 알았다.",
+"question": "윗 상황에 해당하는 한자성어로 가장 적절한 것은?",
+"choices": [
+"조삼모사(朝三暮四)",
+"견강부회(牽強附會)",
+"아전인수(我田引水)",
+"새옹지마(塞翁之馬)"
+],
+"answer": 0,
+"explain": "조삼모사는 원숭이에게 도토리를 아침에 세 개, 저녁에 네 개 주겠다고 하자 화를 내다가, 아침에 네 개, 저녁에 세 개로 바꾸자 좋아했다는 고사에서 나온 말로, 당장 눈앞의 차이에 현혹되어 전체를 보지 못함을 이른다. 포인트 인상에 좋아했으나 총액은 줄어든 상황과 맞는다. 견강부회는 이치에 맞지 않는 말을 억지로 끌어다 맞추는 것, 아전인수는 자기 이익을 위해 남의 것을 자기 것으로 여기는 것, 새옹지마는 길흉화복이 예측하기 어려움을 이른다."
+},
+{
+"id": "K11",
+"subject": "국어",
+"tag": "독해 · 두 관점 비교",
+"passage": "[A] 자동화는 반복 업무를 줄여 사람이 더 가치 있는 일에 집중하게 한다. 처리 속도가 빨라지고 실수도 줄어든다.\n[B] 자동화는 효율을 높이지만, 그 과정에서 판단의 근거가 사라진다. 결과만 남고 이유가 사라지면 조직은 자신의 결정을 설명할 수 없게 된다.",
+"question": "두 글의 관점에 대한 설명으로 가장 적절한 것은?",
+"choices": [
+"A와 B는 모두 자동화의 효율성을 부정한다.",
+"A는 자동화의 이점을, B는 자동화가 초래할 수 있는 문제를 강조한다.",
+"A는 자동화의 한계를, B는 자동화의 가능성을 강조한다.",
+"A와 B는 자동화의 도입 시기에 대해 서로 다른 주장을 한다."
+],
+"answer": 1,
+"explain": "A는 업무 부담 감소·속도·정확성이라는 이점을, B는 판단 근거의 소실과 설명 책임의 문제라는 위험을 각각 강조한다. 따라서 'A는 자동화의 이점을, B는 자동화가 초래할 수 있는 문제를 강조한다'가 맞다. 두 글 모두 효율성 자체를 부정하지 않고, A가 한계를 말하는 것도 아니며, 도입 시기를 논하지도 않는다."
+},
+{
+"id": "K12",
+"subject": "국어",
+"tag": "추론 · 함축적 의미",
+"passage": "신청서를 다시 들고 온 주민에게 담당자는 \"규정상 어렵습니다\"라고 말한 뒤 {{서류를 천천히 되돌려 주었다}}. 주민은 더 묻지 않고 자리에서 일어났다.",
+"question": "밑줄 친 '서류를 천천히 되돌려 주었다'에 담긴 함축적 의미로 가장 적절한 것은?",
+"choices": [
+"서류를 다시 작성해 오라는 요청",
+"규정을 다시 확인해 보겠다는 약속",
+"접수가 받아들여지지 않았다는 뜻의 확인",
+"다른 부서로 업무를 넘기겠다는 안내"
+],
+"answer": 2,
+"explain": "앞서 담당자가 \"규정상 어렵습니다\"라고 말했고, 주민이 더 묻지 않고 일어났다는 점을 함께 보면, 서류를 돌려주는 행위는 접수를 받지 않겠다는 뜻을 행동으로 확인시킨 것이다. 서류를 다시 작성해 오라는 요청이나 규정을 다시 확인하겠다는 약속, 다른 부서로 넘기겠다는 안내를 나타내는 표현은 글에 없다."
+},
+{
+"id": "K13",
+"subject": "국어",
+"tag": "논리 · 문장 삽입 위치",
+"passage": "공공기관의 안내문은 가능한 한 짧아야 한다는 주장이 많다. 긴 문장은 읽는 사람의 부담을 늘리고 핵심을 흐릴 수 있기 때문이다. (㉠) 그러나 안내문의 목적은 짧게 쓰는 것이 아니라 정확히 전달하는 것이다. (㉡) 짧게 줄인 문장이 여러 뜻으로 해석되면, 읽는 사람은 결국 다시 문의하게 된다. (㉢) 그 과정에서 기관의 업무도 함께 늘어난다. (㉣)",
+"question": "<보기>의 문장이 들어갈 위치로 가장 적절한 것은?\n\n<보기> 예를 들어, 신청 기간을 '3월 중'으로만 적으면 사람마다 다르게 이해할 수 있다.",
+"choices": [
+"㉠",
+"㉡",
+"㉢",
+"㉣"
+],
+"answer": 2,
+"explain": "<보기>는 '짧게 줄인 문장이 여러 뜻으로 해석될 수 있다'는 주장을 구체적인 예로 뒷받침한다. 바로 앞 문장이 여러 뜻으로 해석될 때 다시 문의하게 된다는 내용이므로, 그 예가 이어지는 ㉢이 적절하다. 뒤 문장의 '그 과정에서 기관의 업무도 늘어난다'도 문의 증가와 자연스럽게 연결된다. ㉠·㉡은 아직 '해석의 모호성'이 제시되기 전이고, ㉣은 이미 예시와 결과가 끝난 뒤여서 어색하다.",
+"fixedChoices": true
+},
+{
+"id": "K14",
+"subject": "국어",
+"tag": "자료 해석 · 표 읽기",
+"passage": "[무료 상담 실적 (단위: 건)]\n구분 | 2024년 | 2025년\nA구 | 1,200 | 1,500\nB구 | 900 | 840\nC구 | 1,100 | 1,320",
+"question": "윗 표를 해석한 내용으로 옳지 않은 것은?",
+"choices": [
+"2025년 상담 건수가 가장 많은 곳은 A구이다.",
+"B구는 2025년 상담 건수가 전년보다 감소하였다.",
+"C구는 2025년 상담 건수가 전년 대비 20% 증가하였다.",
+"세 지역 모두 2025년 상담 건수가 증가하였다."
+],
+"answer": 3,
+"explain": "B구는 900건에서 840건으로 줄었으므로 '세 지역 모두 2025년 상담 건수가 증가하였다'가 옳지 않다. A구는 1,500건으로 가장 많고, C구는 (1,320-1,100)÷1,100=20% 늘었다."
+},
+{
+"id": "K15",
+"subject": "국어",
+"tag": "어휘 · 문맥적 의미",
+"passage": null,
+"question": "밑줄 친 '얇다'의 문맥적 의미와 가장 가까운 것은?\n\n\"그의 주장은 근거가 {{얇아}} 설득력이 떨어진다.\"",
+"choices": [
+"사물의 두께가 적다",
+"폭이나 너비가 좁다",
+"내용이 충실하지 못하고 빈약하다",
+"정도가 가볍고 대수롭지 않다"
+],
+"answer": 2,
+"explain": "'얇다'는 여기서 두께나 너비 같은 물리적 속성이 아니라, 근거의 내용이 충실하지 못하고 빈약하다는 뜻으로 쓰였다. '내용이 충실하지 못하고 빈약하다'가 가장 가깝다. '사물의 두께가 적다'와 '폭이나 너비가 좁다'는 기본적 의미이고, '정도가 가볍고 대수롭지 않다'는 '가볍다'에 가까운 쓰임이다."
+},
+{
+"id": "K16",
+"subject": "국어",
+"tag": "어휘 · 속담의 문맥 적용",
+"passage": "회사는 신제품 출시 일정을 앞당기려고 시장 조사와 소비자 반응 확인을 모두 생략했다. 출시한 제품은 한 달 만에 판매가 중단되었다.",
+"question": "윗 상황에 해당하는 속담으로 가장 적절한 것은?",
+"choices": [
+"급히 먹는 밥이 체한다",
+"소 잃고 외양간 고친다",
+"누워서 침 뱉기",
+"빈대 잡으려고 초가삼간 태운다"
+],
+"answer": 0,
+"explain": "'급히 먹는 밥이 체한다'는 일을 서두르면 탈이 나기 쉽다는 뜻으로, 출시를 서둘러 조사와 확인을 생략한 결과 제품이 한 달 만에 판매 중단된 상황에 맞는다. '소 잃고 외양간 고친다'는 일이 잘못된 뒤에야 뒤늦게 대비한다는 뜻이고, '누워서 침 뱉기'는 자기에게 해가 되는 행동을 스스로 한다는 뜻이다. '빈대 잡으려고 초가삼간 태운다'는 작은 이익을 얻으려다 큰 손해를 본다는 뜻으로, 모두 이 상황과 거리가 있다."
+},
+{
+"id": "K17",
+"subject": "국어",
+"tag": "어법 · 띄어쓰기",
+"passage": null,
+"question": "다음 문장 중 띄어쓰기가 옳은 것은?",
+"choices": [
+"그 일은 내가 할수밖에 없다.",
+"그 일은 내가 할 수밖에 없다.",
+"그 일은 내가 할 수 밖에 없다.",
+"그 일은 내가 할수 밖에 없다."
+],
+"answer": 1,
+"explain": "'할 수밖에'는 의존명사 '수'를 띄어 쓰고, 조사 '밖에'는 앞말에 붙여 쓴다. 따라서 '할 수밖에'가 바른 표기이고, '할수'처럼 붙여 쓰거나 '밖에'를 띄어 쓴 나머지 문장은 띄어쓰기가 틀렸다."
+},
+{
+"id": "K18",
+"subject": "국어",
+"tag": "문법 · 피동·사동 표현",
+"passage": null,
+"question": "다음 문장 중 어법에 맞는 것은?",
+"choices": [
+"이 문제는 쉽게 풀려진다.",
+"회의 날짜가 내일로 정해졌다.",
+"그 영화는 많은 사람들에게 감동을 받았다.",
+"버스가 서둘러 출발시켰다."
+],
+"answer": 1,
+"explain": "'정해졌다'는 '정하다'의 피동 표현으로 어법에 맞다. '풀려진다'는 '풀리다'와 '-어지다'가 겹친 이중 피동이고, '영화가 감동을 받았다'는 감동을 받는 주체를 잘못 세운 문장이며(감동을 받는 것은 사람이다), '버스가 출발시켰다'는 자동사 '출발하다'에 사동 표현이 잘못 붙은 문장이다."
+},
+{
+"id": "K19",
+"subject": "국어",
+"tag": "독해 · 주제 파악",
+"passage": "공공데이터 개방은 정부가 보유한 정보를 민간에 제공하는 정책이다. 기업은 이를 활용해 새로운 서비스를 만들고, 시민은 교통·환경 정보를 실시간으로 확인한다. 다만 데이터의 형식이 제각각이면 활용도가 떨어지므로, 개방 못지않게 표준화와 품질 관리가 중요하다.",
+"question": "윗글의 주제로 가장 적절한 것은?",
+"choices": [
+"공공데이터 개방의 의의와 품질 관리의 필요성",
+"민간 기업의 공공데이터 독점 문제",
+"정부의 정보 공개 절차와 법적 근거",
+"개인정보 보호를 위한 기술적 조치"
+],
+"answer": 0,
+"explain": "글은 공공데이터 개방이 기업과 시민에게 주는 이점을 설명한 뒤, 형식이 제각각이면 활용도가 떨어지므로 표준화와 품질 관리가 중요하다고 마무리한다. 즉 '개방의 의의'와 '품질 관리의 필요성'이 중심이다. 독점 문제, 공개 절차와 법적 근거, 개인정보 보호 기술은 글에서 다루지 않는다."
+},
+{
+"id": "K20",
+"subject": "국어",
+"tag": "추론 · 빈칸에 들어갈 문장",
+"passage": "새로운 내용을 배울 때 우리는 흔히 반복 읽기를 택한다. 그러나 같은 글을 여러 번 읽는 것만으로는 기억이 오래가기 어렵다. ( ) 스스로 질문을 만들고 답을 구성하는 과정에서 뇌는 정보를 다시 꺼내 쓰기 때문이다. 그래서 시험을 앞두고는 책을 덮고 떠올려 보는 연습이 효과적이다.",
+"question": "빈칸에 들어갈 말로 가장 적절한 것은?",
+"choices": [
+"따라서 배운 내용을 스스로 떠올려 보는 연습이 도움이 된다",
+"그래서 독서 속도를 높이는 훈련이 필요하다",
+"그러므로 여러 교재를 동시에 읽는 것이 좋다",
+"그러나 암기보다 이해가 항상 우선한다"
+],
+"answer": 0,
+"explain": "빈칸 뒤에서 '스스로 질문을 만들고 답을 구성하는 과정에서 뇌가 정보를 다시 꺼내 쓰기 때문'이라고 했고, 이어서 '책을 덮고 떠올려 보는 연습이 효과적'이라고 결론짓는다. 따라서 빈칸에는 스스로 떠올려 보는 연습이 도움이 된다는 내용이 와야 한다. 독서 속도, 여러 교재 동시 읽기, 이해 우선은 뒤 문장의 근거와 이어지지 않는다."
+},
+{
+"id": "K21",
+"subject": "국어",
+"tag": "논리 · 문장 배열",
+"passage": "(가) 그런데 문제는 이러한 기록이 대부분 개인 휴대전화에 남아 있다는 점이다.\n(나) 업무 기록을 남기는 습관은 책임 있는 조직 운영의 출발점이다.\n(다) 그래서 기록이 담긴 자료를 조직이 함께 보관하고 검색할 수 있는 체계가 필요하다.",
+"question": "윗 문장을 자연스러운 순서로 배열한 것은?",
+"choices": [
+"(나) - (가) - (다)",
+"(가) - (나) - (다)",
+"(다) - (가) - (나)",
+"(나) - (다) - (가)"
+],
+"answer": 0,
+"explain": "(나)에서 기록 습관의 필요성을 제시하고, (가)에서 '그런데'로 개인 휴대전화에만 기록이 남는 문제를 드러낸 뒤, (다)에서 '그래서'로 조직 차원의 보관·검색 체계가 필요하다는 해결 방향을 제시하는 흐름이 자연스럽다. 접속어 '그런데·그래서'가 순서를 결정하는 단서이다."
+},
+{
+"id": "K22",
+"subject": "국어",
+"tag": "자료 해석 · 표 읽기",
+"passage": "[2025년 구청별 민원 처리 (단위: 건)]\n구분 | 접수 | 처리\nA구 | 2,400 | 2,280\nB구 | 1,800 | 1,764\nC구 | 3,000 | 2,700",
+"question": "윗 표를 해석한 내용으로 옳은 것은?",
+"choices": [
+"처리율이 가장 높은 곳은 B구이다.",
+"접수 건수가 가장 많은 곳은 A구이다.",
+"C구의 처리율은 95%이다.",
+"세 구 모두 접수 건수보다 처리 건수가 많다."
+],
+"answer": 0,
+"explain": "처리율은 A구 2,280÷2,400=95%, B구 1,764÷1,800=98%, C구 2,700÷3,000=90%이므로 처리율이 가장 높은 곳은 B구이다. 접수 건수가 가장 많은 곳은 C구(3,000건)이고, C구의 처리율은 90%이며, 세 구 모두 처리 건수가 접수 건수보다 적다."
+},
+{
+"id": "K23",
+"subject": "국어",
+"tag": "비판 · 논증 평가",
+"passage": "[주장] 우리 시는 모든 공공도서관을 자정까지 연장 운영해야 한다.\n[근거] 지난해 야간에 도서관을 찾은 시민이 12% 늘었다.",
+"question": "윗 주장을 약화시키기 위한 근거로 가장 적절한 것은?",
+"choices": [
+"야간 연장 운영에 필요한 인건비가 현재 도서관 예산의 상당 부분을 차지한다.",
+"지난해 도서관 전체 이용자 수가 소폭 늘었다.",
+"시민들이 도서관의 학습 공간을 자주 이용한다.",
+"다른 지역에도 공공도서관이 있다."
+],
+"answer": 0,
+"explain": "주장은 '모든' 공공도서관의 자정까지 연장 운영이므로, 여기에 드는 인건비 부담이 크다는 근거는 정책의 실행 가능성과 타당성을 약화시킨다. 이용자 수가 늘었다는 내용이나 학습 공간 이용, 다른 지역의 도서관 존재는 주장을 약화시키지 않는다."
+},
+{
+"id": "K24",
+"subject": "국어",
+"tag": "화법 · 대화의 방식",
+"passage": "후배: 선배, 이번 보고서에서 제가 맡은 부분을 다시 고쳐도 될까요?\n선배: 지난번에도 늦게 줬잖아. 이번엔 제발 제시간에 줘.",
+"question": "윗 대화에서 선배의 발언 방식으로 가장 적절한 것은?",
+"choices": [
+"상대의 제안을 검토하지 않고 과거의 실수를 꼬집어 비난하였다.",
+"상대의 의견에 동의하며 구체적인 대안을 제시하였다.",
+"자신의 감정을 숨기고 사실만을 전달하였다.",
+"상대의 제안을 조건부로 수용하며 이유를 설명하였다."
+],
+"answer": 0,
+"explain": "후배는 자기 부분을 다시 고쳐도 되는지 물었지만, 선배는 그 제안을 검토하지 않은 채 '지난번에도 늦게 줬잖아'라며 과거 실수를 꼬집어 비난하였다. 동의나 대안 제시, 조건부 수용, 감정을 숨긴 사실 전달에 해당하지 않는다."
+},
+{
+"id": "K25",
+"subject": "국어",
+"tag": "작문 · 고쳐쓰기",
+"passage": "[초안] 우리 동네 공원에는 그늘이 부족하므로 나무를 더 심어야 합니다. 나무를 심으면 여름철 이용객이 늘어날 것입니다. 예산은 시에서 부담해야 합니다.",
+"question": "윗 초안을 고쳐 쓸 때 가장 필요한 것은?",
+"choices": [
+"주장을 뒷받침할 구체적인 근거 자료를 제시한다.",
+"문장의 길이를 최대한 짧게 줄인다.",
+"전문 용어를 많이 사용하여 신뢰도를 높인다.",
+"주장을 여러 개로 늘려 내용을 풍부하게 한다."
+],
+"answer": 0,
+"explain": "초안은 '그늘이 부족하다', '이용객이 늘어날 것이다'와 같은 주장을 근거 자료 없이 제시하고 있다. 설득력을 높이려면 그늘 부족을 보여 주는 조사 결과나 비슷한 사례의 이용객 변화 같은 구체적 근거를 붙여야 한다. 문장을 무조건 짧게 줄이거나 전문 용어를 늘리는 것, 주장을 여러 개로 늘리는 것은 글의 설득력과 직접 관련이 없다."
+},
+{
+"id": "E01",
+"subject": "영어",
+"tag": "어휘 · 문맥상 의미 (실무)",
+"passage": "Applicants must submit all required documents by Friday. Incomplete applications will not be {{processed}}.",
+"question": "밑줄 친 processed의 문맥상 의미와 가장 가까운 것은?",
+"choices": [
+"handled",
+"printed",
+"delayed",
+"canceled"
+],
+"answer": 0,
+"explain": "process는 여기서 '접수된 서류를 심사·처리하다'는 뜻이므로 handled가 가장 가깝다. printed(인쇄하다), delayed(미루다), canceled(취소하다)는 문맥과 맞지 않는다. 요지: '제출 서류가 갖추어지지 않은 신청은 처리되지 않는다.'"
+},
+{
+"id": "E02",
+"subject": "영어",
+"tag": "어법 · 주어와 동사의 수 일치",
+"passage": null,
+"question": "다음 중 어법상 옳은 문장은?",
+"choices": [
+"The number of participants have increased this year.",
+"Each of the applicants are required to bring an ID.",
+"Neither of the two proposals was accepted.",
+"The information were sent to all staff yesterday."
+],
+"answer": 2,
+"explain": "'Neither of the two proposals was accepted.'는 'Neither of + 복수명사'를 단수로 받아 was가 옳다. 'The number of participants have increased this year.'는 주어 The number가 단수이므로 has가 되어야 하고, 'Each of the applicants are required to bring an ID.'는 Each of ~가 단수이므로 is가 되어야 한다. information은 불가산명사라 were가 아니라 was가 와야 한다."
+},
+{
+"id": "E03",
+"subject": "영어",
+"tag": "생활영어 · 전화 응대",
+"passage": "Caller: Hello, this is Minji from the housing office. May I speak to Mr. Han?\nReceptionist: ______________________",
+"question": "대화의 빈칸에 들어갈 응답으로 가장 적절한 것은?",
+"choices": [
+"I'm sorry, he's not available right now. Would you like to leave a message?",
+"I'd like to speak to Mr. Han, please.",
+"You're welcome. Have a good day.",
+"No, thanks. I'm just looking."
+],
+"answer": 0,
+"explain": "걸려온 전화에서 상대를 바꿔 달라고 했으므로, 부재를 알리고 메시지를 남길지 묻는 응답이 자연스럽다. 'I'd like to speak to Mr. Han, please.'는 전화를 건 사람의 말, 'You're welcome. Have a good day.'는 감사에 대한 응답, 'No, thanks. I'm just looking.'은 매장에서의 응대로 상황에 맞지 않는다."
+},
+{
+"id": "E04",
+"subject": "영어",
+"tag": "실용문 · 이메일 세부 정보",
+"passage": "From: Jiwon Park\nTo: All staff\nSubject: Fire drill on Tuesday\n\nA fire drill will be held on Tuesday, November 10, at 2 p.m. All staff must leave the building through the nearest exit and gather in the parking lot behind the building. Do not use the elevators. The drill will take about 20 minutes. If you are visiting a client that afternoon, please inform your team leader by Monday.",
+"question": "What are staff asked to do if they will be out of the office on Tuesday afternoon?",
+"choices": [
+"Leave the building through the main entrance.",
+"Use the elevator to reach the parking lot.",
+"Inform their team leader by Monday.",
+"Gather in the front lobby before 2 p.m."
+],
+"answer": 2,
+"explain": "마지막 문장이 '그날 오후에 고객을 방문하는 직원은 월요일까지 팀장에게 알리라'고 요청한다. 가장 가까운 출구를 이용해야 하므로 정문으로 나가라는 설명은 틀리고, 엘리베이터 사용 금지와 반대이며, 모일 장소는 건물 뒤 주차장이다."
+},
+{
+"id": "E05",
+"subject": "영어",
+"tag": "실용문 · 안내문 추론",
+"passage": "Community Library — Weekend Hours Change\n\nFrom March, the library will open at 10 a.m. instead of 9 a.m. on Saturdays and Sundays. Closing time remains 6 p.m. The change is due to a shortage of weekend staff. Weekday hours are unchanged.",
+"question": "What can be inferred from the notice?",
+"choices": [
+"The library will close earlier on weekends.",
+"The library will open one hour later on weekends.",
+"The library will be closed on weekdays.",
+"The library will hire more weekend staff."
+],
+"answer": 1,
+"explain": "주말 개관 시간이 9시에서 10시로 바뀐다는 내용이므로 '1시간 늦게 연다'가 맞다. 폐관 시간은 6시로 그대로이고, 평일 시간은 변동이 없으며, 직원 부족이 원인이지 충원 계획은 언급되지 않았다."
+},
+{
+"id": "E06",
+"subject": "영어",
+"tag": "빈칸 추론 · 글의 논리",
+"passage": "Many organizations try to solve problems by adding new rules. Each new rule may fix one problem, but it also creates new procedures that employees must follow. Over time, the rules begin to interact in unexpected ways, and no one remembers why most of them exist. ( ______ ) The result is an organization that spends more time following its own rules than serving the people it was created for.",
+"question": "빈칸에 들어갈 말로 가장 적절한 것은?",
+"choices": [
+"Rules should therefore be reviewed and removed as often as they are added.",
+"Employees usually welcome simple procedures.",
+"Organizations should hire more managers to enforce rules.",
+"Technology can replace most existing rules."
+],
+"answer": 0,
+"explain": "앞에서는 규칙이 계속 더해지며 아무도 이유를 모르게 되는 문제를, 뒤에서는 규칙을 지키느라 본래 목적을 못하는 결과를 말한다. 그 사이에는 규칙을 점검하고 없애는 일이 필요하다는 내용이 와야 흐름이 이어진다. 직원들이 단순한 절차를 반긴다거나 관리자를 늘려 규칙을 집행해야 한다거나 기술이 기존 규칙을 대체한다는 내용은 앞뒤 문장과 논리적으로 연결되지 않는다."
+},
+{
+"id": "E07",
+"subject": "영어",
+"tag": "글의 순서 배열",
+"passage": "(A) The team then tested the new schedule for a month.\n(B) Last spring, a local factory noticed that its workers were often tired on Monday mornings.\n(C) After the test, they changed the start time from 8 a.m. to 9 a.m.",
+"question": "주어진 문장을 자연스러운 순서로 배열한 것은?",
+"choices": [
+"(B) - (A) - (C)",
+"(A) - (B) - (C)",
+"(C) - (B) - (A)",
+"(B) - (C) - (A)"
+],
+"answer": 0,
+"explain": "문제 인식(B) → 시험 실시(A) → 결과에 따른 변경(C) 순서가 자연스럽다. (A)의 then과 (C)의 After the test가 시간적 흐름을 보여 준다."
+},
+{
+"id": "E08",
+"subject": "영어",
+"tag": "문장 삽입",
+"passage": "Public bikes are cheap and convenient, and many cities have introduced them. ( ① ) However, the bikes are only useful if they are where people need them. ( ② ) If a station is empty in the morning, riders cannot start their trip. ( ③ ) Some cities now move bikes between stations during the day. ( ④ ) This simple practice has increased the number of trips by a large amount.",
+"question": "다음 문장이 들어갈 위치로 가장 적절한 것은?\n\n\"This is why balancing bikes across stations matters.\"",
+"choices": [
+"①",
+"②",
+"③",
+"④"
+],
+"answer": 2,
+"explain": "주어진 문장은 '자전거를 역 간에 고르게 배치하는 일이 중요하다'는 요약이다. 앞의 '아침에 역이 비어 있으면 출발할 수 없다'는 문제를 받아 요약하고, 뒤에서 '일부 도시는 낮에 자전거를 역 간에 옮긴다'고 구체적 해결책을 제시하므로 ③이 적절하다.",
+"fixedChoices": true
+},
+{
+"id": "E09",
+"subject": "영어",
+"tag": "제목 추론",
+"passage": "When you write an email at work, the first line decides whether it will be read. Busy readers scan for the purpose and the action required. Put the request in the subject line, state it again in the first sentence, and keep the details below. If the reader has to reach the last line to learn what you need, the email has already failed.",
+"question": "글의 제목으로 가장 적절한 것은?",
+"choices": [
+"How to Write an Email That Gets Read",
+"The History of Workplace Email",
+"Why Meetings Are Better Than Email",
+"How to Reduce Email Storage Space"
+],
+"answer": 0,
+"explain": "글은 업무 이메일에서 요청을 제목과 첫 문장에 분명히 쓰는 방법을 조언하고, 그렇게 하지 않으면 실패한다고 말한다. 따라서 'How to Write an Email That Gets Read'가 제목으로 적절하다. 업무 이메일의 역사, 회의가 이메일보다 낫다는 주장, 저장 공간 절약은 글의 내용과 무관하다."
+},
+{
+"id": "E10",
+"subject": "영어",
+"tag": "요지 파악",
+"passage": "Volunteers often leave not because they are busy but because they feel their work does not matter. A short note telling a volunteer exactly how their hours were used is more effective than another training session.",
+"question": "글의 요지로 가장 적절한 것은?",
+"choices": [
+"Volunteers should be paid for their time.",
+"Showing volunteers the impact of their work keeps them involved.",
+"Training sessions for volunteers should be longer.",
+"Most volunteers are too busy to continue."
+],
+"answer": 1,
+"explain": "글은 자원봉사자가 떠나는 이유가 '자신의 일이 중요하지 않다고 느끼기 때문'이라며, 자신의 시간이 어떻게 쓰였는지 알려 주는 짧은 메모가 교육보다 효과적이라고 한다. 즉 성과를 보여 주는 것이 참여를 유지한다는 것이 요지이다. 보수를 받아야 한다거나 교육을 늘려야 한다거나 대부분이 너무 바빠 그만둔다는 내용은 글과 다르다."
+},
+{
+"id": "E11",
+"subject": "영어",
+"tag": "지칭 추론",
+"passage": "Many small shops now use delivery apps. These services take a fee from each order, and for some owners that fee is larger than their profit. {{They}} continue to use the apps, however, because customers expect them.",
+"question": "밑줄 친 They가 가리키는 것은?",
+"choices": [
+"orders",
+"the owners of small shops",
+"delivery apps",
+"customers"
+],
+"answer": 1,
+"explain": "앞에서 '일부 점주에게는 수수료가 이익보다 크다'고 했고, 이어서 '그러나 그들은 앱을 계속 사용한다'고 하므로 They는 앱을 쓰는 주체인 소상공인 점주들을 가리킨다. orders, apps, customers는 '앱을 계속 사용한다'의 주체가 될 수 없다."
+},
+{
+"id": "E12",
+"subject": "영어",
+"tag": "어휘 · 반의어",
+"passage": "The committee made a {{provisional}} decision on the budget.",
+"question": "밑줄 친 provisional의 반의어로 가장 적절한 것은?",
+"choices": [
+"final",
+"careful",
+"public",
+"similar"
+],
+"answer": 0,
+"explain": "provisional은 '잠정적인'이라는 뜻으로, 확정된 것을 뜻하는 final이 반의어이다. careful(신중한), public(공개된), similar(비슷한)은 의미상 반대가 되지 않는다."
+},
+{
+"id": "E13",
+"subject": "영어",
+"tag": "어법 · 문장 내 오류 찾기",
+"passage": "The report ①which was published last week ②show that sales ③have grown ④by ten percent.",
+"question": "다음 문장에서 ①~④ 중 어법상 옳지 않은 것은?",
+"choices": [
+"① which",
+"② show",
+"③ have grown",
+"④ by"
+],
+"answer": 1,
+"explain": "주어 The report는 단수이므로 동사는 shows가 되어야 한다. ①의 which는 선행사 The report를 받는 주격 관계대명사로 옳고, ③은 현재완료(지난주 이후 지금까지의 증가)로, ④는 증가 폭을 나타내는 by로 모두 적절하다.",
+"fixedChoices": true
+},
+{
+"id": "E14",
+"subject": "영어",
+"tag": "자료 해석 · 도표",
+"passage": "[Museum Visitors (thousands)]\nJanuary: 12\nFebruary: 10\nMarch: 18",
+"question": "Which of the following is true according to the table?",
+"choices": [
+"More people visited in February than in January.",
+"Visits in March were the highest of the three months.",
+"The number of visitors fell in March.",
+"January had the fewest visitors."
+],
+"answer": 1,
+"explain": "3월이 18천 명으로 세 달 중 가장 많으므로 'Visits in March were the highest of the three months.'가 맞다. 2월(10)은 1월(12)보다 적고, 3월에는 오히려 늘었으며, 가장 적은 달은 2월(10)이다."
+},
+{
+"id": "E15",
+"subject": "영어",
+"tag": "생활영어 · 사과와 처리",
+"passage": "Customer: I ordered a blue jacket, but I received a black one.\nStaff: ______________________",
+"question": "대화의 빈칸에 들어갈 응답으로 가장 적절한 것은?",
+"choices": [
+"I'm very sorry about that. We'll send the correct item right away.",
+"You're welcome. Have a nice day.",
+"Yes, the black one is also very popular.",
+"I'd like to order a blue jacket, please."
+],
+"answer": 0,
+"explain": "손님이 잘못된 상품을 받았다고 항의하는 상황이므로, 사과하고 올바른 상품을 보내겠다는 응답이 적절하다. 'You're welcome. Have a nice day.'는 감사에 대한 응답, 'Yes, the black one is also very popular.'는 문제를 해결하지 않는 회피, 'I'd like to order a blue jacket, please.'는 손님이 할 말이다."
+},
+{
+"id": "E16",
+"subject": "영어",
+"tag": "어휘 · 문맥상 의미",
+"passage": "The new bus route will {{alleviate}} crowding on Line 2 during rush hour.",
+"question": "밑줄 친 alleviate의 문맥상 의미와 가장 가까운 것은?",
+"choices": [
+"reduce",
+"increase",
+"ignore",
+"predict"
+],
+"answer": 0,
+"explain": "alleviate는 '고통이나 문제를 덜어 주다, 완화하다'는 뜻이므로 reduce가 가장 가깝다. increase(늘리다), ignore(무시하다), predict(예측하다)는 '혼잡을 줄인다'는 문맥과 맞지 않는다. 요지: '새 버스 노선이 출근 시간대 2호선 혼잡을 완화할 것이다.'"
+},
+{
+"id": "E17",
+"subject": "영어",
+"tag": "어법 · 관계사·준동사",
+"passage": null,
+"question": "다음 중 어법상 옳은 문장은?",
+"choices": [
+"The book that you lent me is very interesting.",
+"The man which is standing there is my uncle.",
+"She suggested to go to the library together.",
+"Having finished the report, the meeting was held."
+],
+"answer": 0,
+"explain": "'The book that you lent me is very interesting.'은 목적격 관계대명사 that이 바르게 쓰인 문장이다. 사람 선행사에는 which 대신 who를 써야 하므로 'The man which is standing there'는 틀리고, suggest 뒤에는 동명사가 와서 'suggested going'이 되어야 한다. 'Having finished the report, the meeting was held.'는 분사구문의 주체가 주절의 주어와 달라 수식이 어긋난다."
+},
+{
+"id": "E18",
+"subject": "영어",
+"tag": "생활영어 · 예약 응대",
+"passage": "A: I'd like to book a table for four at seven tomorrow evening.\nB: ______________________",
+"question": "대화의 빈칸에 들어갈 응답으로 가장 적절한 것은?",
+"choices": [
+"Sure. May I have your name and phone number, please?",
+"No, I don't eat out very often.",
+"I'm sorry, I already had dinner.",
+"You should book a table some other day."
+],
+"answer": 0,
+"explain": "손님이 내일 저녁 7시에 네 명 자리를 예약하려 하므로, 예약을 받겠다며 이름과 연락처를 묻는 응답이 자연스럽다. 식사 여부나 다른 날 예약 권유는 예약 요청에 대한 응대가 되지 못한다."
+},
+{
+"id": "E19",
+"subject": "영어",
+"tag": "실용문 · 공지의 세부 정보",
+"passage": "Notice\nThe fitness center will be closed on December 25. On December 31, it will be open from 6 a.m. to 3 p.m. Members who need a locker refund should visit the front desk before December 20.",
+"question": "What should members do before December 20?",
+"choices": [
+"Report a broken locker",
+"Ask for a locker refund at the front desk",
+"Book a fitness class",
+"Renew their membership"
+],
+"answer": 1,
+"explain": "공지는 사물함 환불이 필요한 회원은 12월 20일 전에 프런트 데스크를 방문하라고 안내한다. 고장 신고, 수업 예약, 회원 갱신은 공지에 없는 내용이다."
+},
+{
+"id": "E20",
+"subject": "영어",
+"tag": "빈칸 추론 · 글의 논리",
+"passage": "Many people believe that a good decision is one made quickly. However, studies show that groups which take time to hear from every member make more accurate decisions. When members speak in order of seniority, the first speaker sets the tone and others follow. ( ______ )",
+"question": "빈칸에 들어갈 말로 가장 적절한 것은?",
+"choices": [
+"For this reason, how a group shares opinions affects the quality of its decisions.",
+"Therefore, fast decisions are always better than slow ones.",
+"As a result, junior members should speak last.",
+"In short, individual decisions are more reliable than group decisions."
+],
+"answer": 0,
+"explain": "앞에서는 모든 구성원의 의견을 듣는 집단이 더 정확한 결정을 내리지만, 연공서열 순으로 발언하면 첫 발언자가 분위기를 정하고 나머지가 따라간다고 했다. 따라서 발언 방식이 결정의 질에 영향을 준다는 내용이 이어져야 자연스럽다. 빠른 결정이 항상 낫다거나, 후배가 마지막에 말해야 한다거나, 개인의 결정이 더 믿을 만하다는 내용은 앞뒤 흐름과 맞지 않는다."
+},
+{
+"id": "E21",
+"subject": "영어",
+"tag": "글의 순서 배열",
+"passage": "(A) The company then asked customers to fill out a short survey.\n(B) Last year, a bakery noticed that many online orders were canceled.\n(C) After the survey, they added a pickup option that reduced cancellations.",
+"question": "주어진 문장을 자연스러운 순서로 배열한 것은?",
+"choices": [
+"(B) - (A) - (C)",
+"(A) - (B) - (C)",
+"(C) - (B) - (A)",
+"(B) - (C) - (A)"
+],
+"answer": 0,
+"explain": "문제 인식(B) → 고객 설문(A) → 결과에 따른 개선(C) 순서가 자연스럽다. (A)의 then과 (C)의 After the survey가 시간적 흐름을 보여 준다."
+},
+{
+"id": "E22",
+"subject": "영어",
+"tag": "문장 삽입",
+"passage": "Walking meetings are becoming common in offices. ( ① ) They take place outdoors and replace some indoor meetings. ( ② ) Supporters say that walking helps people focus and reduces stress. ( ③ ) Critics, however, point out that writing notes is difficult while walking. ( ④ ) Still, many teams report that these meetings end faster.",
+"question": "다음 문장이 들어갈 위치로 가장 적절한 것은?\n\n\"Participants also tend to speak more freely when they walk side by side.\"",
+"choices": [
+"①",
+"②",
+"③",
+"④"
+],
+"answer": 2,
+"fixedChoices": true,
+"explain": "주어진 문장은 걷기 회의의 장점, 즉 나란히 걸으며 이야기하면 더 자유롭게 발언한다는 내용을 보탠다. 앞에서 찬성론자들이 집중과 스트레스 감소를 말한 데 이어 이 장점을 덧붙이고, 뒤에서 'Critics, however'로 반대 의견이 나오므로 ③이 적절하다. ①·②는 걷기 회의 소개가 아직 끝나지 않은 위치이고, ④는 반대 의견과 마무리 뒤여서 어색하다."
+},
+{
+"id": "E23",
+"subject": "영어",
+"tag": "제목 추론",
+"passage": "Good signage does more than tell people where to go. Signs that use simple words, clear arrows, and consistent colors reduce the time people spend searching. When a sign uses a technical term, visitors hesitate and often give up.",
+"question": "글의 제목으로 가장 적절한 것은?",
+"choices": [
+"Simple Signs Help People Find Their Way",
+"The History of Public Signage",
+"How to Design Technical Documents",
+"Why Visitors Avoid Public Buildings"
+],
+"answer": 0,
+"explain": "글은 간단한 단어, 분명한 화살표, 일관된 색을 쓴 표지판이 사람들이 길을 찾는 시간을 줄여 준다고 말하고, 전문 용어를 쓰면 방문객이 망설인다고 지적한다. 따라서 'Simple Signs Help People Find Their Way'가 제목으로 적절하다. 표지판의 역사, 기술 문서 설계, 방문객이 건물을 피하는 이유는 글의 내용과 무관하다."
+},
+{
+"id": "E24",
+"subject": "영어",
+"tag": "지칭 추론",
+"passage": "Some libraries now lend tools, cameras, and kitchen equipment along with books. This service attracts people who cannot afford such items, and it builds ties with the neighborhood. {{This service}}, however, requires staff to check and clean every item.",
+"question": "밑줄 친 This service가 가리키는 것은?",
+"choices": [
+"a service that lends tools and other items",
+"the books kept in the library",
+"the neighborhood around the library",
+"the staff who work at the library"
+],
+"answer": 0,
+"explain": "앞 문장에서 도서관이 책과 함께 공구·카메라·주방용품을 빌려 주는 서비스를 시작했다고 했고, 이어서 그 서비스가 물품을 구하기 어려운 사람을 끌어들이고 지역과의 유대를 만든다고 했다. 따라서 This service는 도서관의 물품 대여 서비스를 가리킨다. 책, 지역, 직원은 '점검과 청소가 필요하다'의 주체가 될 수 없다."
+},
+{
+"id": "E25",
+"subject": "영어",
+"tag": "자료 해석 · 도표",
+"passage": "[Library Program Participants (people)]\nJanuary: 40\nFebruary: 65\nMarch: 50",
+"question": "Which of the following is true according to the table?",
+"choices": [
+"The number of participants was highest in February.",
+"Participation increased in every month.",
+"March had fewer participants than January.",
+"January had the most participants."
+],
+"answer": 0,
+"explain": "2월 참가자가 65명으로 세 달 중 가장 많다. 1월(40)에서 2월(65)로 늘었다가 3월(50)에 줄었으므로 매달 늘었다는 설명, 3월이 1월보다 적다는 설명, 1월이 가장 많다는 설명은 모두 틀리다."
+},
+{
+"id": "S01",
+"subject": "사회복지학개론",
+"tag": "빈출 · 사회보장기본법 제3조(정의)",
+"passage": null,
+"question": "「사회보장기본법」상 사회보장의 범위에 관한 설명으로 옳은 것은?",
+"choices": [
+"사회보장은 사회보험, 공공부조, 사회서비스로 구성된다.",
+"공공부조는 가입자가 낸 보험료를 주된 재원으로 한다.",
+"사회서비스는 현금 급여만을 뜻한다.",
+"평생사회안전망은 사회보험만을 이르는 말이다."
+],
+"answer": 0,
+"explain": "제3조제1호는 사회보장을 '사회적 위험으로부터 모든 국민을 보호하고 필요한 소득·서비스를 보장하는 사회보험, 공공부조, 사회서비스'로 규정한다. 공공부조는 조세를 재원으로 하므로 가입자가 낸 보험료를 주된 재원으로 한다는 설명은 틀리고, 사회서비스는 상담·재활·돌봄·시설 이용 등 서비스 급여가 중심이므로 현금 급여만을 뜻한다는 설명도 틀리다. 평생사회안전망은 생애주기에 걸친 기본욕구와 특수욕구를 함께 고려하는 맞춤형 제도이므로 사회보험만을 이르는 말이 아니다."
+},
+{
+"id": "S02",
+"subject": "사회복지학개론",
+"tag": "빈출 · 사회보장기본법 기본계획·사회보장위원회",
+"passage": null,
+"question": "「사회보장기본법」상 사회보장 기본계획과 사회보장위원회에 관한 설명으로 옳은 것은?",
+"choices": [
+"기본계획은 3년마다 수립한다.",
+"기본계획은 사회보장위원회와 국무회의의 심의를 거쳐 확정한다.",
+"사회보장위원회는 보건복지부 소속으로 둔다.",
+"사회보장위원회 위원의 임기는 3년이다."
+],
+"answer": 1,
+"explain": "제16조제1항은 기본계획을 5년마다 수립하도록 하고, 제3항은 사회보장위원회와 국무회의의 심의를 거쳐 확정한다고 규정하므로 '기본계획은 사회보장위원회와 국무회의의 심의를 거쳐 확정한다'가 옳다. 따라서 3년마다 수립한다는 설명은 틀리다. 위원회는 국무총리 소속이므로 보건복지부 소속이라는 설명도 틀리고, 위원 임기는 2년이므로 3년이라는 설명도 틀리다."
+},
+{
+"id": "S03",
+"subject": "사회복지학개론",
+"tag": "빈출 · 사회보장수급권의 보호와 포기",
+"passage": null,
+"question": "「사회보장기본법」상 사회보장수급권에 관한 설명으로 옳은 것은?",
+"choices": [
+"사회보장수급권은 다른 사람에게 자유롭게 양도할 수 있다.",
+"수급권의 포기는 서면으로 통지하여야 하며, 한 번 포기하면 취소할 수 없다.",
+"사회보장수급권은 압류할 수 없다.",
+"사회보장수급권은 어떠한 경우에도 제한되거나 정지될 수 없다."
+],
+"answer": 2,
+"explain": "제12조는 사회보장수급권을 다른 사람에게 양도하거나 담보로 제공할 수 없고 압류할 수 없다고 규정하므로 '사회보장수급권은 압류할 수 없다'가 옳고, 자유롭게 양도할 수 있다는 설명은 틀리다. 제14조에 따라 포기는 서면 통지로 하되 취소할 수 있으므로 한 번 포기하면 취소할 수 없다는 설명도 틀리다. 제13조는 관계 법령에서 정한 경우에는 최소한의 범위에서 제한·정지될 수 있다고 하므로 어떠한 경우에도 제한되거나 정지될 수 없다는 설명도 틀리다."
+},
+{
+"id": "S04",
+"subject": "사회복지학개론",
+"tag": "빈출 · 국민기초생활 보장법 제7조(급여의 종류)",
+"passage": null,
+"question": "「국민기초생활 보장법」상 급여의 종류에 해당하지 않는 것은?",
+"choices": [
+"생계급여",
+"교육급여",
+"해산급여",
+"장애수당"
+],
+"answer": 3,
+"explain": "제7조제1항은 급여를 생계급여, 주거급여, 의료급여, 교육급여, 해산급여, 장제급여, 자활급여의 7종으로 규정한다. 장애수당은 이 법의 급여가 아니라 장애인복지 관련 법령에 따른 별도의 현금급여이다."
+},
+{
+"id": "S05",
+"subject": "사회복지학개론",
+"tag": "빈출 · 급여별 선정기준의 법정 하한",
+"passage": null,
+"question": "「국민기초생활 보장법」상 기준 중위소득 대비 급여별 선정기준의 법정 하한선으로 옳은 것은?",
+"choices": [
+"생계급여 30% 이상, 의료급여 40% 이상, 교육급여 50% 이상",
+"생계급여 40% 이상, 의료급여 30% 이상, 교육급여 50% 이상",
+"생계급여 30% 이상, 의료급여 50% 이상, 교육급여 40% 이상",
+"생계급여 50% 이상, 의료급여 40% 이상, 교육급여 30% 이상"
+],
+"answer": 0,
+"explain": "제8조제2항은 생계급여 선정기준을 기준 중위소득의 100분의 30 이상, 제12조의3제2항은 의료급여를 100분의 40 이상, 제12조제3항은 교육급여를 100분의 50 이상으로 각각 규정한다. 따라서 '생계급여 30% 이상, 의료급여 40% 이상, 교육급여 50% 이상'이 옳다. 주거급여는 별도 법률(주거급여법)에서 정한다."
+},
+{
+"id": "S06",
+"subject": "사회복지학개론",
+"tag": "빈출 · 선정기준 공표 절차와 중앙생활보장위원회",
+"passage": null,
+"question": "「국민기초생활 보장법」상 선정기준 공표와 중앙생활보장위원회에 관한 설명으로 옳은 것은?",
+"choices": [
+"보건복지부장관은 매년 12월 31일까지 다음 연도의 선정기준을 공표한다.",
+"보건복지부장관은 매년 8월 1일까지 중앙생활보장위원회의 심의·의결을 거쳐 다음 연도의 급여별 선정기준과 최저보장수준을 공표한다.",
+"중앙생활보장위원회의 위원장은 보건복지부차관이 된다.",
+"중앙생활보장위원회는 위원장을 포함하여 30명 이내의 위원으로 구성한다."
+],
+"answer": 1,
+"explain": "제6조제2항이 '매년 8월 1일까지 중앙생활보장위원회의 심의·의결을 거쳐 다음 연도의 급여별 수급자 선정기준 및 최저보장수준을 공표'하도록 규정하고 있다. 공표 시점이 12월 31일이 아니고, 위원장은 보건복지부장관이며, 위원은 16명 이내이다."
+},
+{
+"id": "S07",
+"subject": "사회복지학개론",
+"tag": "빈출 · 긴급복지지원법 지원 종류·기간",
+"passage": null,
+"question": "「긴급복지지원법」상 지원의 종류와 기간에 관한 설명으로 옳은 것은?",
+"choices": [
+"생계지원은 원칙적으로 3개월간 실시한다.",
+"의료지원은 원칙적으로 1개월간 실시한다.",
+"주거지원은 원칙적으로 6개월간 실시한다.",
+"교육지원은 횟수에 제한 없이 실시한다."
+],
+"answer": 0,
+"explain": "제10조제1항에 따라 생계지원은 3개월간, 주거·사회복지시설 이용·그 밖의 지원은 1개월간 실시하며, 주거 등은 1개월씩 두 번의 범위에서 연장할 수 있다. 의료지원과 교육지원은 각각 1회 실시하고(제10조제2항), 심의위원회를 거쳐 의료는 총 2회, 교육은 총 4회를 넘을 수 없다(제10조제3항). 따라서 '생계지원은 원칙적으로 3개월간 실시한다'만 옳고, 의료지원 1개월·주거지원 6개월·교육지원 횟수 무제한은 모두 틀리다."
+},
+{
+"id": "S08",
+"subject": "사회복지학개론",
+"tag": "빈출 · 긴급복지지원 절차와 신고의무",
+"passage": null,
+"question": "「긴급복지지원법」의 내용으로 옳은 것은?",
+"choices": [
+"누구든지 긴급지원대상자를 발견한 경우에는 관할 시장·군수·구청장에게 신고하여야 한다.",
+"지원 요청은 긴급지원대상자 본인만 할 수 있다.",
+"현장 확인은 관할 경찰관서가 담당한다.",
+"지원 결정에 이의가 있는 사람은 처분을 고지받은 날부터 60일 이내에 이의신청을 할 수 있다."
+],
+"answer": 0,
+"explain": "제7조제2항이 '누구든지 긴급지원대상자를 발견한 경우에는 관할 시장·군수·구청장에게 신고하여야 한다'고 규정한다. 지원 요청은 대상자와 친족, 그 밖의 관계인도 할 수 있고, 현장 확인은 긴급지원담당공무원이 하며, 이의신청 기간은 고지받은 날부터 30일 이내이다."
+},
+{
+"id": "S09",
+"subject": "사회복지학개론",
+"tag": "빈출 · 노인장기요양보험법 등급판정 절차",
+"passage": null,
+"question": "「노인장기요양보험법」상 장기요양인정 절차에 관한 설명으로 옳은 것은?",
+"choices": [
+"등급판정위원회는 신청서가 제출된 날부터 60일 이내에 등급판정을 완료하여야 한다.",
+"등급판정위원회는 신청서가 제출된 날부터 30일 이내에 판정을 완료하되, 부득이한 사유가 있으면 30일의 범위에서 연장할 수 있다.",
+"장기요양인정의 유효기간은 최소 6개월이다.",
+"65세 미만인 사람은 장기요양인정을 신청할 수 없다."
+],
+"answer": 1,
+"explain": "제16조제1항은 등급판정위원회가 신청서 제출일부터 30일 이내에 판정을 완료하고, 정밀조사가 필요한 경우 등에는 30일의 범위에서 연장할 수 있다고 규정한다. 신청자격(제12조)에는 장기요양보험가입자·피부양자와 의료급여수급권자가 포함되고, 제2조제1호의 '노인등'은 65세 미만이라도 치매·뇌혈관성질환 등 노인성 질병이 있으면 해당하므로 65세 미만은 신청할 수 없다는 설명은 틀리다. 유효기간은 최소 1년 이상이다."
+},
+{
+"id": "S10",
+"subject": "사회복지학개론",
+"tag": "빈출 · 노인장기요양보험 급여 종류와 본인부담",
+"passage": null,
+"question": "「노인장기요양보험법」상 급여와 비용 부담에 관한 설명으로 옳은 것은?",
+"choices": [
+"재가급여에는 방문요양, 방문목욕, 방문간호, 주·야간보호, 단기보호 등이 있다.",
+"특별현금급여에는 가족요양비와 특례요양비만 있고 요양병원간병비는 포함되지 않는다.",
+"의료급여법 제3조제1항제1호에 따른 수급자도 본인부담금을 부담한다.",
+"장기요양기관 지정의 유효기간은 3년이다."
+],
+"answer": 0,
+"explain": "제23조제1항은 재가급여로 방문요양·방문목욕·방문간호·주·야간보호·단기보호·기타재가급여를, 특별현금급여로 가족요양비·특례요양비·요양병원간병비를 규정하므로 '재가급여에는 방문요양, 방문목욕, 방문간호, 주·야간보호, 단기보호 등이 있다'가 옳고, 요양병원간병비가 특별현금급여에 포함되지 않는다는 설명은 틀리다. 제40조제2항은 의료급여법 제3조제1항제1호 수급자에게 본인부담금을 부과하지 않고, 장기요양기관 지정 유효기간은 6년이다."
+},
+{
+"id": "S11",
+"subject": "사회복지학개론",
+"tag": "실천론 · 사회복지실천의 구성요소와 관점",
+"passage": null,
+"question": "사회복지실천의 이론과 관점에 관한 설명으로 옳은 것은?",
+"choices": [
+"펄만(Perlman)은 사람·문제·장소·과정의 4P를 사회복지실천의 구성요소로 제시하였다.",
+"로저스(Rogers)는 과제중심모델을 제시한 대표적 학자이다.",
+"생태체계관점은 인간을 환경과 분리된 독립적 존재로 본다.",
+"강점관점은 클라이언트의 결함과 병리에 초점을 둔다."
+],
+"answer": 0,
+"explain": "펄만은 문제해결모델에서 사람(person), 문제(problem), 장소(place), 과정(process)의 4P를 제시하였다. 과제중심모델은 리드와 엡스타인(Reid & Epstein)이 정리한 것이므로 로저스가 과제중심모델을 제시했다는 설명은 틀리다. 생태체계관점은 인간과 환경의 상호작용·적합성에 주목하므로 인간을 환경과 분리된 독립적 존재로 본다는 설명이 틀리고, 강점관점은 결함이 아니라 클라이언트의 강점과 자원에 초점을 두므로 결함과 병리에 초점을 둔다는 설명도 틀리다."
+},
+{
+"id": "S12",
+"subject": "사회복지학개론",
+"tag": "실천론 · 실천모델의 특징",
+"passage": null,
+"question": "사회복지실천모델에 관한 설명으로 옳은 것은?",
+"choices": [
+"해결중심모델은 문제의 원인을 깊이 탐색하는 데 집중한다.",
+"과제중심모델은 대체로 6~12회의 제한된 기간 안에 표적문제를 다룬다.",
+"인지행동모델은 무의식의 통찰을 핵심 기법으로 삼는다.",
+"위기개입모델은 장기적·지속적 개입을 원칙으로 한다."
+],
+"answer": 1,
+"explain": "과제중심모델은 제한된 기간(대체로 6~12회) 동안 클라이언트와 함께 표적문제와 과제를 정해 단기간에 개입하는 것이 특징이다. 해결중심모델은 원인 탐색보다 예외와 해결책, 성공 경험에 주목하므로 문제의 원인을 깊이 탐색한다는 설명은 틀리고, 무의식의 통찰은 정신분석적 접근의 특징이므로 인지행동모델의 핵심 기법이라는 설명도 틀리다. 위기개입은 단기·즉각적 개입을 원칙으로 하므로 장기적·지속적 개입을 원칙으로 한다는 설명도 틀리다."
+},
+{
+"id": "S13",
+"subject": "사회복지학개론",
+"tag": "정책론 · 복지국가 유형론",
+"passage": null,
+"question": "사회복지정책의 유형화에 관한 설명으로 옳은 것은?",
+"choices": [
+"에스핑 앤더슨(Esping-Andersen)은 복지국가를 자유주의·보수주의·사회민주주의 체제로 구분하였다.",
+"티트머스(Titmuss)는 잔여적 모형과 제도적 모형의 두 가지만 제시하였다.",
+"길버트와 테렐(Gilbert & Terrell)은 급여를 현금과 현물로만 구분하였다.",
+"윌렌스키와 르보(Wilensky & Lebeaux)는 복지국가를 4체제로 구분하였다."
+],
+"answer": 0,
+"explain": "에스핑 앤더슨은 탈상품화와 계층화를 기준으로 자유주의·보수주의(조합주의)·사회민주주의의 세 체제(이후 남유럽 체제 추가 논의)로 유형화하였다. 티트머스는 잔여적·산업성취-성과·제도적 재분배의 3모형을 제시했으므로 두 모형만 제시했다는 설명은 틀리고, 윌렌스키와 르보가 제시한 것은 잔여적·제도적의 2모형이므로 4체제로 구분했다는 설명도 틀리다. 길버트와 테렐은 할당·급여·전달·재원의 4차원 분석틀을 제시했으므로 급여를 현금과 현물로만 구분했다는 설명도 틀리다."
+},
+{
+"id": "S14",
+"subject": "사회복지학개론",
+"tag": "행정론 · 조직이론과 리더십",
+"passage": null,
+"question": "사회복지행정의 조직·리더십 이론에 관한 설명으로 옳은 것은?",
+"choices": [
+"맥그리거(McGregor)의 Y이론은 인간을 게으르고 책임을 회피하는 존재로 본다.",
+"변혁적 리더십은 구성원의 가치와 동기를 높여 조직의 변화를 이끌어 낸다.",
+"베버(Weber)는 조직의 비공식적 구조와 인간관계를 특히 강조하였다.",
+"허즈버그(Hertzberg)의 위생요인은 만족을 직접 높이는 동기요인이다."
+],
+"answer": 1,
+"explain": "변혁적 리더십은 비전 제시와 개별적 배려를 통해 구성원의 가치·동기를 높이고 변화를 이끄는 리더십이다. 맥그리거의 Y이론은 인간을 자율적·창의적 존재로 보는 것이고, 게으르고 책임 회피적이라는 것은 X이론이므로 Y이론에 대한 설명은 틀리다. 베버는 합리적·법적 관료제의 구조를 분석한 학자이므로 비공식적 구조와 인간관계를 강조했다는 설명도 틀리고, 허즈버그의 위생요인은 불만족을 예방하는 요인으로 만족을 직접 높이는 것은 동기요인이다."
+},
+{
+"id": "S15",
+"subject": "사회복지학개론",
+"tag": "조사론 · 신뢰도와 타당도",
+"passage": null,
+"question": "사회복지조사에서 신뢰도와 타당도에 관한 설명으로 옳은 것은?",
+"choices": [
+"신뢰도는 측정하려는 개념을 정확하게 측정하는 정도를 뜻한다.",
+"동일한 대상을 반복하여 측정할 때 같은 결과를 얻는 정도는 신뢰도이다.",
+"크론바흐 알파(Cronbach's alpha)는 대표적인 타당도 계수이다.",
+"내용타당도는 미래의 준거와의 상관관계로 검증한다."
+],
+"answer": 1,
+"explain": "신뢰도는 측정의 일관성·안정성, 즉 반복 측정에서 같은 결과를 얻는 정도이다. 개념을 정확히 측정하는 정도는 타당도이므로 신뢰도가 그것을 뜻한다는 설명은 틀리고, 크론바흐 알파는 문항 간 내적 일관성을 보는 신뢰도 계수이므로 타당도 계수라는 설명도 틀리다. 미래의 준거와의 상관으로 검증하는 것은 준거타당도(예측타당도)이고, 내용타당도는 개념의 내용을 측정도구가 얼마나 포괄하는지로 판단한다."
+},
+{
+"id": "S16",
+"subject": "사회복지학개론",
+"tag": "실천기술론 · 의사소통 기술",
+"passage": null,
+"question": "사회복지실천에서 사용하는 의사소통 기술에 관한 설명으로 옳은 것은?",
+"choices": [
+"직면은 클라이언트의 모순된 행동을 지적하여 변화를 촉구하는 기술이다.",
+"요약은 클라이언트의 감정을 사회복지사가 대신 표현하는 기술이다.",
+"공감은 사회복지사의 의견을 강조하여 설득하는 기술이다.",
+"명료화는 클라이언트의 말을 그대로 반복하는 기술이다."
+],
+"answer": 0,
+"explain": "직면은 클라이언트의 말과 행동 사이의 모순이나 회피를 지적하여 변화를 촉구하는 기술이다. 요약은 대화의 핵심 내용을 간추려 확인하는 기술이고, 공감은 클라이언트의 감정과 경험을 이해하여 전달하는 기술이다. 명료화는 모호한 표현을 구체화하여 의미를 분명히 하는 기술이므로, 감정 대신 표현하기·의견 강조·그대로 반복이라는 설명은 모두 틀리다."
+},
+{
+"id": "S17",
+"subject": "사회복지학개론",
+"tag": "지역사회복지론 · 로스만 모형",
+"passage": null,
+"question": "로스만(Rothman)의 지역사회복지실천 모형에 관한 설명으로 옳은 것은?",
+"choices": [
+"지역사회개발 모형은 주민의 협력과 역량 강화를 강조한다.",
+"사회계획 모형은 주민 간 갈등과 대립을 주요 전략으로 삼는다.",
+"사회행동 모형은 전문가의 합리적 계획 수립을 핵심으로 한다.",
+"세 모형은 모두 지역사회의 권력 구조 분석을 필수로 요구한다."
+],
+"answer": 0,
+"explain": "지역사회개발 모형은 주민의 자발적 참여와 협력을 통해 지역사회의 역량을 키우는 것을 강조한다. 갈등과 대립을 전략으로 삼는 것은 사회행동 모형이고, 전문가의 합리적 계획 수립을 핵심으로 하는 것은 사회계획 모형이다. 권력 구조 분석을 필수로 요구하는 것은 사회행동 모형의 특징이므로 세 모형 모두에 해당한다는 설명도 틀리다."
+},
+{
+"id": "S18",
+"subject": "사회복지학개론",
+"tag": "아동복지법 · 아동학대",
+"passage": null,
+"question": "「아동복지법」상 아동학대의 개념에 관한 설명으로 옳은 것은?",
+"choices": [
+"아동학대에는 신체적 학대뿐 아니라 정서적 학대, 성폭력, 유기 및 방임이 포함된다.",
+"아동학대는 보호자가 아닌 사람이 행한 경우에만 성립한다.",
+"아동학대는 교사가 신고할 수 있는 대상이 아니다.",
+"아동학대 피해 아동은 보호조치를 받을 수 없다."
+],
+"answer": 0,
+"explain": "「아동복지법」은 아동학대를 보호자를 포함한 성인이 아동의 건강·복지를 해치거나 정상적 발달을 저해하는 신체적·정신적·성적 폭력이나 가혹행위, 그리고 보호자에 의한 유기·방임으로 규정한다. 따라서 보호자가 아닌 사람의 행위만을 아동학대로 본다는 설명은 틀리고, 교사는 신고의무자에 해당한다. 피해 아동은 보호조치를 받을 수 있다."
+},
+{
+"id": "S19",
+"subject": "사회복지학개론",
+"tag": "노인복지법 · 노인복지시설",
+"passage": null,
+"question": "「노인복지법」상 노인복지시설의 종류에 해당하지 않는 것은?",
+"choices": [
+"노인주거복지시설",
+"노인의료복지시설",
+"노인일자리지원기관",
+"아동보호전문기관"
+],
+"answer": 3,
+"explain": "「노인복지법」상 노인복지시설에는 노인주거복지시설, 노인의료복지시설, 노인여가복지시설, 재가노인복지시설, 노인보호전문기관, 노인일자리지원기관이 있다. 아동보호전문기관은 「아동복지법」에 따른 시설이므로 노인복지시설이 아니다."
+},
+{
+"id": "S20",
+"subject": "사회복지학개론",
+"tag": "장애인복지법 · 장애 정도",
+"passage": null,
+"question": "「장애인복지법」상 장애인 등록과 장애 정도에 관한 설명으로 옳은 것은?",
+"choices": [
+"장애 정도는 장애의 정도가 심한 장애인과 심하지 않은 장애인으로 구분한다.",
+"장애인 등록은 장애 정도가 심한 장애인만 할 수 있다.",
+"장애 정도는 1급부터 6급까지의 등급으로 구분한다.",
+"장애인 등록 신청은 본인만 할 수 있고 대리 신청은 할 수 없다."
+],
+"answer": 0,
+"explain": "2019년 7월 1일부터 장애등급제가 폐지되어 장애 정도를 '장애의 정도가 심한 장애인'과 '장애의 정도가 심하지 않은 장애인'으로 구분한다. 등록은 장애 정도와 관계없이 장애인으로 인정받은 사람이 할 수 있고, 신청은 본인뿐 아니라 친족 등이 대리할 수 있으며, 1급부터 6급까지의 등급 구분은 더 이상 쓰지 않는다."
+},
+{
+"id": "S21",
+"subject": "사회복지학개론",
+"tag": "국민연금법 · 급여",
+"passage": null,
+"question": "「국민연금법」상 급여에 관한 설명으로 옳은 것은?",
+"choices": [
+"국민연금의 급여에는 노령연금, 장애연금, 유족연금이 있다.",
+"반환일시금은 가입기간이 20년 이상인 사람에게 지급된다.",
+"국민연금은 65세 이상인 사람만 가입할 수 있다.",
+"유족연금은 가입자의 사망과 관계없이 배우자에게 지급된다."
+],
+"answer": 0,
+"explain": "국민연금의 급여는 노령연금, 장애연금, 유족연금이며, 이 밖에 반환일시금과 사망일시금이 있다. 반환일시금은 가입기간이 10년 미만인 사람이 연금 수급권을 얻지 못하고 가입자 자격을 상실하는 등의 경우에 지급되므로 가입기간 20년 이상이라는 설명은 틀리다. 가입 대상은 18세 이상 60세 미만의 국내 거주자와 사업장 근로자 등이며, 유족연금은 가입자 등이 사망한 경우 유족에게 지급된다."
+},
+{
+"id": "S22",
+"subject": "사회복지학개론",
+"tag": "국민건강보험법 · 요양급여",
+"passage": null,
+"question": "「국민건강보험법」상 요양급여에 관한 설명으로 옳은 것은?",
+"choices": [
+"요양급여에는 진찰·검사, 약제·치료재료의 지급, 처치·수술, 입원, 간호 등이 포함된다.",
+"요양급여는 반드시 입원의 형태로만 받을 수 있다.",
+"가입자는 요양급여 비용의 전액을 본인이 부담한다.",
+"건강보험의 보험료는 전액 국가가 부담한다."
+],
+"answer": 0,
+"explain": "요양급여는 진찰·검사, 약제·치료재료의 지급, 처치·수술, 예방·재활, 입원, 간호, 이송 등으로 구성된다. 요양급여는 입원뿐 아니라 외래 진료의 형태로도 받을 수 있고, 가입자는 일부 본인부담금을 부담하며, 보험료는 가입자와 사용자가 부담하고 국가는 일부를 지원한다."
+},
+{
+"id": "S23",
+"subject": "사회복지학개론",
+"tag": "고용보험법 · 구직급여 수급요건",
+"passage": null,
+"question": "「고용보험법」상 구직급여의 수급 요건에 관한 설명으로 옳은 것은?",
+"choices": [
+"이직일 이전 18개월간 피보험 단위기간이 통산하여 180일 이상이어야 한다.",
+"자발적으로 사직한 경우에도 반드시 지급된다.",
+"근로의 의사와 능력이 없어도 지급된다.",
+"재취업을 위한 노력을 하지 않아도 지급된다."
+],
+"answer": 0,
+"explain": "구직급여를 받으려면 이직일 이전 18개월간 피보험 단위기간이 통산하여 180일 이상이고, 근로의 의사와 능력이 있음에도 취업하지 못한 상태여야 하며, 재취업을 위한 노력을 하여야 한다. 또한 원칙적으로 비자발적 사유로 이직하여야 하므로, 자발적으로 사직한 경우 반드시 지급된다는 설명은 틀리다."
+},
+{
+"id": "S24",
+"subject": "사회복지학개론",
+"tag": "산업재해보상보험법 · 업무상 재해",
+"passage": null,
+"question": "「산업재해보상보험법」상 업무상 재해에 관한 설명으로 옳은 것은?",
+"choices": [
+"업무상 재해는 업무와 재해 사이에 상당인과관계가 있어야 인정된다.",
+"출퇴근 중의 사고는 어떠한 경우에도 업무상 재해로 인정되지 않는다.",
+"업무상 재해는 반드시 사업장 안에서 발생한 사고만을 말한다.",
+"업무상 질병은 인정되지 않고 사고만 업무상 재해로 본다."
+],
+"answer": 0,
+"explain": "업무상 재해는 업무상의 사유로 발생한 사고나 질병으로서 업무와 재해 사이에 상당인과관계가 있어야 인정된다. 출퇴근 중의 사고도 통상적인 경로와 방법으로 출퇴근하던 중 발생한 경우 등 일정한 요건을 갖추면 업무상 재해로 인정되고, 업무상 질병도 업무상 재해에 포함되며, 사업장 안에서만 발생한 사고로 한정되지 않는다."
+},
+{
+"id": "S25",
+"subject": "사회복지학개론",
+"tag": "정책론 · 급여의 형태",
+"passage": null,
+"question": "사회복지정책의 급여 형태에 관한 설명으로 옳은 것은?",
+"choices": [
+"현금급여는 수급자의 선택권을 넓혀 주지만 사용 용도를 통제하기 어렵다.",
+"현물급여는 수급자가 원하는 대상을 자유롭게 선택할 수 있다.",
+"바우처는 현금을 직접 지급하는 방식이다.",
+"기회 제공은 소득을 직접 보전하는 현금급여에 해당한다."
+],
+"answer": 0,
+"explain": "현금급여는 수급자가 필요한 곳에 스스로 사용할 수 있어 선택권이 넓지만, 실제 사용 용도를 통제하기 어렵다. 현물급여는 특정 재화나 서비스를 제공하므로 수급자의 선택권이 제한되고, 바우처는 특정 서비스를 구매할 수 있는 이용권을 지급하는 방식으로 현금과 구별된다. 기회 제공은 교육·취업 기회 등을 넓히는 급여로 소득 보전과는 다르다."
+},
+{
+"id": "A01",
+"subject": "행정법총론",
+"tag": "빈출 · 행정기본법상 행정의 법 원칙",
+"passage": null,
+"question": "「행정기본법」상 행정의 법 원칙에 관한 설명으로 옳지 않은 것은?",
+"choices": [
+"행정작용은 법률에 위반되어서는 아니 된다.",
+"국민의 권리를 제한하거나 의무를 부과하는 경우에는 법률의 근거가 있어야 한다.",
+"비례의 원칙은 행정작용이 행정목적 달성에 필요한 최소한도에 그칠 것을 요구한다.",
+"부당결부금지의 원칙은 행정청이 상대방에게 해당 행정작용과 실질적인 관련이 있는 의무를 부과하는 것을 금지한다."
+],
+"answer": 3,
+"explain": "부당결부금지의 원칙(제13조)은 행정청이 행정작용을 할 때 상대방에게 '해당 행정작용과 실질적인 관련이 없는' 의무를 부과하는 것을 금지하는 원칙이다. '관련이 있는 의무'를 금지한다고 서술한 것은 반대이므로 옳지 않다. '행정작용은 법률에 위반되어서는 아니 된다'는 제8조 법치행정, '국민의 권리를 제한하거나 의무를 부과하는 경우에는 법률의 근거가 있어야 한다'도 제8조의 근거 요구, '비례의 원칙은 행정작용이 행정목적 달성에 필요한 최소한도에 그칠 것을 요구한다'는 제10조 비례의 원칙 중 필요성 요건에 대한 설명으로 모두 옳다."
+},
+{
+"id": "A02",
+"subject": "행정법총론",
+"tag": "빈출 · 처분의 효력(공정력)",
+"passage": null,
+"question": "「행정기본법」상 처분의 효력에 관한 설명으로 옳은 것은?",
+"choices": [
+"무효인 처분도 취소되지 않는 한 유효한 것으로 통용된다.",
+"처분은 권한이 있는 기관이 취소·철회하거나 기간의 경과 등으로 소멸되기 전까지 유효한 것으로 통용된다.",
+"위법한 처분은 당연히 무효이다.",
+"적법한 처분은 공익상 필요가 있으면 아무런 요건 없이 언제든지 철회할 수 있다."
+],
+"answer": 1,
+"explain": "제15조는 '처분은 권한이 있는 기관이 취소 또는 철회하거나 기간의 경과 등으로 소멸되기 전까지는 유효한 것으로 통용된다. 다만, 무효인 처분은 처음부터 그 효력이 발생하지 아니한다'고 규정한다. 따라서 무효인 처분도 유효하게 통용된다는 설명과 위법한 처분은 당연히 무효라는 설명은 틀리다. 적법한 처분의 철회는 제19조의 철회 사유가 있어야 하고 불이익과 공익을 비교형량해야 하므로 아무런 요건 없이 철회할 수 있다는 설명도 틀리다."
+},
+{
+"id": "A03",
+"subject": "행정법총론",
+"tag": "빈출 · 위법한 처분의 취소와 적법한 처분의 철회",
+"passage": null,
+"question": "「행정기본법」상 처분의 취소와 철회에 관한 설명으로 옳은 것은?",
+"choices": [
+"위법한 처분의 취소는 장래를 향하여서만 할 수 있다.",
+"적법한 처분의 철회는 그 처분의 효력을 소급하여 상실시킨다.",
+"행정청은 위법한 처분을 소급하여 취소할 수 있으나, 당사자의 신뢰를 보호할 가치가 있는 등 정당한 사유가 있으면 장래를 향하여 취소할 수 있다.",
+"적법한 처분은 법령이 변경되어도 철회할 수 없다."
+],
+"answer": 2,
+"explain": "제18조제1항은 위법 또는 부당한 처분을 원칙적으로 소급하여 취소하되, 당사자의 신뢰를 보호할 가치가 있는 등 정당한 사유가 있으면 장래를 향하여 취소할 수 있다고 규정하므로 '행정청은 위법한 처분을 소급하여 취소할 수 있으나 …장래를 향하여 취소할 수 있다'가 옳고, 위법한 처분의 취소를 장래에만 할 수 있다는 설명은 틀리다. 제19조의 철회는 장래를 향하여 이루어지므로 효력을 소급하여 상실시킨다는 설명도 틀리다. 법령의 변경이나 사정변경으로 처분을 존속시킬 필요가 없게 된 경우는 철회 사유이므로 법령이 변경되어도 철회할 수 없다는 설명도 틀리다."
+},
+{
+"id": "A04",
+"subject": "행정법총론",
+"tag": "빈출 · 부관",
+"passage": null,
+"question": "「행정기본법」상 부관에 관한 설명으로 옳은 것은?",
+"choices": [
+"재량이 없는 처분에는 법률의 근거가 없어도 부관을 붙일 수 있다.",
+"부관은 그 처분과 실질적인 관련이 있어야 하고 처분의 목적을 달성하는 데 필요한 최소한의 범위에 그쳐야 한다.",
+"한 번 붙인 부관은 어떤 경우에도 새로 붙이거나 변경할 수 없다.",
+"부담은 부관에 포함되지 않는다."
+],
+"answer": 1,
+"explain": "제17조제4항은 부관이 1) 해당 처분의 목적에 위배되지 않을 것, 2) 처분과 실질적인 관련이 있을 것, 3) 목적 달성에 필요한 최소한의 범위일 것을 요구한다. 재량이 없는 처분에는 법률의 근거가 있을 때만 부관을 붙일 수 있으므로 법률의 근거가 없어도 붙일 수 있다는 설명은 틀리고, 법률의 근거·당사자 동의·사정변경의 경우에는 처분 후에도 부관을 새로 붙이거나 변경할 수 있으므로 한 번 붙인 부관은 어떤 경우에도 변경할 수 없다는 설명도 틀리다. 부관에는 조건·기한·부담·철회권의 유보 등이 포함되므로 부담이 부관에 포함되지 않는다는 설명도 틀리다."
+},
+{
+"id": "A05",
+"subject": "행정법총론",
+"tag": "빈출 · 제재처분의 제척기간",
+"passage": null,
+"question": "「행정기본법」상 제재처분의 제척기간에 관한 설명으로 옳은 것은?",
+"choices": [
+"행정청은 법령등의 위반행위가 종료된 날부터 3년이 지나면 제재처분을 할 수 없다.",
+"원칙적으로 위반행위가 종료된 날부터 5년이 지나면 제재처분을 할 수 없으나, 거짓이나 부정한 방법으로 인허가를 받은 경우 등에는 제척기간이 적용되지 않는다.",
+"행정심판의 재결이나 법원의 판결에 따라 제재처분이 취소된 경우에도 제척기간은 새로 기산되지 않는다.",
+"다른 법률이 제척기간을 더 길게 정한 경우에도 이 법의 5년이 우선한다."
+],
+"answer": 1,
+"explain": "제23조제1항은 위반행위가 종료된 날부터 5년이 지나면 제재처분을 할 수 없도록 하고, 제2항은 거짓·부정한 방법으로 인허가를 받은 경우, 당사자가 위법성을 알았거나 중대한 과실로 알지 못한 경우 등에는 제1항을 적용하지 않는다. 따라서 3년이 지나면 제재처분을 할 수 없다는 설명은 틀리고, 원칙적으로 5년이 지나면 할 수 없으나 거짓이나 부정한 방법으로 인허가를 받은 경우 등에는 제척기간이 적용되지 않는다는 설명이 옳다. 제3항은 재결·판결로 취소된 경우 확정일부터 1년(합의제 2년)이 지나기 전까지 새로운 제재처분을 할 수 있게 하므로 제척기간이 새로 기산되지 않는다는 설명은 틀리고, 제4항은 다른 법률이 더 짧거나 긴 기간을 정하면 그 법률에 따르므로 이 법의 5년이 우선한다는 설명도 틀리다."
+},
+{
+"id": "A06",
+"subject": "행정법총론",
+"tag": "빈출 · 이의신청과 처분의 재심사",
+"passage": null,
+"question": "「행정기본법」상 처분에 대한 이의신청에 관한 설명으로 옳은 것은?",
+"choices": [
+"이의신청은 처분을 받은 날부터 30일 이내에 해당 행정청에 할 수 있다.",
+"행정청은 이의신청을 받은 날부터 30일 이내에 그 결과를 통지하여야 한다.",
+"이의신청을 하면 행정심판이나 행정소송을 제기할 수 없다.",
+"이의신청 결과에 불복하는 경우 그 결과를 통지받은 날부터 30일 이내에 행정소송을 제기하여야 한다."
+],
+"answer": 0,
+"explain": "제36조제1항은 이의신청을 처분을 받은 날부터 30일 이내에 해당 행정청에 할 수 있다고 규정한다. 결과 통지는 신청을 받은 날부터 14일 이내에 하되 10일 범위에서 한 차례 연장할 수 있으므로 30일 이내에 통지해야 한다는 설명은 틀리고, 이의신청과 관계없이 행정심판·행정소송을 제기할 수 있으며, 그 제소기간은 결과를 통지받은 날부터 90일 이내이다."
+},
+{
+"id": "A07",
+"subject": "행정법총론",
+"tag": "빈출 · 행정절차법상 처분의 사전통지",
+"passage": null,
+"question": "「행정절차법」상 처분의 사전통지에 관한 설명으로 옳은 것은?",
+"choices": [
+"행정청은 당사자에게 의무를 부과하거나 권익을 제한하는 처분을 하는 경우에는 미리 처분의 내용·법적 근거·의견제출기한 등을 통지하여야 한다.",
+"의견제출기한은 5일 이상으로 정하여야 한다.",
+"청문을 하려는 경우에는 청문이 시작되는 날부터 5일 전까지 통지하여야 한다.",
+"사전통지는 어떠한 경우에도 생략할 수 없다."
+],
+"answer": 0,
+"explain": "제21조제1항은 의무 부과·권익 제한 처분을 할 때 처분의 제목, 당사자, 원인이 되는 사실과 처분의 내용 및 법적 근거, 의견제출기한 등을 미리 통지하도록 한다. 의견제출기한은 10일 이상(제21조제3항)이므로 5일 이상이라는 설명은 틀리고, 청문은 시작일 10일 전까지 통지해야 하므로 5일 전까지 통지한다는 설명도 틀리다. 공공의 안전·복리를 위해 긴급히 처분할 필요가 있는 경우 등에는 사전통지를 하지 않을 수 있으므로 어떠한 경우에도 생략할 수 없다는 설명도 틀리다."
+},
+{
+"id": "A08",
+"subject": "행정법총론",
+"tag": "빈출 · 처분의 이유 제시",
+"passage": null,
+"question": "「행정절차법」상 처분의 이유 제시에 관한 설명으로 옳은 것은?",
+"choices": [
+"행정청은 모든 처분에 대하여 예외 없이 이유를 제시하여야 한다.",
+"신청 내용을 모두 그대로 인정하는 처분은 이유 제시를 생략할 수 있다.",
+"긴급히 처분을 할 필요가 있는 경우에는 처분 후에도 당사자의 요청이 있더라도 이유를 제시하지 않아도 된다.",
+"이유 제시는 반드시 구두로만 하여야 한다."
+],
+"answer": 1,
+"explain": "제23조제1항은 신청 내용을 모두 그대로 인정하는 처분, 단순·반복적이거나 경미하여 당사자가 이유를 명백히 알 수 있는 처분, 긴급히 처분할 필요가 있는 경우에는 이유 제시를 생략할 수 있다고 규정한다. 같은 조 제2항은 위 생략 사유 중 단순·반복·경미한 처분과 긴급한 처분의 경우 처분 후 당사자가 요청하면 근거와 이유를 제시해야 하므로, 처분 후에도 요청이 있더라도 이유를 제시하지 않아도 된다는 설명은 틀리다. 이유 제시의 방식은 구두에 한정되지 않는다."
+},
+{
+"id": "A09",
+"subject": "행정법총론",
+"tag": "빈출 · 정보공개법의 결정기간과 불복",
+"passage": null,
+"question": "「공공기관의 정보공개에 관한 법률」상 정보공개 절차에 관한 설명으로 옳은 것은?",
+"choices": [
+"공공기관은 공개 청구를 받은 날부터 10일 이내에 공개 여부를 결정하고, 부득이한 사유가 있으면 10일의 범위에서 연장할 수 있다.",
+"비공개 결정에 대한 이의신청은 결정 통지를 받은 날부터 60일 이내에 하여야 한다.",
+"이의신청에 대한 결정은 신청을 받은 날부터 30일 이내에 하여야 한다.",
+"공개 청구된 정보와 관련된 제3자는 통지를 받은 날부터 7일 이내에 비공개를 요청할 수 있다."
+],
+"answer": 0,
+"explain": "제11조제1항·제2항에 따라 공개 여부는 청구를 받은 날부터 10일 이내에 결정하고, 부득이한 경우 그 기간이 끝나는 날의 다음 날부터 10일의 범위에서 연장할 수 있다. 이의신청은 통지를 받은 날(또는 청구 후 20일이 경과한 날)부터 30일 이내이므로 60일 이내라는 설명은 틀리고, 이의신청에 대한 결정은 7일 이내에 하되 7일의 범위에서 연장할 수 있으므로 30일 이내에 결정한다는 설명도 틀리다. 제3자의 비공개 요청은 통지를 받은 날부터 3일 이내이므로 7일 이내라는 설명도 틀리다."
+},
+{
+"id": "A10",
+"subject": "행정법총론",
+"tag": "빈출 · 취소소송의 제소기간",
+"passage": null,
+"question": "「행정소송법」상 취소소송의 제소기간에 관한 설명으로 옳은 것은?",
+"choices": [
+"취소소송은 처분등이 있음을 안 날부터 60일 이내에 제기하여야 한다.",
+"취소소송은 처분등이 있은 날부터 1년이 지나면 제기할 수 없으나, 정당한 사유가 있는 때에는 예외가 인정된다.",
+"제소기간은 임의기간이므로 법원이 연장할 수 있다.",
+"행정심판을 거친 경우에도 제소기간은 처분이 있은 날부터 기산한다."
+],
+"answer": 1,
+"explain": "제20조제1항은 처분이 있음을 안 날부터 90일 이내에 제기하도록 하므로 60일 이내에 제기해야 한다는 설명은 틀리고, 제2항은 처분이 있은 날부터 1년이 경과하면 제기할 수 없으나 정당한 사유가 있는 때에는 예외를 인정한다. 같은 조 제3항은 이 기간을 불변기간으로 규정하므로 법원이 연장할 수 있다는 설명은 틀리고, 행정심판을 거친 경우에는 재결서 정본을 송달받은 날부터 기산하므로 처분이 있은 날부터 기산한다는 설명도 틀리다."
+},
+{
+"id": "A11",
+"subject": "행정법총론",
+"tag": "빈출 · 원고적격과 피고적격",
+"passage": null,
+"question": "「행정소송법」상 취소소송의 당사자에 관한 설명으로 옳은 것은?",
+"choices": [
+"취소소송은 처분등의 취소를 구할 법률상 이익이 있는 자가 제기할 수 있다.",
+"취소소송의 피고는 원칙적으로 국가 또는 지방자치단체이다.",
+"처분의 효과가 기간의 경과로 소멸한 경우에는 법률상 이익을 인정할 여지가 없다.",
+"무효등 확인소송은 이해관계가 있는 자라면 누구나 제기할 수 있다."
+],
+"answer": 0,
+"explain": "제12조는 취소소송을 처분등의 취소를 구할 법률상 이익이 있는 자가 제기할 수 있다고 규정한다. 피고는 원칙적으로 처분을 행한 행정청이므로 국가 또는 지방자치단체라는 설명은 틀리고, 제12조 후단은 처분의 효과가 소멸된 뒤에도 취소로 인하여 회복되는 법률상 이익이 있으면 제기할 수 있다고 하므로 법률상 이익을 인정할 여지가 없다는 설명도 틀리다. 무효등 확인소송은 효력 유무·존재 여부의 확인을 구할 법률상 이익이 있는 자가 제기할 수 있으므로(제35조) 이해관계가 있는 자라면 누구나 제기할 수 있다는 설명도 틀리다."
+},
+{
+"id": "A12",
+"subject": "행정법총론",
+"tag": "빈출 · 집행정지",
+"passage": null,
+"question": "「행정소송법」상 취소소송의 집행정지에 관한 설명으로 옳은 것은?",
+"choices": [
+"취소소송을 제기하면 처분의 효력이나 집행은 당연히 정지된다.",
+"처분이나 그 집행으로 회복하기 어려운 손해를 예방하기 위한 긴급한 필요가 있으면 법원이 결정으로 그 효력이나 집행을 정지할 수 있다.",
+"집행정지는 공공복리에 중대한 영향을 미칠 우려가 있는 경우에도 허용된다.",
+"집행정지 결정에 대하여는 즉시항고할 수 없다."
+],
+"answer": 1,
+"explain": "제23조제1항은 취소소송의 제기가 처분의 효력이나 집행에 영향을 주지 않는다고 규정하므로 소송을 제기하면 당연히 정지된다는 설명은 틀리고, 제2항은 회복하기 어려운 손해를 예방할 긴급한 필요가 있을 때 법원이 당사자의 신청 또는 직권으로 집행정지를 결정할 수 있다고 한다. 제3항은 공공복리에 중대한 영향을 미칠 우려가 있으면 집행정지를 허용하지 않으므로 그러한 경우에도 허용된다는 설명은 틀리고, 제5항은 집행정지 결정 및 기각 결정에 대해 즉시항고할 수 있다고 하므로 즉시항고할 수 없다는 설명도 틀리다."
+},
+{
+"id": "A13",
+"subject": "행정법총론",
+"tag": "빈출 · 국가배상법상 공무원의 구상책임",
+"passage": null,
+"question": "「국가배상법」상 공무원의 직무행위로 인한 배상책임에 관한 설명으로 옳은 것은?",
+"choices": [
+"공무원에게 경과실이 있는 경우에도 국가나 지방자치단체는 그 공무원에게 구상할 수 있다.",
+"공무원에게 고의 또는 중대한 과실이 있으면 국가나 지방자치단체는 그 공무원에게 구상할 수 있다.",
+"국가는 손해를 배상한 뒤에도 공무원에게 구상할 수 없고, 피해자가 공무원 개인에게 직접 배상을 청구하여야 한다.",
+"공무원이 직무를 집행하면서 고의로 손해를 입힌 경우에도 국가는 배상책임을 지지 않는다."
+],
+"answer": 1,
+"explain": "제2조제2항은 공무원에게 고의 또는 중대한 과실이 있으면 국가나 지방자치단체가 그 공무원에게 구상할 수 있다고 규정하므로 고의 또는 중대한 과실이 있으면 구상할 수 있다는 설명이 옳고, 경과실만으로는 구상할 수 없다. 제2조제1항 본문에 따라 국가·지자체가 피해자에게 배상책임을 지므로 구상할 수 없고 피해자가 공무원 개인에게 직접 청구해야 한다는 설명과, 공무원이 고의로 손해를 입힌 경우에도 국가가 배상책임을 지지 않는다는 설명은 틀리다."
+},
+{
+"id": "A14",
+"subject": "행정법총론",
+"tag": "빈출 · 영조물의 설치·관리 하자로 인한 책임",
+"passage": null,
+"question": "「국가배상법」상 공공시설 등의 하자로 인한 책임에 관한 설명으로 옳은 것은?",
+"choices": [
+"영조물의 설치·관리 하자로 인한 책임은 공무원의 고의 또는 과실이 증명되어야 인정된다.",
+"도로·하천, 그 밖의 공공 영조물의 설치나 관리에 하자가 있어 타인에게 손해가 발생하면 국가나 지방자치단체가 그 손해를 배상하여야 한다.",
+"손해의 원인에 대하여 책임을 질 자가 따로 있으면 국가나 지방자치단체는 그 자에게 구상할 수 없다.",
+"영조물 책임에는 위자료에 관한 규정이 준용되지 않는다."
+],
+"answer": 1,
+"explain": "제5조제1항은 공공 영조물의 설치·관리 하자로 손해가 발생하면 국가나 지방자치단체가 배상하여야 한다고 규정하며, 이는 공무원의 고의·과실을 요하지 않는 무과실책임이므로 공무원의 고의 또는 과실이 증명되어야 인정된다는 설명은 틀리다. 같은 조 제2항은 책임질 자가 따로 있으면 구상할 수 있게 하므로 구상할 수 없다는 설명도 틀리고, 제1항은 제3조(배상기준)를 준용하므로 위자료 규정도 적용되므로 위자료 규정이 준용되지 않는다는 설명도 틀리다."
+},
+{
+"id": "A15",
+"subject": "행정법총론",
+"tag": "빈출 · 사정판결과 취소판결의 효력",
+"passage": null,
+"question": "「행정소송법」상 판결의 효력에 관한 설명으로 옳은 것은?",
+"choices": [
+"법원이 사정판결을 하는 경우에는 판결 주문에서 그 처분등이 위법함을 명시하여야 한다.",
+"사정판결은 원고의 청구를 인용하는 판결이다.",
+"처분을 취소하는 확정판결의 효력은 그 소송의 당사자에게만 미친다.",
+"처분을 취소하는 확정판결의 기속력은 그 사건의 당사자인 행정청만을 기속한다."
+],
+"answer": 0,
+"explain": "제28조제1항은 원고의 청구가 이유 있더라도 처분을 취소하는 것이 현저히 공공복리에 적합하지 않으면 청구를 기각할 수 있고, 이 경우 판결의 주문에서 그 처분이 위법함을 명시하여야 한다고 규정하므로 사정판결은 원고의 청구를 인용하는 판결이 아니다. 제29조제1항은 취소판결의 효력이 제3자에게도 미치므로 그 소송의 당사자에게만 미친다는 설명은 틀리고, 제30조제1항의 기속력은 당사자인 행정청과 그 밖의 관계행정청을 기속하므로 당사자인 행정청만을 기속한다는 설명도 틀리다."
+},
+{
+"id": "A16",
+"subject": "행정법총론",
+"tag": "행정절차법 · 행정지도",
+"passage": null,
+"question": "「행정절차법」상 행정지도에 관한 설명으로 옳은 것은?",
+"choices": [
+"행정지도는 상대방의 임의적인 협력을 전제로 하며, 상대방이 따르지 않는다는 이유로 불이익한 조치를 하여서는 안 된다.",
+"행정지도는 개별 법령에 근거가 있어야만 할 수 있다.",
+"구두로 한 행정지도는 상대방이 요청하여도 서면으로 교부할 필요가 없다.",
+"행정지도는 반드시 문서로만 하여야 한다."
+],
+"answer": 0,
+"explain": "행정절차법은 행정지도가 그 목적 달성에 필요한 최소한의 범위에서 법령의 범위 안에서 이루어져야 하고, 상대방의 임의적인 협력을 전제로 하며, 상대방이 따르지 않는다는 이유로 불이익한 조치를 하여서는 안 된다고 규정한다. 따라서 개별 법령의 근거가 있어야만 할 수 있다는 설명은 틀리고, 구두로 한 행정지도도 상대방이 요청하면 서면으로 교부하여야 하며, 반드시 문서로만 하여야 하는 것도 아니다."
+},
+{
+"id": "A17",
+"subject": "행정법총론",
+"tag": "행정조사기본법 · 행정조사",
+"passage": null,
+"question": "「행정조사기본법」상 행정조사에 관한 설명으로 옳은 것은?",
+"choices": [
+"행정조사는 조사목적을 달성하는 데 필요한 최소한의 범위에서 실시하여야 한다.",
+"행정조사는 조사목적과 관계없이 광범위하게 실시할 수 있다.",
+"행정조사는 조사대상자에게 사전에 통지하여서는 안 된다.",
+"행정조사는 반드시 현장조사로만 실시하여야 한다."
+],
+"answer": 0,
+"explain": "행정조사기본법은 행정조사가 법령의 범위 안에서 조사목적을 달성하는 데 필요한 최소한의 범위에서 실시되어야 하고, 조사대상자의 자율적인 협조를 우선하여야 한다고 규정한다. 따라서 조사목적과 관계없이 광범위하게 실시할 수 있다는 설명은 최소한의 범위 원칙에 어긋나 틀리고, 행정조사는 원칙적으로 조사목적·기간·범위 등을 조사대상자에게 사전에 통지하여야 하므로 사전에 통지해서는 안 된다는 설명도 틀리다. 조사는 서면조사와 현장조사 등으로 실시할 수 있으므로 현장조사로만 하여야 한다는 설명도 틀리다."
+},
+{
+"id": "A18",
+"subject": "행정법총론",
+"tag": "행정심판법 · 청구기간",
+"passage": null,
+"question": "「행정심판법」상 심판청구 기간에 관한 설명으로 옳은 것은?",
+"choices": [
+"취소심판은 처분이 있음을 알게 된 날부터 90일 이내에 청구할 수 있고, 처분이 있었던 날부터 180일이 지나면 청구할 수 없다.",
+"취소심판은 처분이 있은 날부터 60일 이내에만 청구할 수 있다.",
+"부작위에 대한 심판청구는 처분을 신청한 날부터 30일이 지나면 할 수 있다.",
+"심판청구 기간은 당사자의 신청에 따라 연장할 수 있다."
+],
+"answer": 0,
+"explain": "행정심판법 제6조는 처분에 대한 심판청구를 처분이 있음을 알게 된 날부터 90일 이내에 하도록 하고, 처분이 있었던 날부터 180일이 지나면 청구할 수 없도록 하면서 정당한 사유가 있는 경우에는 예외를 인정한다. 부작위에 대한 심판청구는 처분을 신청한 날부터 60일이 지나도 행정청이 처분을 하지 않은 경우에 할 수 있고, 이 기간을 당사자의 신청으로 연장하는 규정은 없다."
+},
+{
+"id": "A19",
+"subject": "행정법총론",
+"tag": "행정심판법 · 재결",
+"passage": null,
+"question": "「행정심판법」상 재결에 관한 설명으로 옳은 것은?",
+"choices": [
+"재결은 피청구인인 행정청과 그 밖의 관계 행정청을 기속한다.",
+"재결의 효력은 청구인에게만 미친다.",
+"위원회는 청구인에게 불이익한 재결을 하기 위해 원처분보다 무거운 처분을 명할 수 있다.",
+"재결에 대해서는 다시 행정심판을 청구할 수 있다."
+],
+"answer": 0,
+"explain": "재결은 피청구인인 행정청과 그 밖의 관계 행정청을 기속하므로, 행정청은 재결의 취지에 따라 다시 처분을 하여야 한다. 재결의 효력이 청구인에게만 미친다는 설명은 틀리고, 행정심판법은 청구인의 불이익을 위해 원처분보다 무거운 처분을 하지 못하도록 하는 불이익변경금지를 규정하고 있다. 재결에 불복하는 경우에는 행정소송으로 다투며, 같은 사안을 다시 행정심판에 청구할 수는 없다."
+},
+{
+"id": "A20",
+"subject": "행정법총론",
+"tag": "행정대집행법 · 대집행",
+"passage": null,
+"question": "「행정대집행법」상 대집행에 관한 설명으로 옳은 것은?",
+"choices": [
+"대집행은 대체적 작위의무를 이행하지 않는 경우 그 의무를 대신 이행하고 그 비용을 의무자에게 징수하는 제도이다.",
+"대집행의 대상에는 대체적 작위의무뿐 아니라 부작위의무와 참는 의무도 포함된다.",
+"대집행에 드는 비용은 원칙적으로 국가가 부담한다.",
+"대집행은 의무자의 동의가 있어야만 할 수 있다."
+],
+"answer": 0,
+"explain": "대집행은 행정청이 대체적 작위의무를 이행하지 않는 자에 대하여 스스로 또는 제3자로 하여금 그 의무를 대신 이행하게 하고 그 비용을 의무자에게서 징수하는 제도이다. 부작위의무나 참는 의무는 다른 사람이 대신 이행할 수 없으므로 대집행의 대상이 되지 않고, 대집행 비용은 의무자가 부담하며, 의무자의 동의를 요하지 않는다. 대집행에 앞서서는 상당한 기간을 정한 계고가 필요하다."
+},
+{
+"id": "A21",
+"subject": "행정법총론",
+"tag": "질서위반행위규제법 · 과태료",
+"passage": null,
+"question": "「질서위반행위규제법」상 과태료에 관한 설명으로 옳은 것은?",
+"choices": [
+"당사자가 자진하여 납부하는 경우 행정청은 과태료를 100분의 20의 범위에서 감경할 수 있다.",
+"과태료 부과에 이의가 있는 사람은 처분을 통지받은 날부터 30일 이내에 이의를 제기하여야 한다.",
+"과태료는 행정청이 법원에 소를 제기하여 부과한다.",
+"과태료는 위반행위가 종료된 날부터 10년이 지나면 부과할 수 없다."
+],
+"answer": 0,
+"explain": "질서위반행위규제법은 당사자가 자진하여 납부하는 경우 행정청이 과태료를 100분의 20의 범위에서 감경할 수 있도록 하고 있다. 과태료 부과에 이의가 있는 사람은 처분을 통지받은 날부터 60일 이내에 이의를 제기하여야 하고, 과태료는 행정청이 부과·징수하는 것이지 법원에 소를 제기하여 부과하는 것이 아니다. 과태료의 부과제척기간은 위반행위가 종료된 날부터 5년이다."
+},
+{
+"id": "A22",
+"subject": "행정법총론",
+"tag": "손실보상",
+"passage": null,
+"question": "손실보상에 관한 설명으로 옳은 것은?",
+"choices": [
+"국민의 재산권에 대한 공용침해가 헌법 제23조제3항의 요건을 갖추면 정당한 보상이 이루어져야 한다.",
+"손실보상은 위법한 공권력 행사로 인한 손해를 전보하는 제도이다.",
+"손실보상액은 침해된 재산권의 객관적 가치와 무관하게 정해진다.",
+"생활보상은 침해된 재산의 가치만을 산정하여 지급하는 보상이다."
+],
+"answer": 0,
+"explain": "헌법 제23조제3항은 공공필요에 의한 재산권의 수용·사용 또는 제한에 대하여 법률로 정한 정당한 보상을 지급하도록 하고 있다. 손실보상은 적법한 공용침해로 인한 재산상 손실을 전보하는 제도이고, 위법한 공권력 행사로 인한 손해의 전보는 국가배상의 영역이다. 보상액은 침해된 재산권의 객관적 가치를 기준으로 산정하며, 생활보상은 재산 가치 외에 생활의 이전에 드는 비용 등을 고려하는 보상이다."
+},
+{
+"id": "A23",
+"subject": "행정법총론",
+"tag": "행정계획",
+"passage": null,
+"question": "행정계획에 관한 설명으로 옳은 것은?",
+"choices": [
+"행정계획은 행정청이 장래의 일정한 목표를 설정하고 그 달성에 필요한 수단을 정하는 행정작용이다.",
+"행정계획은 항상 법규명령과 같은 효력을 가지므로 국민을 직접 구속한다.",
+"모든 행정계획에는 계획재량이 인정되지 않는다.",
+"행정계획은 그 어떤 경우에도 행정소송의 대상이 될 수 없다."
+],
+"answer": 0,
+"explain": "행정계획은 행정이 장래의 일정한 목표를 설정하고 그 목표 달성에 필요한 수단과 순서를 정하는 행정작용이다. 행정계획 가운데 국민에게 직접 권리의무를 발생시키는 구속적 계획과 그렇지 않은 비구속적 계획이 있어 법규명령과 항상 같은 효력을 가진다고 할 수 없고, 계획의 전문성과 정책적 판단을 고려하여 계획재량이 인정된다. 계획의 확정이나 변경이 국민의 권리의무에 직접 영향을 미치는 경우에는 그 처분성이 인정되어 행정소송의 대상이 될 수 있다."
+},
+{
+"id": "A24",
+"subject": "행정법총론",
+"tag": "행정상 강제",
+"passage": null,
+"question": "행정상 강제에 관한 설명으로 옳은 것은?",
+"choices": [
+"즉시강제는 의무의 부과와 그 불이행을 기다리지 않고 직접 실력을 행사하여 행정목적을 실현하는 수단이다.",
+"강제집행은 의무의 불이행이 없어도 할 수 있다.",
+"이행강제금은 의무의 이행을 강제하는 간접강제 수단이 아니라 처벌이다.",
+"행정상 강제는 법률의 근거가 없어도 할 수 있다."
+],
+"answer": 0,
+"explain": "즉시강제는 의무를 부과하고 그 불이행을 기다릴 시간이 없거나 성질상 의무의 부과로는 목적을 달성할 수 없을 때 직접 실력을 행사하는 수단이다. 강제집행은 의무의 불이행이 전제가 되고, 이행강제금은 의무의 이행을 심리적으로 압박하는 간접강제 수단으로서 행정벌인 처벌과 구별된다. 행정상 강제는 국민의 권익을 침해하므로 법률의 근거가 필요하다."
+},
+{
+"id": "A25",
+"subject": "행정법총론",
+"tag": "행정절차법 · 청문",
+"passage": null,
+"question": "「행정절차법」상 청문에 관한 설명으로 옳은 것은?",
+"choices": [
+"행정청은 청문을 하려면 청문이 시작되는 날부터 10일 전까지 당사자 등에게 통지하여야 한다.",
+"청문은 서면으로만 진행할 수 있다.",
+"청문주재자는 당사자와 이해관계가 있는 사람이 맡아야 한다.",
+"청문의 결과는 처분의 내용에 반영할 필요가 없다."
+],
+"answer": 0,
+"explain": "행정절차법은 행정청이 청문을 하려는 때에는 청문이 시작되는 날부터 10일 전까지 당사자 등에게 청문의 일시·장소, 처분의 원인이 되는 사실과 내용, 법적 근거 등을 통지하도록 규정한다. 청문은 구술로 진행하는 것이 원칙이고, 청문주재자는 당사자와 이해관계가 있는 사람이 아닌 사람이 맡으며, 행정청은 청문의 결과를 처분에 반영하여야 한다."
+}
+];
+const SUBJECTS = ["국어","영어","사회복지학개론","행정법총론"];
+const KEY = "jbsw9_quiz_v1";
+const ROMAN = ["①","②","③","④"];
+const ALL = "__ALL__";
+
+let state = load();
+let session = null;    // {ids, label, i, answers, total, scope, endless, pass, cumOk, cumTotal}
+let answeredThis = false;
+let cur = null;        // {q, choices, answer, order}
+let memoTimer = null;
+
+/* ---------- storage ---------- */
+function load(){
+  try{
+    const raw = localStorage.getItem(KEY);
+    if(raw){
+      const s = JSON.parse(raw);
+      if(s && typeof s === "object"){
+        const m = {};
+        if(s.m && typeof s.m === "object"){
+          for(const k in s.m){
+            const v = s.m[k];
+            if(v && typeof v === "object" && typeof v.text === "string") m[k] = {text:v.text, t:Number(v.t)||0};
+            else if(typeof v === "string") m[k] = {text:v, t:0};
+          }
+        }
+        return {
+          a:(s.a && typeof s.a === "object") ? s.a : {},
+          bm:Array.isArray(s.bm) ? s.bm.slice() : [],
+          m:m,
+          theme:s.theme || ""
+        };
+      }
+    }
+  }catch(e){}
+  return {a:{}, bm:[], m:{}, theme:""};
+}
+function save(){
+  try{ localStorage.setItem(KEY, JSON.stringify(state)); }catch(e){}
+}
+
+/* ---------- theme ---------- */
+function applyTheme(){
+  const t = state.theme || (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  document.documentElement.setAttribute("data-theme", t);
+  document.getElementById("themeBtn").textContent = t === "dark" ? "☀️" : "🌙";
+  const meta = document.querySelector('meta[name="theme-color"]');
+  if(meta) meta.setAttribute("content", t === "dark" ? "#0f1216" : "#f4f6f9");
+}
+document.getElementById("themeBtn").onclick = () => {
+  const now = document.documentElement.getAttribute("data-theme");
+  state.theme = now === "dark" ? "light" : "dark";
+  save(); applyTheme();
+};
+
+/* ---------- helpers ---------- */
+const byId = id => DATA.find(q => q.id === id);
+function subjectStats(sub){
+  const list = DATA.filter(q => q.subject === sub);
+  let solved = 0, ok = 0;
+  list.forEach(q => { const r = state.a[q.id]; if(r){ solved++; if(r.ok) ok++; } });
+  return {total:list.length, solved, ok, rate: solved ? Math.round(ok/solved*100) : 0};
+}
+function overall(){
+  let solved = 0, ok = 0;
+  DATA.forEach(q => { const r = state.a[q.id]; if(r){ solved++; if(r.ok) ok++; } });
+  return {total:DATA.length, solved, ok, wrong:solved-ok, rate: solved ? Math.round(ok/solved*100) : 0};
+}
+function wrongIds(){ return DATA.filter(q => state.a[q.id] && !state.a[q.id].ok).map(q => q.id); }
+function toast(msg){
+  const el = document.getElementById("toast");
+  el.textContent = msg; el.classList.add("show");
+  clearTimeout(el._t); el._t = setTimeout(() => el.classList.remove("show"), 1600);
+}
+function rand(n){ return Math.floor(Math.random() * n); }
+function shuffle(arr){
+  const a = arr.slice();
+  for(let i = a.length - 1; i > 0; i--){
+    const j = rand(i + 1);
+    const t = a[i]; a[i] = a[j]; a[j] = t;
+  }
+  return a;
+}
+function esc(s){
+  return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+}
+/* {{...}} marks the underlined target word/sentence inside a passage or question */
+function rich(s){
+  return esc(s).replace(/\{\{([\s\S]*?)\}\}/g, '<u>$1</u>');
+}
+function showOnly(id){
+  ["view-home","view-subjects","view-quiz","view-result","view-wrong","view-bookmark","view-memo"].forEach(v => {
+    document.getElementById(v).classList.toggle("hidden", v !== id);
+  });
+  window.scrollTo(0,0);
+}
+
+/* ---------- per-question memo ---------- */
+function memoText(id){
+  const m = state.m[id];
+  return m ? String(m.text || "") : "";
+}
+function memoStore(id, text){
+  text = String(text == null ? "" : text);
+  if(!text.replace(/\s/g, "")){
+    if(state.m[id]){ delete state.m[id]; save(); }
+    return;
+  }
+  state.m[id] = {text:text, t:Date.now()};
+  save();
+}
+function memoQueue(id, text){
+  if(memoTimer) clearTimeout(memoTimer);
+  memoTimer = setTimeout(() => {
+    memoTimer = null;
+    memoStore(id, text);
+    setMemoState("저장됨");
+  }, 350);
+}
+function memoFlush(id, text){
+  if(memoTimer){ clearTimeout(memoTimer); memoTimer = null; }
+  memoStore(id, text);
+}
+function memoDelete(id){
+  if(state.m[id]){ delete state.m[id]; save(); return true; }
+  return false;
+}
+function memoIds(){
+  return Object.keys(state.m).filter(id => byId(id) && memoText(id).replace(/\s/g,""));
+}
+function setMemoState(txt){
+  const el = document.getElementById("memoState");
+  if(el) el.textContent = txt;
+}
+
+/* ---------- navigation ---------- */
+const tabs = document.querySelectorAll("nav.tabbar button");
+tabs.forEach(b => b.onclick = () => {
+  const t = b.dataset.tab;
+  tabs.forEach(x => x.classList.toggle("on", x === b));
+  if(t === "home"){ renderHome(); showOnly("view-home"); }
+  if(t === "subjects"){ renderSubjects(); showOnly("view-subjects"); }
+  if(t === "wrong"){ renderWrong(); showOnly("view-wrong"); }
+  if(t === "bookmark"){ renderBookmark(); showOnly("view-bookmark"); }
+  if(t === "memo"){ renderMemo(); showOnly("view-memo"); }
+});
+
+/* ---------- home ---------- */
+function renderHome(){
+  const o = overall();
+  document.getElementById("homeBig").textContent = o.solved + " / " + o.total;
+  document.getElementById("homeBar").style.width = Math.round(o.solved/o.total*100) + "%";
+  document.getElementById("homePct").textContent = "정답률 " + o.rate + "%";
+  document.getElementById("homeLeft").textContent = "남은 문항 " + (o.total - o.solved);
+  document.getElementById("stSolved").textContent = o.solved;
+  document.getElementById("stRate").textContent = o.rate + "%";
+  document.getElementById("stWrong").textContent = o.wrong;
+  document.getElementById("stMark").textContent = state.bm.length;
+  document.getElementById("stMemo").textContent = memoIds().length;
+  document.getElementById("stLeft").textContent = o.total - o.solved;
+
+  document.getElementById("rateList").innerHTML = SUBJECTS.map(s => {
+    const st = subjectStats(s);
+    const pct = st.total ? Math.round(st.ok/st.total*100) : 0;
+    return '<div class="srow"><div style="flex:1">' +
+      '<div class="nm">' + s + '</div>' +
+      '<div class="track"><i style="width:' + pct + '%"></i></div>' +
+      '<div class="muted" style="margin-top:4px">' + st.solved + '/' + st.total + ' 풀이 · ' + st.rate + '%</div>' +
+      '</div><div class="pct">' + pct + '%</div></div>';
+  }).join("");
+
+  document.getElementById("subjectListHome").innerHTML = subjectCards(true);
+  bindSubjectCards();
+  document.getElementById("btnWrongQuick").disabled = wrongIds().length === 0;
+}
+function subjectCards(withAll){
+  const items = SUBJECTS.map((s, idx) => {
+    const st = subjectStats(s);
+    return '<button class="subcard" data-subject="' + s + '">' +
+      '<div class="badge">' + "국영사행"[idx] + '</div>' +
+      '<div><div class="t">' + s + '<span class="mini">∞ 랜덤</span></div>' +
+      '<div class="d">' + st.total + '문항 · 정답률 ' + st.rate + '% (푼 ' + st.solved + ')</div></div>' +
+      '<div class="arrow">›</div></button>';
+  }).join("");
+  return items + (withAll ? '<button class="subcard" data-subject="__ALL__">' +
+    '<div class="badge" style="background:#ffe9c9;color:#a06400">全</div>' +
+    '<div><div class="t">전과목<span class="mini">∞ 랜덤</span></div>' +
+    '<div class="d">' + DATA.length + '문항 · 매번 새 순서로 무작위</div></div><div class="arrow">›</div></button>' : "");
+}
+function bindSubjectCards(){
+  document.querySelectorAll("[data-subject]").forEach(el => {
+    el.onclick = () => startSet(el.dataset.subject, {endless:true});
+  });
+}
+
+/* ---------- subjects view ---------- */
+function renderSubjects(){
+  document.getElementById("subjectList").innerHTML = subjectCards(true);
+  bindSubjectCards();
+}
+
+/* ---------- session ---------- */
+function poolIds(scope){
+  if(scope === ALL) return DATA.map(q => q.id);
+  return DATA.filter(q => q.subject === scope).map(q => q.id);
+}
+function scopeName(scope){ return scope === ALL ? "전과목" : String(scope); }
+
+function startSet(scope, opts){
+  opts = opts || {};
+  const pool = poolIds(scope);
+  if(!pool.length){ toast("문항이 없습니다"); return; }
+  const ids = shuffle(pool);
+  if(opts.avoid && ids.length > 1 && ids[0] === opts.avoid){
+    const j = 1 + rand(ids.length - 1);
+    const t = ids[0]; ids[0] = ids[j]; ids[j] = t;
+  }
+  startSession(ids, opts.label || (scopeName(scope) + " 무한 랜덤"), {
+    scope: scope,
+    endless: !!opts.endless,
+    pass: opts.pass || 1,
+    cumOk: opts.cumOk || 0,
+    cumTotal: opts.cumTotal || 0
+  });
+}
+
+function startSession(ids, label, meta){
+  if(!ids || !ids.length){ toast("문항이 없습니다"); return; }
+  meta = meta || {};
+  session = {
+    ids: ids.slice(), label: label || "", i: 0, answers: {}, total: ids.length,
+    scope: meta.scope || null, endless: !!meta.endless,
+    pass: meta.pass || 1, cumOk: meta.cumOk || 0, cumTotal: meta.cumTotal || 0
+  };
+  answeredThis = false;
+  tabs.forEach(x => x.classList.remove("on"));
+  showOnly("view-quiz");
+  renderQuiz();
+}
+
+function buildDisplay(q){
+  const order = q.fixedChoices ? q.choices.map((_, i) => i) : shuffle(q.choices.map((_, i) => i));
+  const choices = order.map(i => q.choices[i]);
+  return {q:q, order:order, choices:choices, answer:order.indexOf(q.answer)};
+}
+
+function memoPanelHtml(id){
+  const txt = memoText(id);
+  return '<div class="memo" id="memoPanel">' +
+    '<div class="memohead"><span class="mtitle">📝 나만의 메모</span><span class="mstate" id="memoState">' +
+      (txt ? "저장됨" : "입력하면 자동 저장") + '</span></div>' +
+    '<textarea id="memoInput" rows="3" placeholder="헷갈린 점, 암기 포인트, 오답 이유를 적어 두세요. 입력하면 자동 저장됩니다."></textarea>' +
+    '<div class="memorow"><button id="memoDelBtn">메모 삭제</button><button id="memoSaveBtn">저장</button></div>' +
+    '</div>';
+}
+
+function renderQuiz(){
+  answeredThis = false;
+  const q = byId(session.ids[session.i]);
+  cur = buildDisplay(q);
+  const prev = state.a[q.id];
+
+  document.getElementById("qSubject").textContent = q.subject;
+  document.getElementById("qTag").textContent = q.tag;
+  const mode = document.getElementById("qMode");
+  mode.classList.toggle("hidden", !session.endless);
+  mode.textContent = "무한 " + session.pass + "세트";
+  document.getElementById("qCount").textContent =
+    (session.i+1) + " / " + session.total + (session.endless ? " · " + session.pass + "세트" : "");
+  document.getElementById("qBar").style.width = Math.round(session.i/session.total*100) + "%";
+
+  let html = "";
+  if(q.passage && String(q.passage).trim()){
+    html += '<div class="passage" id="passageBox"><div class="plabel">지문</div>' +
+            '<div class="ptext">' + rich(q.passage) + '</div></div>';
+  }
+  html += '<div class="qtext">' + rich(q.question) + '</div>';
+  html += '<div class="choices" id="choices">' + cur.choices.map((c, i) =>
+      '<button class="choice" data-i="' + i + '">' +
+        (q.fixedChoices ? '' : '<span class="num">' + ROMAN[i] + '</span>') +
+        '<span>' + rich(c) + '</span></button>').join("") + '</div>';
+  html += '<div id="expWrap"></div>';
+  html += memoPanelHtml(q.id);
+  document.getElementById("qBody").innerHTML = html;
+
+  document.querySelectorAll("#choices .choice").forEach(btn => {
+    btn.onclick = () => pick(parseInt(btn.dataset.i, 10));
+  });
+  bindMemo(q.id);
+
+  renderFoot(false);
+  if(prev){
+    document.getElementById("expWrap").innerHTML =
+      '<div class="muted" style="margin-top:12px">이전에 ' + (prev.ok ? "맞힌" : "틀린") +
+      ' 문항입니다. 다시 풀면 새로 기록됩니다.</div>';
+  }
+}
+
+function bindMemo(id){
+  const ta = document.getElementById("memoInput");
+  if(!ta) return;
+  ta.value = memoText(id);
+  ta.oninput = () => { setMemoState("입력 중…"); memoQueue(id, ta.value); };
+  ta.onblur = () => { memoFlush(id, ta.value); setMemoState("저장됨"); };
+  const sv = document.getElementById("memoSaveBtn");
+  if(sv) sv.onclick = () => {
+    memoFlush(id, ta.value);
+    setMemoState(memoText(id) ? "저장됨" : "입력하면 자동 저장");
+    toast(memoText(id) ? "메모를 저장했습니다" : "메모를 비웠습니다");
+  };
+  const dl = document.getElementById("memoDelBtn");
+  if(dl) dl.onclick = () => {
+    if(!state.m[id]){ toast("이 문제에는 메모가 없습니다"); return; }
+    if(confirm("이 문제의 메모를 삭제할까요?")){
+      memoDelete(id);
+      ta.value = "";
+      setMemoState("입력하면 자동 저장");
+      toast("메모를 삭제했습니다");
+    }
+  };
+}
+
+function pick(i){
+  if(answeredThis) return;
+  answeredThis = true;
+  const q = cur.q;
+  const ok = (i === cur.answer);
+  session.answers[q.id] = ok;
+  state.a[q.id] = {ok:ok, sel:cur.order[i], t:Date.now()};
+  save();
+
+  const ta = document.getElementById("memoInput");
+  if(ta) memoFlush(q.id, ta.value);
+
+  document.querySelectorAll("#choices .choice").forEach(btn => {
+    const bi = parseInt(btn.dataset.i, 10);
+    btn.classList.remove("dim");
+    if(bi === cur.answer) btn.classList.add("ok");
+    else if(bi === i) btn.classList.add("no");
+    else btn.classList.add("dim");
+    btn.disabled = true;
+  });
+
+  const ansLine = q.fixedChoices
+    ? "정답 · " + esc(cur.choices[cur.answer])
+    : "정답 " + ROMAN[cur.answer] + " · " + esc(cur.choices[cur.answer]);
+
+  const exp = document.getElementById("expWrap");
+  exp.innerHTML =
+    '<div class="exp"><div class="res ' + (ok ? "ok" : "no") + '">' +
+      (ok ? "정답입니다" : "오답입니다") + '</div>' +
+      '<div class="ans">' + ansLine + '</div>' +
+      '<div class="body">' + esc(q.explain) + '</div>' +
+      '<button class="btn ghost small" id="bmBtn" style="justify-content:flex-start;padding:0;margin-top:10px;width:auto;min-height:0;color:var(--sub);font-size:13px">' +
+        (state.bm.includes(q.id) ? "★ 북마크 해제" : "☆ 북마크에 담기") + '</button>' +
+      '</div>';
+  document.getElementById("bmBtn").onclick = () => {
+    const k = state.bm.indexOf(q.id);
+    if(k >= 0){ state.bm.splice(k,1); toast("북마크를 해제했습니다"); }
+    else { state.bm.push(q.id); toast("북마크에 담았습니다"); }
+    save();
+    document.getElementById("bmBtn").textContent = state.bm.includes(q.id) ? "★ 북마크 해제" : "☆ 북마크에 담기";
+  };
+
+  renderFoot(true);
+  setTimeout(() => {
+    const el = document.querySelector(".exp");
+    if(el && el.getBoundingClientRect().bottom > window.innerHeight - 40){
+      el.scrollIntoView({behavior:"smooth", block:"center"});
+    }
+  }, 60);
+}
+
+function renderFoot(active){
+  const last = session.i >= session.total - 1;
+  const label = last ? (session.endless ? "세트 결과 보기" : "결과 보기") : "다음 문제";
+  document.getElementById("qFoot").innerHTML =
+    '<div class="app"><button class="btn primary" id="nextBtn" ' + (active ? "" : "disabled") + '>' + label + '</button></div>';
+  const btn = document.getElementById("nextBtn");
+  btn.style.opacity = active ? "1" : ".45";
+  btn.onclick = () => {
+    if(!active) return;
+    if(last) finish();
+    else { session.i++; renderQuiz(); window.scrollTo({top:0, behavior:"smooth"}); }
+  };
+}
+
+/* ---------- result ---------- */
+function finish(){
+  const ids = session.ids;
+  let ok = 0;
+  ids.forEach(id => { if(session.answers[id]) ok++; });
+  const total = ids.length;
+  const rate = Math.round(ok/total*100);
+  session.cumOk += ok;
+  session.cumTotal += total;
+
+  document.getElementById("resLabel").textContent = session.label + (session.endless ? " · " + session.pass + "세트" : "");
+  document.getElementById("resScore").innerHTML = ok + "<small> / " + total + "</small>";
+  let msg = "정답률 " + rate + "%";
+  if(rate === 100) msg += " · 완벽합니다!";
+  else if(rate >= 80) msg += " · 아주 좋습니다. 틀린 문항만 확인하세요.";
+  else if(rate >= 60) msg += " · 해설을 한 번 더 읽어 보세요.";
+  else msg += " · 오답노트로 반복 학습을 권합니다.";
+  if(session.endless) msg += " · 누적 " + session.cumOk + " / " + session.cumTotal;
+  document.getElementById("resMsg").textContent = msg;
+
+  const wrong = ids.filter(id => session.answers[id] === false);
+  const wb = document.getElementById("resWrong");
+  wb.classList.toggle("hidden", wrong.length === 0);
+  wb.onclick = () => startSession(shuffle(wrong), "틀린 문항 다시 풀기", {});
+
+  const cont = document.getElementById("resContinue");
+  if(session.scope){
+    cont.classList.remove("hidden");
+    cont.textContent = "🎲 " + scopeName(session.scope) + " 새 세트로 계속 풀기";
+    cont.onclick = () => startSet(session.scope, {
+      endless: session.endless,
+      pass: session.endless ? session.pass + 1 : session.pass,
+      cumOk: session.cumOk,
+      cumTotal: session.cumTotal,
+      avoid: ids[total - 1]
+    });
+  } else {
+    cont.classList.add("hidden");
+    cont.onclick = null;
+  }
+
+  document.getElementById("resRetry").onclick = () => startSession(shuffle(ids), session.label, {
+    scope: session.scope, endless: session.endless, pass: session.pass,
+    cumOk: session.cumOk - ok, cumTotal: session.cumTotal - total
+  });
+
+  showOnly("view-result");
+  renderHome();
+}
+
+document.getElementById("resHome").onclick = () => {
+  renderHome(); tabs.forEach((x,i) => x.classList.toggle("on", i===0)); showOnly("view-home");
+};
+document.getElementById("quizBack").onclick = () => {
+  renderHome(); tabs.forEach((x,i) => x.classList.toggle("on", i===0)); showOnly("view-home");
+};
+
+/* ---------- wrong / bookmark / memo lists ---------- */
+function qItem(id, markable){
+  const q = byId(id); const r = state.a[id];
+  const memo = memoText(id);
+  const badge = r ? (r.ok ? '<span class="chip" style="background:var(--ok-bg);color:var(--ok)">정답</span>'
+                         : '<span class="chip" style="background:var(--no-bg);color:var(--no)">오답</span>')
+                  : '<span class="chip">미풀이</span>';
+  return '<div class="item" data-open="' + id + '" role="button" tabindex="0">' +
+    '<div style="flex:1"><div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap">' + badge +
+    '<span class="chip">' + q.subject + '</span>' +
+    (memo ? '<span class="chip blue">메모</span>' : '') + '</div>' +
+    '<div class="qt">' + esc(q.question) + '</div>' +
+    (memo ? '<div class="memotext">' + esc(memo) + '</div>' : '') +
+    '</div>' +
+    (markable ? '<button data-unmark="' + id + '" class="bmstar" aria-label="북마크 해제" style="padding:4px 2px">★</button>' : '<span class="arrow">›</span>') +
+    '</div>';
+}
+
+function renderWrong(){
+  const ids = wrongIds();
+  const wrap = document.getElementById("wrongList");
+  const allBtn = document.getElementById("wrongAllBtn");
+  allBtn.disabled = ids.length === 0;
+  allBtn.style.opacity = ids.length ? "1" : ".45";
+  allBtn.onclick = () => { if(ids.length) startSession(shuffle(ids), "오답 다시 풀기", {}); };
+  if(!ids.length){
+    wrap.innerHTML = '<div class="empty"><div class="ic">✓</div>지금은 오답이 없습니다.<br>틀린 문항이 생기면 여기에 모입니다.</div>';
+    return;
+  }
+  wrap.innerHTML = ids.map(id => qItem(id, false)).join("");
+  wrap.querySelectorAll("[data-open]").forEach(el => el.onclick = () => startSession([el.dataset.open], "오답 1문항", {}));
+}
+
+function renderBookmark(){
+  const wrap = document.getElementById("bookmarkList");
+  if(!state.bm.length){
+    wrap.innerHTML = '<div class="empty"><div class="ic">☆</div>담아 둔 문항이 없습니다.<br>문제를 푼 뒤 ☆ 북마크에 담아 보세요.</div>';
+    return;
+  }
+  wrap.innerHTML = state.bm.map(id => qItem(id, true)).join("");
+  wrap.querySelectorAll("[data-open]").forEach(el => el.onclick = () => startSession([el.dataset.open], "북마크 1문항", {}));
+  wrap.querySelectorAll("[data-unmark]").forEach(el => {
+    el.onclick = (ev) => {
+      ev.stopPropagation();
+      const id = el.dataset.unmark;
+      const k = state.bm.indexOf(id);
+      if(k >= 0) state.bm.splice(k,1);
+      save(); renderBookmark(); renderHome(); toast("북마크를 해제했습니다");
+    };
+  });
+}
+
+function memoItem(id){
+  const q = byId(id);
+  const r = state.a[id];
+  const badge = r ? (r.ok ? '<span class="chip" style="background:var(--ok-bg);color:var(--ok)">정답</span>'
+                         : '<span class="chip" style="background:var(--no-bg);color:var(--no)">오답</span>')
+                  : '<span class="chip">미풀이</span>';
+  return '<div class="item" data-open="' + id + '" role="button" tabindex="0">' +
+    '<div style="flex:1"><div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap">' + badge +
+    '<span class="chip">' + q.subject + '</span><span class="chip blue">메모</span></div>' +
+    '<div class="qt">' + esc(q.question) + '</div>' +
+    '<div class="memotext">' + esc(memoText(id)) + '</div>' +
+    '</div>' +
+    '<button data-delmemo="' + id + '" class="bmstar" aria-label="메모 삭제" style="padding:4px 2px;color:var(--no)">✕</button>' +
+    '</div>';
+}
+
+function renderMemo(){
+  const ids = memoIds().sort((a,b) => (state.m[b].t||0) - (state.m[a].t||0));
+  const wrap = document.getElementById("memoList");
+  const allBtn = document.getElementById("memoAllBtn");
+  allBtn.disabled = ids.length === 0;
+  allBtn.style.opacity = ids.length ? "1" : ".45";
+  allBtn.onclick = () => { if(ids.length) startSession(shuffle(ids), "메모 복습", {}); };
+  if(!ids.length){
+    wrap.innerHTML = '<div class="empty"><div class="ic">📝</div>아직 메모가 없습니다.<br>문제를 풀면서 메모를 적으면 여기에 모입니다.</div>';
+    return;
+  }
+  wrap.innerHTML = ids.map(id => memoItem(id)).join("");
+  wrap.querySelectorAll("[data-open]").forEach(el => el.onclick = () => startSession([el.dataset.open], "메모 1문항", {}));
+  wrap.querySelectorAll("[data-delmemo]").forEach(el => {
+    el.onclick = (ev) => {
+      ev.stopPropagation();
+      const id = el.dataset.delmemo;
+      if(confirm("이 문제의 메모를 삭제할까요?")){
+        memoDelete(id);
+        renderMemo(); renderHome(); toast("메모를 삭제했습니다");
+      }
+    };
+  });
+}
+
+/* ---------- home buttons ---------- */
+document.getElementById("btnEndlessAll").onclick = () => startSet(ALL, {endless:true});
+document.getElementById("btnResume").onclick = () => {
+  const un = shuffle(DATA.filter(q => !state.a[q.id]).map(q => q.id));
+  const done = shuffle(DATA.filter(q => state.a[q.id]).map(q => q.id));
+  startSession(un.concat(done), "전과목 랜덤", {scope:ALL});
+};
+document.getElementById("btnWrongQuick").onclick = () => {
+  const ids = wrongIds();
+  if(ids.length) startSession(shuffle(ids), "오답 다시 풀기", {});
+};
+document.getElementById("btnReset").onclick = () => {
+  const memoN = memoIds().length;
+  if(confirm("학습 기록(푼 문항·오답·북마크 " + state.bm.length + "개)과 메모 " + memoN + "개를 모두 지울까요?\n이 작업은 되돌릴 수 없습니다.")){
+    state.a = {}; state.bm = []; state.m = {}; save();
+    renderHome(); toast("진도와 메모를 초기화했습니다");
+  }
+};
+
+/* ---------- init ---------- */
+applyTheme();
+document.getElementById("appSub").textContent = "핵심퀴즈 " + DATA.length + "문항 · 과목별 무한 랜덤";
+renderHome();
+showOnly("view-home");
+</script>
+</body>
+</html>
